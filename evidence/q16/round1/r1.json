@@ -1,0 +1,303 @@
+{
+ "reader": 1,
+ "items": [
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "ג",
+   "read": "all",
+   "practice": "Calling barchu and Shema aloud though the ten have already prayed individually",
+   "against": "Radbaz (Magen Avraham), followed by Chatam Sofer, Chayei Adam",
+   "dir": "lenient",
+   "v": 3,
+   "he": "לענ\"ד הסומך על השו\"ע ופורס על שמע ואומר ש\"ע בקו\"ר =בקול רם= לא הפסיד",
+   "end": "וכיון דכבר נהגו כן במקומו א\"צ לבטל המנהג",
+   "why": "Radbaz, Chatam Sofer and Chayei Adam oppose it; he relies on the Shulchan Aruch and later authorities, suggests a way to satisfy all, and says the established custom need not be abolished."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "סג",
+   "read": "all",
+   "practice": "Chazanim sounding a tuning fork on Shabbat to find the note",
+   "against": "Rabbinic ban on musical instruments on Shabbat",
+   "dir": "lenient",
+   "v": 1,
+   "he": "הנה לענ\"ד יש להחמיר בכלי שיר בשבת אפילו במקום מצוה",
+   "end": "אם א\"א לחזן לנגן היטב בלא זה א\"צ למחות ומוטב שיהי' שוגג ולא יהי' מזיד",
+   "why": "He holds one should be strict given the ban on instruments, but since some permit, one need not protest a chazan who cannot sing without it."
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "עח",
+   "read": "all",
+   "practice": "Scribes replace only the damaged sheet of a sefer Torah, not three",
+   "against": "Masechet Sofrim; Shulchan Aruch YD 280; Chatam Sofer",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ומכיון שהסופרים נהגו כן, מנהג ישראל תורה היא",
+   "end": "יוצא, שבקלף שלנו אין נ\"מ בין בלתה לבין נפסל מטעם אחר",
+   "why": "The Shulchan Aruch requires replacing three sheets and Chatam Sofer discounts scribes' practice; he relies on later authorities' testimony and reasoning about modern parchment to uphold the scribes."
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "עז",
+   "read": "all",
+   "practice": "Youth movement boys and girls singing Shabbat songs together",
+   "against": "Shulchan Aruch OC 75:3 and EH 21:1 on women's singing",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ולכן הוריתי למנהיגי הארגון \"ישורון\" שיכולים לסמוך על גדולי אשכנז",
+   "end": "ומשום כך אין אני מרהיב לאסור מה שהתירו הם",
+   "why": "He first objected from the Shulchan Aruch, then assembles grounds and relies on Hildesheimer and Hirsch so the practice may continue in France, without forcing women who prefer to refrain."
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ה",
+   "siman": "ט",
+   "read": "section on the practice",
+   "practice": "Using another's swapped coat or overshoes taken by mistake from shul",
+   "against": "Bava Batra 46a; Shulchan Aruch CM 136:2",
+   "dir": "lenient",
+   "v": 3,
+   "he": "אבל טוב להנהיג זה בכל מקום ומקום ע\"י ראשי הקהל",
+   "end": "צריך זה שלקח בטעות להחזיר להבעלים",
+   "why": "Gemara and Shulchan Aruch forbid using swapped garments; he accepts the custom reported by Aruch HaShulchan, extends it to coats until the owner is known, and recommends instituting it."
+  },
+  {
+   "posek": "igros",
+   "vol": "יורה דעה חלק ב",
+   "siman": "יז",
+   "read": "all",
+   "practice": "Declaring treif any broken hip bone even with skin and flesh intact",
+   "against": "Talmud and Rishonim would permit it",
+   "dir": "strict",
+   "v": 2,
+   "he": "אבל לדינא אף לרעק\"א יש להכשיר כיון שהוא ספק במנהג חומרא יתירא שאין לה שום מקור",
+   "end": "וישארו עשרה שוחטים בלא פרנסה יש ודאי להתיר",
+   "why": "The custom recorded by Rema has no basis in the law (Taz); he explains it via Shach and Peri Megadim as a limited stringency and permits where it causes real need."
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "פו",
+   "read": "section on the practice",
+   "practice": "Moroccan courts require a get in doubtful kiddushin Maran would dismiss",
+   "against": "Shulchan Aruch (Maran): one witness, no kiddushin",
+   "dir": "strict",
+   "v": 3,
+   "he": "ואיך אנן נקום ונסמוך על המקילין",
+   "end": "דהבת הנז' צריכה גט להתיר אותה",
+   "why": "Against Maran and Chikrei Lev's rule to follow him, he cites many later Sephardi authorities and the unbroken practice of courts for following the stringent view in marital matters."
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "יורה דעה",
+   "siman": "פ",
+   "read": "section on the practice",
+   "practice": "Redeeming firstborn on the 31st night even before 29 days 12 793 pass",
+   "against": "Bach, Shach, Noda Biyehuda, Chatam Sofer require the full month",
+   "dir": "lenient",
+   "v": 0,
+   "he": "ונ\"ל דמנהגנו לפדות בלילה נשתרבב ע\"פ דברי מוהרר\"ב",
+   "end": "שהעיקר הוא דצריך ב' הדברים גם יחד, ליל ל\"א וגם כ\"ט י\"ב תשצ\"ג",
+   "why": "He traces the local habit of ignoring the lunar month to a misreading of Shach and rules it must be checked, with redemption repeated without blessing if done early."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ג - אורח חיים",
+   "siman": "לד",
+   "read": "all",
+   "practice": "Reciting vidui quietly between the sets of shofar blasts",
+   "against": "Shulchan Aruch (Maran) forbids interruption between sets",
+   "dir": "lenient",
+   "v": 0,
+   "he": "ולכן יש להודיע זאת באמרי נועם להנוהגים להקל להתודות בין סדר לסדר",
+   "end": "שאין מנהג זה מכוון להלכה לפי שיטת הגמ' והפו'",
+   "why": "Though based on the Ari and upheld by Chida and others, he says Maran forbids it, rejects his correspondent's 'don't protest', and wants people told to stop."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ז - אורח חיים",
+   "siman": "מא",
+   "read": "sections on the practice, opening and end",
+   "practice": "Ending the day at Geonim's sunset, so circumcising on Shabbat",
+   "against": "Shulchan Aruch OC 261 follows Rabbeinu Tam",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ונמצא שהמנהג ברור בא\"י כדעת הגאונים אף להקל",
+   "end": "אבל בא\"י יש למולו בשבת, ואסור לדחות המילה",
+   "why": "Maran ruled like Rabbeinu Tam; he documents the Eretz Yisrael custom following the Geonim with many authorities and rules by it, while defending those who are strict."
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק כ",
+   "siman": "ח",
+   "read": "section on the practice",
+   "practice": "Wearing a tallit katan smaller than the required size",
+   "against": "Mishnah Berurah 16: minimum size needed for the mitzvah",
+   "dir": "lenient",
+   "v": 3,
+   "he": "אוסיף ע\"ז כיהודה ועוד לקרא, כי זכורני מנערותי יקירי ירושלים מדקדקים במצות",
+   "end": "",
+   "why": "Against the Mishnah Berurah's measure he cites Aruch HaShulchan that no size is needed and adds that scrupulous Jerusalemites and Rav Frank held so."
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק א",
+   "siman": "כב",
+   "read": "all",
+   "practice": "Shochetim taking meat portions from kosher animals as wages",
+   "against": "Bechorot 29a suspicion rule; Rambam's commentary there",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ומשמע שהמנהג נתפשט כך עוד מימי הטור, ומנהג ישראל תורה",
+   "end": "ממילא מובן שגזל גמור הוא מה שהקצב מקפח אותו",
+   "why": "He distinguishes the Gemara's suspicion because a fixed salary is paid regardless, cites Tur, Rivash and many acharonim defending the custom, and holds withholding the portions is theft."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ה",
+   "siman": "קפא",
+   "read": "section on the practice",
+   "practice": "Individuals omitting Ochila la-Kel in the silent musaf of Rosh Hashanah",
+   "against": "Rambam's order of prayer (R. Chaim Brisker)",
+   "dir": "other",
+   "v": 1,
+   "he": "ראוי לכל אחד להתפלל כהש\"ץ, שהעיקר הוא כוונת הלב",
+   "end": "ומ\"מ לע\"ד אין להורות לרבים לשנות המנהג ולאומרו ביחיד",
+   "why": "Rambam implies individuals say it; he doubts this from the wording but concludes each should pray like the chazan, yet would not instruct the public to change."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ב",
+   "siman": "תרמה",
+   "read": "all",
+   "practice": "Saying sheva berachot with any new guest, not an important one",
+   "against": "Tosafot Ketubot 7b, Mordechai, Yam shel Shlomo, Chazon Ish",
+   "dir": "lenient",
+   "v": 2,
+   "he": "לכן ראוי להקפיד ולדאוג להביא פנים חדשות שמביאים רבוי שמחה",
+   "end": "מיהו כאמור אנו נוהגין להקל",
+   "why": "Tosafot require a guest who adds joy; he offers several defences of the lax custom but says one should still take care to bring such a guest."
+  }
+ ],
+ "screened_out": [
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "קלו",
+   "reason": "no common practice"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "קיג",
+   "reason": "list of rulings, practices only in passing"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "טז",
+   "reason": "reform of synagogue practice (organ)"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "לט",
+   "reason": "new custom being introduced, not yet kept"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "ק",
+   "reason": "siman not found in the edition used"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "קז",
+   "reason": "no common practice against a text"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "קלד",
+   "reason": "gentile-law usage, not a Jewish practice"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "נא",
+   "reason": "practice conflict only a passing few sentences"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "מא",
+   "reason": "no established practice (hair dyeing)"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "כה",
+   "reason": "no practice yet established"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "עג",
+   "reason": "custom mentioned only in passing"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "קסז",
+   "reason": "no practice"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק א",
+   "siman": "קנא",
+   "reason": "practice follows the books"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ב",
+   "siman": "קה",
+   "reason": "one-off departure sought, no common practice"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ה",
+   "siman": "יח",
+   "reason": "short glosses, practices only in passing"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ג",
+   "siman": "עג",
+   "reason": "no common practice"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "קכד",
+   "reason": "old practice no longer current"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק ב",
+   "siman": "כג",
+   "reason": "strikes: commercial usage and labor terms"
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ג",
+   "siman": "תיז",
+   "reason": "custom sets terms of marital earnings contract"
+  }
+ ]
+}

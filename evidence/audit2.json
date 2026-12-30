@@ -1,0 +1,376 @@
+{
+"items": [
+{
+"id": 1,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 2,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 3,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 4,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 5,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 6,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 7,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 8,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 9,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 10,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 11,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 12,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 13,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 14,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 15,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 16,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 17,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 18,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 19,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 20,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 21,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 22,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 23,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 24,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 25,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 26,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 27,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 28,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 29,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 30,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 31,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 32,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 33,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 34,
+"ok": false,
+"fix": "דאפשר שי\"ל דהוה כקטום כיון שמכוסה מכל צד, ולכן אין מקום ללמד להחמיר",
+"diff": "spelling/abbreviation"
+},
+{
+"id": 35,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 36,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 37,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 38,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 39,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 40,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 41,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 42,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 43,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 44,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 45,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 46,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 47,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 48,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 49,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 50,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 51,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 52,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 53,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 54,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 55,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 56,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 57,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 58,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 59,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 60,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 61,
+"ok": true,
+"fix": "",
+"diff": ""
+},
+{
+"id": 62,
+"ok": true,
+"fix": "",
+"diff": "found, but he is quoting someone else"
+}
+]
+}

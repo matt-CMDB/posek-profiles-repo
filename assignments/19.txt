@@ -1,0 +1,24 @@
+key | sample no. | book | volume | siman | length
+MAIN
+uziel | 4 | משפטי עוזיאל | כרך א - אורח חיים | כד | 15582 chars
+grodzenski | 4 | אחיעזר | חלק ג | עט | 18358 chars
+auerbach | 4 | מנחת שלמה | חלק א | לה | 8721 chars
+tzitz | 17 | ציץ אליעזר | חלק ג | י | 9729 chars
+auerbach | 10 | מנחת שלמה | תניינא (ב - ג) | קכח | 1898 chars
+grodzenski | 10 | אחיעזר | חלק ג | כג | 8146 chars
+uziel | 10 | משפטי עוזיאל | כרך א - יורה דעה | כד | 2207 chars
+igros | 23 | אגרות משה | אורח חיים חלק ד | יט | 2970 chars
+uziel | 16 | משפטי עוזיאל | כרך א - אורח חיים | א | 22258 chars
+grodzenski | 16 | אחיעזר | חלק ג | סט | 10912 chars
+auerbach | 16 | מנחת שלמה | תניינא (ב - ג) | יז | 32728 chars
+igros | 4 | אגרות משה | יורה דעה חלק ג | קלז | 1215 chars
+auerbach | 22 | מנחת שלמה | תניינא (ב - ג) | עא | 5208 chars
+grodzenski | 22 | אחיעזר | חלק א - אבן העזר | כא | 52060 chars
+uziel | 22 | משפטי עוזיאל | כרך ג - אורח חיים | נו | 8592 chars
+RESERVE (use only to replace a screened-out siman of the same posek, in this order)
+uziel | 28 | משפטי עוזיאל | כרך א - יורה דעה | ו | 10362 chars
+grodzenski | 28 | אחיעזר | חלק ב - יורה דעה | ג | 7398 chars
+auerbach | 28 | מנחת שלמה | תניינא (ב - ג) | כא | 4215 chars
+uziel | 34 | משפטי עוזיאל | כרך ד - חושן משפט | כח | 21972 chars
+grodzenski | 34 | אחיעזר | חלק ג | לז | 18016 chars
+auerbach | 34 | מנחת שלמה | חלק א | כד | 12678 chars

@@ -1,0 +1,338 @@
+{
+ "reader": 5,
+ "items": [
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "כט",
+   "read": "all",
+   "practice": "Eating from non-Jews' tin cans without immersing them",
+   "against": "Obligation to immerse vessels bought from non-Jews",
+   "dir": "lenient",
+   "v": 2,
+   "he": "וכל זה כתבתי רק להמליץ על המנהג שנתפשט שלא להצריך טבילה לקופסאות",
+   "end": "מ\"מ טוב יותר שהקונה את הקופסאות",
+   "why": "A correspondent objects that cans are full vessels needing tevilah. Weinberg builds several defences (Taz's not wishing to acquire, Maharshak's trade exemption), says they only justify the custom, and advises the scrupulous to intend not to acquire the can."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "פה",
+   "read": "all",
+   "practice": "Soaking butter three days before Pesach and then eating it on Pesach",
+   "against": "No posek knows it; salted butter and pagum-on-Pesach concerns",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ובמקום שנהגו כן הנח להם דמסתמא עשו כן על פי גדול",
+   "end": "הנח להם דמסתמא עשו כן על פי גדול",
+   "why": "Hoffmann finds the Posen and Breslau custom in no posek, though salted butter could be banned on Maharam Schick's reasoning. He explains the three-day soaking from Magen Avraham-type sources and lets it stand, having permitted it elsewhere only under pressure."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "ח",
+   "read": "all",
+   "practice": "Polish slaughterers pass an animal with embedded needle after straw probe",
+   "against": "Chullin 51 and nearly all poskim: treifah",
+   "dir": "lenient",
+   "v": 2,
+   "he": "אין לסמוך להתיר אם המחט תחוב ופיה נגד הסירכא ע\"י בדיקה הנ\"ל כי אם בהפ\"מ",
+   "end": "ראוי לכל בעל נפש להחמיר על עצמו",
+   "why": "Kereti allows some room, but Chullin and almost all poskim declare treifah. Hoffmann rejects the softer arguments and permits relying on the probe only for great loss, pressing need or fear of worse sin, advising the scrupulous to be strict."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך א",
+   "siman": "תריז",
+   "read": "all",
+   "practice": "Not shaving female converts' hair before immersion",
+   "against": "Rema YD 268, Rif, Gra: converts are shaved",
+   "dir": "lenient",
+   "v": 3,
+   "he": "וסומכין שעכו\"ם בזמנינו לאו עובדי ע\"ז נינהו, רק מנהג אבותיהם בידיהם",
+   "end": "ועיקר הטעם להקל הוא משום שאינם עובדי ע\"ז ממש",
+   "why": "Against the Rif and Gra's wording, Sternbuch explains that shaving applies to real idolaters or only removes interpositions, so today's omission is justified; for a male convert he still advises being strict."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ו",
+   "siman": "לג",
+   "read": "all",
+   "practice": "Praying shacharit before sunrise in winter to get to work",
+   "against": "SA OC 89: before netz only bedieved",
+   "dir": "lenient",
+   "v": 2,
+   "he": "אז רשאי להקדים להתפלל קודם הנץ כדי להתפלל בכוונה",
+   "end": "וראוי לעוררם להימנע מכך",
+   "why": "SA and many acharonim allow pre-sunrise prayer only after the fact. Sternbuch accepts it for workers who would otherwise pray hurriedly, but says those with no such need who join them should be urged to stop."
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ג",
+   "siman": "סג",
+   "read": "all",
+   "practice": "Eating peanuts on Pesach in many places",
+   "against": "Rema's kitniyot custom and its stated reasons",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ובמקום שליכא מנהג אין לאסור כי בדברים כאלו אין להחמיר",
+   "end": "ולאלו שיש להם מנהג ביחוד שלא לאכול פינאט אסור",
+   "why": "A correspondent objects that peanuts are sown like legumes and ground into flour. Feinstein answers that the kitniyot custom covers only what was actually adopted, so those without a specific custom may eat them."
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ה",
+   "siman": "טז",
+   "read": "practice section",
+   "practice": "Standing for Friday-night kiddush",
+   "against": "Rema OC 271:10 and SA: better to sit",
+   "dir": "other",
+   "v": 2,
+   "he": "ורק אלו שיש להם מנהג קבוע מאבותיהם לעמוד",
+   "end": "מסתבר שאין לו לשנות",
+   "why": "He says standing is not a halakhic custom against the Rema, and one should sit, while granting the Ari's kabbalistic reason weight; those with a fixed ancestral custom to stand need not change unless living among sitters."
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק יא",
+   "siman": "סב",
+   "read": "all",
+   "practice": "Women and girls wearing trousers in place of a skirt",
+   "against": "Lo yilbash: no man's garment on a woman",
+   "dir": "lenient",
+   "v": 0,
+   "he": "וע\"כ למעשה האיסור בחומרתו הוא על כל סוגי מכנסים שלובשים במקום שמלה",
+   "end": "",
+   "why": "Waldenberg rejects any heter drawn from Avnei Tzedek's winter undergarments, says every kind of trousers worn instead of a dress is forbidden, and calls for protest and removal of the practice."
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק כ",
+   "siman": "מ",
+   "read": "practice section",
+   "practice": "Eating new grain (chadash) from gentile fields outside Israel",
+   "against": "SA YD 293 and Gra: chadash forbidden everywhere",
+   "dir": "lenient",
+   "v": 3,
+   "he": "לדעתי נראה כמעט ברור שנהגו כך עפ\"י הוראתו להיתר של הב\"ח",
+   "end": "שתקע בזה יתד חזק להיתרא, ולא רק ליישוב המנהג לבד",
+   "why": "Sternbuch had sought excuses for Chassidic leniency; Waldenberg says it rests on the Bach as local authority, notes Rav Salant's stringency for flour brought to Israel, and cites Tzintz's full defence approvingly."
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "צט",
+   "read": "practice section",
+   "practice": "Courts ruling stringently in marriage matters against Maran",
+   "against": "Accepted authority of Shulchan Aruch (Maran) in Morocco",
+   "dir": "strict",
+   "v": 3,
+   "he": "דהלא אדרבא המנהג פשוט בכל בתי דינים לפסוק להחמיר בדבר ערוה היפך מר\"ן ז\"ל",
+   "end": "",
+   "why": "Against an earlier court which said Morocco always follows Maran, Messas marshals authorities (Simchat Yom Tov and others) that courts customarily adopt stringencies against Maran in erva, though here doubts allow relying on Maran."
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אורח חיים",
+   "siman": "כו",
+   "read": "all",
+   "practice": "Women adding pot-warmed cold water to the Sabbath stew",
+   "against": "SA OC 253, 318: cooking on Shabbat",
+   "dir": "lenient",
+   "v": 2,
+   "he": "נמצא לפי\"ז דיש להם על מה שיסמוכו",
+   "end": "ועכ\"ז נ\"ל דהירא את דבר ה', ופחד אלקים לנגד עיניו, ירחיק מדבר זה",
+   "why": "Cold water still below yad soledet is condemned outright; if hot but not fully boiled, he finds support in Rosh and Rashba for the practice, yet says the God-fearing should avoid it and teach the household to boil beforehand."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ג - יורה דעה",
+   "siman": "ו",
+   "read": "all",
+   "practice": "Returning to a vacated home within seven years, having left a peg",
+   "against": "Arizal's warning; Nehar Mitzrayim rejects the peg",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ולפי האמור דברי העולם בזה יש להם ע\"מ שיסמוכו",
+   "end": "ע\"כ סמוך לבו לא יירא",
+   "why": "Against Nehar Mitzrayim, who says the Arizal's warning cannot be evaded by leaving an object, Ovadia upholds the popular leniency with Chida, Palagi and others and tells the questioner to return."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ז - אורח חיים",
+   "siman": "מו",
+   "read": "all",
+   "practice": "Relying on a thirteen-year-old's presumed maturity without physical inspection",
+   "against": "Magen Avraham, Pri Megadim: presumption insufficient for Torah law",
+   "dir": "lenient",
+   "v": 3,
+   "he": "הילכך נ\"ל שאף לכתחלה אורויי מורינן להקל",
+   "end": "ורשאי הנער שהוא בן י\"ג שנים ללוש ולאפות מצת מצוה",
+   "why": "Against Magen Avraham and Pri Megadim, who would not rely on the presumption for Torah obligations, he marshals Maharik and later authorities who upheld Israel's custom and permits it even ab initio."
+  }
+ ],
+ "screened_out": [
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "ו",
+   "reason": "custom is Rema's own ruling; emergency suspension question"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "צח",
+   "reason": "cremated ashes: no defended practice"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "טו",
+   "reason": "bimah position; only reform synagogues depart"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "צט",
+   "reason": "sourceless wedding custom, two sentences, no text"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "א",
+   "reason": "borderline: bachelor shochet, custom versus custom, no contrary text"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "מד",
+   "reason": "kashering question, no practice"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "קז",
+   "reason": "annulment of marriage, no practice"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "צג",
+   "reason": "officiating for non-observant couple"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "יד",
+   "reason": "synagogue organ and women's partition; no conflict defended"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "קסב",
+   "reason": "abortion, no practice"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "לח",
+   "reason": "Sabbath tram riders: non-observant lapse"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "לו",
+   "reason": "new dairy factory arrangement, not a common practice"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ג (אבן העזר וחושן משפט)",
+   "siman": "נח",
+   "reason": "new gas timer device, no disputed practice"
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ה",
+   "siman": "קז",
+   "reason": "critique of one chametz sale document"
+  },
+  {
+   "posek": "igros",
+   "vol": "אבן העזר חלק א",
+   "siman": "נט",
+   "reason": "two local customs (shaving hair), no contrary text"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק טו",
+   "siman": "לב",
+   "reason": "short marginal notes; none weighs a disputed practice"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק יג",
+   "siman": "נב",
+   "reason": "kiddush on milah cup; no conflicting practice"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק ה - רמת רחל",
+   "siman": "מב",
+   "reason": "borderline: mourning apostate custom noted once, textual study"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "יורה דעה",
+   "siman": "נא",
+   "reason": "theoretical liver debate, no contested practice"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "כ",
+   "reason": "divorce fine question; practice only reported"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "יורה דעה",
+   "siman": "עה",
+   "reason": "letter written to him by another rabbi"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק א - יורה דעה",
+   "siman": "ג",
+   "reason": "incident ruling; custom only mentioned in passing"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ו - יורה דעה",
+   "siman": "כג",
+   "reason": "circumcision timing question, no contested practice"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ב - אבן העזר",
+   "siman": "טו",
+   "reason": "custom is Rema's own; bediavad question"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק י - אבן העזר",
+   "siman": "לד",
+   "reason": "spelling: custom against custom"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ה - יורה דעה",
+   "siman": "ה",
+   "reason": "din question; city practice endorsed in one sentence"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק א - יורה דעה",
+   "siman": "ה",
+   "reason": "milk-bread sale question, no defended practice"
+  }
+ ]
+}

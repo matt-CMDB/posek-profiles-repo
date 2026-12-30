@@ -1,0 +1,24 @@
+key | sample no. | book | volume | siman | length
+MAIN
+seridei | 1 | שרידי אש | חלק ב | מג | 2433 chars
+igros | 1 | אגרות משה | יורה דעה חלק ג | ד | 4044 chars
+shalom_messas | 1 | תבואות שמ"ש | אבן העזר | לה | 12313 chars
+ovadia | 1 | יביע אומר | חלק ט - אורח חיים | ג | 19171 chars
+tzitz | 1 | ציץ אליעזר | חלק כ | ע | 3970 chars
+shternbuch | 1 | תשובות והנהגות | כרך א | תקסז | 1302 chars
+melamed | 1 | מלמד להועיל | חלק ג (אבן העזר וחושן משפט) | לה | 2828 chars
+melamed | 13 | מלמד להועיל | חלק ב (יורה דעה) | סז | 8542 chars
+shternbuch | 13 | תשובות והנהגות | כרך ב | תרמג | 3857 chars
+tzitz | 13 | ציץ אליעזר | חלק יב | נו | 9764 chars
+ovadia | 13 | יביע אומר | חלק ו - אורח חיים | מ | 18613 chars
+shalom_messas | 13 | תבואות שמ"ש | אבן העזר | קל | 26563 chars
+igros | 13 | אגרות משה | אבן העזר חלק ה | מ | 6051 chars
+seridei | 13 | שרידי אש | חלק א | קא | 65095 chars
+RESERVE (use only to replace a screened-out siman of the same posek)
+seridei | 25 | שרידי אש | חלק א | מה | 1457 chars
+igros | 25 | אגרות משה | אורח חיים חלק ב | ל | 1903 chars
+shalom_messas | 25 | תבואות שמ"ש | אבן העזר | ל | 3091 chars
+ovadia | 25 | יביע אומר | חלק ה - חושן משפט | ג | 9324 chars
+tzitz | 25 | ציץ אליעזר | חלק יז | לו | 10736 chars
+shternbuch | 25 | תשובות והנהגות | כרך א | תקמא | 939 chars
+melamed | 25 | מלמד להועיל | חלק ב (יורה דעה) | לה | 1336 chars

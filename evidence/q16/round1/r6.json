@@ -1,0 +1,261 @@
+{
+ "reader": 6,
+ "items": [
+  {
+   "posek": "shalom_messas",
+   "vol": "יורה דעה",
+   "siman": "פא",
+   "read": "partial",
+   "practice": "Slaughterer is paid only for animals found kosher",
+   "against": "SA YD 18:18: take pay for treif too",
+   "dir": "lenient",
+   "v": 4,
+   "he": "הנראה ברור שלא נתקבלה הוראת מר\"ן בזה ונשארו נמשכים אחר המנהג הקדום",
+   "end": "עכ\"פ הרי המנהג הזה בתוקפו עומד עד היום",
+   "why": "Rambam, Rivash, Taz, Shakh and the Shulchan Arukh oppose it; he says the custom stands despite their outcry and that the Shulchan Arukh's ruling was never accepted, adding that Jews are not suspected of feeding treif for gain (Tur)."
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "ג",
+   "read": "partial",
+   "practice": "Court declares a rebellious wife's ketubah forfeit although not yet divorced",
+   "against": "A colleague's reading of SA: only upon divorce",
+   "dir": "other",
+   "v": 3,
+   "he": "שהוא היפך המנהג הפשוט ומעשים בכ\"י, והוא מיוסד יסוד חזק ואמיץ",
+   "end": "",
+   "why": "A colleague reads the Shulchan Arukh as forfeiting the ketubah only on divorce; he marshals Maharam, Rosh, Beit Yosef, Rema and earlier Moroccan rulings to show the court practice is the law."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ט - אורח חיים",
+   "siman": "טו",
+   "read": "all",
+   "practice": "Carrying a Torah scroll to a mourner's house for readings",
+   "against": "Yerushalmi/SA 135:14: scroll is not brought to people",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ולפי מש\"כ לעיל בשם האחרונים שגם הזוה\"ק לא מיירי אלא להוציאו בעידנא דריתחא, יש מקום לקיים המנהג",
+   "end": "מותר להביא ס\"ת לכבוד הצבור",
+   "why": "Yaavetz, the Zohar and Kaf HaChaim object; he relies on Maharam Padua and Rema (a prepared ark), on the honor of a congregation, and limits the Zohar, so the practice may continue."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ח - חושן משפט",
+   "siman": "ד",
+   "read": "all",
+   "practice": "Taking books out of Eretz Yisrael to the diaspora",
+   "against": "Yerushalmi Sanhedrin 3:9 forbids removing books",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ולפע\"ד נראה דשפיר יש להקל בזמן הזה להוציא ספרים הנדפסים בא\"י לחו\"ל",
+   "end": "והקונה ספרים בא\"י מהנדפסים שם, בזמנינו, רשאי להוציאם עמו לחו\"ל",
+   "why": "He argues from Chida, Maharam ibn Habib and a double doubt that the Yerushalmi does not apply to printed books; he stays stricter only for Torah scrolls written without condition and rare manuscripts."
+  },
+  {
+   "posek": "igros",
+   "vol": "יורה דעה חלק ג",
+   "siman": "נב",
+   "read": "partial",
+   "practice": "Wearing and putting on children a tallit katan below minimum size",
+   "against": "Required size for tzitzit obligation (Peri Megadim, Mishnah Berurah)",
+   "dir": "lenient",
+   "v": 2,
+   "he": "איכא טעם נכון למה שלוקחין בעד הקטנים אף לאלו שהגיעו לחינוך ד' כנפות שפחותין מכשיעור",
+   "end": "אבל יותר נכון לקנות להחייבין בחינוך",
+   "why": "He explains the custom (Rema's responsum, chinukh per Mordechai and later authorities) but says full size is better for children of age, and he himself wears a full-size wool one."
+  },
+  {
+   "posek": "igros",
+   "vol": "יורה דעה חלק ב",
+   "siman": "טו",
+   "read": "partial",
+   "practice": "American slaughterers do not inflate lungs that show no defect",
+   "against": "Rema YD 39:1: custom to inflate every lung",
+   "dir": "lenient",
+   "v": 3,
+   "he": "עכ\"פ לדינא למעשה יש להקל רק שלא לנפוח כשבדקו גם בדיקת חוץ ולא ראו שום ריעותא",
+   "end": "אבל בלא בדיקת חוץ אין להקל כלל",
+   "why": "Binding inherited custom would seem to require inflation; citing Chokhmat Adam and Simlah Chadashah and presuming the early American rabbis approved, he permits omitting it, though he insists on the external inspection (which he upholds against omission for calves)."
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "כח",
+   "read": "partial",
+   "practice": "Kiddush in synagogue even when no guests eat there",
+   "against": "SA OC 269: better not to; Rosh",
+   "dir": "strict",
+   "v": 3,
+   "he": "ואמנם יש טעם למנהג זה גם מצד הדין",
+   "end": "ומצוה זו חביבה מאוד על יראי ה' וחובבי מצוה, וחלילה לבטלה",
+   "why": "Against the Shulchan Arukh and Rosh he builds a legal case from Rashba, Ran, Rabbeinu Yonah and a Torah-level kiddush, and says the custom must be restored."
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "ט",
+   "read": "partial",
+   "practice": "Selling animals and meat to Jews who will violate dietary law",
+   "against": "Lifnei iver / mesayea (Rema, Shakh, Gra YD 151)",
+   "dir": "lenient",
+   "v": 4,
+   "he": "ומנהג זה למכור בעלי חיים אף לחשודים על נבילות וטריפות הוא נפוץ בכל תפוצות ישראל, וע\"כ, שצריך לחלק",
+   "end": "",
+   "why": "Because the sale is universal custom he concludes the law of assisting must distinguish before from during the sin, and reconciles Ritva, Rashi and Bach to fit; he calls the whole responsum theoretical."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "ו",
+   "read": "partial",
+   "practice": "Berlin slaughterers inflate only the cut-off lobe with the defect",
+   "against": "Custom and rabbis' view: inflate the whole lung",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ולבי לא כך ידמה, כי אדרבה ברור אצלי כשחר שהדבר מותר",
+   "end": "אין לפקפק כלל על בדיקה זו, שהיא בדיקה טובה ויפה",
+   "why": "Three rabbis forbid it; he shows from Simlah Chadashah, Rosh Ephraim and his own experiment that it is a sound examination, adds loss of money and R. Hildesheimer's authority."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "כ",
+   "read": "all",
+   "practice": "Some communities forbid eating stockfish (dried cod)",
+   "against": "Cod is plainly a permitted fish",
+   "dir": "strict",
+   "v": 3,
+   "he": "ובמקום דנהוג נהוג. אמנם באתרא דליכא מנהג",
+   "end": "אין טעם כלל לאסור",
+   "why": "Though cod is plainly permitted, he suggests the ban arose from a confusing trade name and lets it stand where practiced, while seeing no reason for it elsewhere."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ד",
+   "siman": "עה",
+   "read": "all",
+   "practice": "Continuing the third Shabbat meal after nightfall",
+   "against": "SA OC 299: some require stopping at dark",
+   "dir": "lenient",
+   "v": 3,
+   "he": "לדברינו הלוא אכילתו היא עונג שבת ומצוה, ולא צריך להפסיק",
+   "end": "וע\"כ יברך ויאכל פירות לעונג שבת ואינו חושש",
+   "why": "Against the view in the Shulchan Arukh he follows the Rema and explains that the eating is itself oneg Shabbat, extending this even to fruit that some authorities forbid."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך א",
+   "siman": "רכו",
+   "read": "partial",
+   "practice": "Some immerse on Shabbat in a mikveh heated by timer",
+   "against": "Decree against bathing in water heated on Shabbat",
+   "dir": "lenient",
+   "v": 2,
+   "he": "סוף דבר זהו קולא גדולה מאד, ודי לנו אם נתיר כשמתחמם מעצמו בשבת אף כשלא מגיע לחום יד סולדת בו",
+   "end": "ומחיתי שהטבילה בשבת בבוקר כה\"ג כעין מצוה הבאה בעבירה ואין להתיר הדבר",
+   "why": "He allows at most lukewarm self-heated water for a mitzvah, calls more a very great leniency, and forbids it where a gentile refilled the water on Shabbat."
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק י",
+   "siman": "ח",
+   "read": "all",
+   "practice": "Women refraining from prayer and blessings while menstruating",
+   "against": "Gemara, SA OC 88: a niddah is obligated",
+   "dir": "strict",
+   "v": 1,
+   "he": "ומתוך כך שחייבות בכך אין איפוא אפילו כמעט מקום של התחסדות בזה בהיות ומביאה לידי גרעון",
+   "end": "",
+   "why": "Citing Magen Avraham, Gra, Peri Chadash and others, he says extra piety has no place where it cancels obligatory prayer; staying away from synagogue he treats as mere pious custom. (Same siman also defends teaching girls Torah, at less length.)"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק כא",
+   "siman": "י",
+   "read": "partial",
+   "practice": "Father blesses lehakhniso before the circumcision, not between cut and peri'ah",
+   "against": "SA YD 265: recite between milah and peri'ah",
+   "dir": "other",
+   "v": 1,
+   "he": "באשר כי בכל נוהגין הספרדים לנהוג כמותו, וסייעתא מזה איפוא לדעתו של כת\"ר",
+   "end": "",
+   "why": "He reports that Jerusalem Ashkenazim already follow the Shulchan Arukh and finds support for his correspondent's view that the other practice should give way; the verdict is mild and much is reportage."
+  }
+ ],
+ "screened_out": [
+  {
+   "posek": "ovadia",
+   "vol": "חלק ט - אורח חיים",
+   "siman": "פב",
+   "reason": "notes on Kaf HaChaim; only brief mentions of customs"
+  },
+  {
+   "posek": "igros",
+   "vol": "אבן העזר חלק א",
+   "siman": "צח",
+   "reason": "no practice against a text"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "כג",
+   "reason": "custom only, no text against it"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "ו",
+   "reason": "unfamiliar local custom, no text against it named"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "קיז",
+   "reason": "one person's vow"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ג (אבן העזר וחושן משפט)",
+   "siman": "סה",
+   "reason": "textual question on the Haggadah"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "קז",
+   "reason": "only quotes sources; no treatment in own voice"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "ט",
+   "reason": "no common practice"
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך א",
+   "siman": "שצה",
+   "reason": "recommended conduct, no practice against a text"
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ג",
+   "siman": "סז",
+   "reason": "a one-off question, not a practice"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק יד",
+   "siman": "מט",
+   "reason": "bibliographic note; views quoted, no practice defended"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק ו",
+   "siman": "יח",
+   "reason": "theoretical defence of own earlier ruling, no practice"
+  }
+ ]
+}

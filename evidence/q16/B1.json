@@ -1,0 +1,385 @@
+{
+ "reader": "B1",
+ "items": [
+  {
+   "id": 1,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "דודאי יש לסמוך על אותם הפוס' ועל המנהג להתיר ע\"י קיסם",
+   "why": "He holds that the Shulchan Aruch (YD 113) requires placing, yet relies on Rema and others for a Jew's chip outside Eretz Yisrael because the custom had spread and no Jewish oven workers existed; the scrupulous abstain."
+  },
+  {
+   "id": 2,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "strict",
+   "he": "אבל לא במסים הנגבים להחזקת מוסדות העדה, שכולם נכנסים בגדר צדקה",
+   "why": "He reads the Bava Batra/Shulchan Aruch exemption as covering government and wall taxes, not communal charity, and adds custom (Mordechai) and the rabbi's accepted terms."
+  },
+  {
+   "id": 5,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ומשום כך אין אני מרהיב לאסור מה שהתירו הם",
+   "why": "He first objected from OC 75:3, then, learning that Hildesheimer and Hirsch allowed it, gathers subsidiary grounds (trei kalei, holy song, et la'asot) so the youth movement may continue."
+  },
+  {
+   "id": 6,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "הרי לנו דעת תורה ברורה מהגאון בעל ערוה\"ש דס\"ל דבט\"ק אין צריך שיעור כלל",
+   "why": "Against the Mishnah Berurah's measure he relies on the Arukh HaShulchan (Ritva, Nimmukei Yosef), adding Jerusalem pietists' practice and R. Frank's leaning."
+  },
+  {
+   "id": 9,
+   "fit": "weak",
+   "fit_why": "Only Sefer HaKaneh, on a different Kedushah, stands against it",
+   "v": 4,
+   "same_without": false,
+   "dir": "other",
+   "he": "ומי הוא זה ואיזה הוא אשר יוכל לשנות מנהג כזה שיש לו סמך",
+   "why": "He limits Sefer HaKaneh to Kedushah of Yotzer, invokes Rema mi-Fano, and insists the fathers' custom of standing cannot be changed."
+  },
+  {
+   "id": 10,
+   "fit": "weak",
+   "fit_why": "Rema already states the custom to continue eating",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ולפי מה שנתבאר ההיתר להמשיך הוא מפני שאכילתו מצות עונג שבת",
+   "why": "Following Rema over the stringent view in OC 299, he explains continuing as fulfilment of oneg and tosefet Shabbat."
+  },
+  {
+   "id": 13,
+   "fit": "weak",
+   "fit_why": "Custom creates implied consent, near to a commercial usage",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ובעצם אם ליכא מנהג, יש לו לשלם מה שנהנה מהלבישה",
+   "why": "Despite Bava Batra 46a and CM 136:2, he accepts use of the swapped coat where the custom reported by Arukh HaShulchan applies, and only until the owner is known; without it one would owe payment."
+  },
+  {
+   "id": 14,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "אבל לפי הנ\"ל מתיישב שפיר גם המנהג הזה בהיות ויש היכר והזכרה",
+   "why": "Against Torat Shabbat's Rambam-based objection he argues from sources: the special arrangement is a reminder, and Shulchan Aruch follows the Tur on coals."
+  },
+  {
+   "id": 17,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ולפע\"ד נראה דשפיר יש להקל בזמן הזה להוציא ספרים הנדפסים בא\"י לחו\"ל",
+   "why": "He permits printed books on Maharam ibn Habib, Chida and a double doubt about the Yerushalmi, but still forbids rare books and manuscripts."
+  },
+  {
+   "id": 18,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "המקיל לצרף אנשים כאלו למנין יש לו על מי שיסמוך, אך מי שיכול לילך",
+   "why": "Though by law (Peri Megadim, Chakham Tzvi) the violator does not count, he finds grounds for the lenient custom but says one who can pray elsewhere without shaming anyone should."
+  },
+  {
+   "id": 21,
+   "fit": "weak",
+   "fit_why": "Gemara describes the Tablets; it rules nothing on synagogue ornaments",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ולכתחילה נראה פשוט שראוי לרבע שיהא דומה יותר לצורת הלוחות",
+   "why": "He would not demand removal of the common rounded tablets, but says they should be squared to begin with and had them cut square for peace."
+  },
+  {
+   "id": 22,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "strict",
+   "he": "לאחר שהתחילו לנהוג שלא לרחוץ אף בצונן שנסתלק טעם דנראה כמיקר אסור מדינא",
+   "why": "He upholds the custom (Maharil, Terumat HaDeshen) against the Talmud's permission, rereading the Ritva/Tosafot dispute so that the later custom of not bathing itself makes postponed immersion forbidden."
+  },
+  {
+   "id": 25,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ומעתה אין לבטל המנהג שנהגו פה מצרים זה שנים רבות להקל",
+   "why": "He assembles views that shimur is rabbinic, plus pressing need and gentile livelihoods, so as not to overturn Egypt's custom against Rishonim-based requirements; still urges the devout to bake themselves."
+  },
+  {
+   "id": 26,
+   "fit": "weak",
+   "fit_why": "Shiltei HaGibborim and Rema already permit; opponents are not codified",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "אבל פאה נכרית מותרת בשופי ואין בה שום חשש",
+   "why": "Against Rav Ovadia Yosef and stringent acharonim he permits wigs on Rema, Shiltei HaGibborim and others, and rejects their arguments point by point."
+  },
+  {
+   "id": 29,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ראוי להקפיד ולדאוג להביא פנים חדשות שמביאים רבוי שמחה שאז אין חשש כלל",
+   "why": "He offers defences of the lax custom against Tosafot Ketubot 7b, Yam shel Shlomo and Chazon Ish, but says one should take care to bring a real new guest."
+  },
+  {
+   "id": 30,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "אין אנחנו יכולין למיפלג עלייהו ולשנות",
+   "why": "Though Menachot 32a and the Rosh prefer setumot, he argues the early scribes knowingly instituted the after-the-fact form for the sake of a fixed layout, so it may not be changed; suggests only the Rosh's small adjustment."
+  },
+  {
+   "id": 33,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ובאופן זה יש להניח המנהג, אכן אם הטהרה היא ביום הקבורה",
+   "why": "Against nearly all acharonim he builds a defence from Ritatz plus Rashi where the coffin was closed the previous day, but rejects the practice where it was closed on the burial day."
+  },
+  {
+   "id": 34,
+   "fit": "weak",
+   "fit_why": "Only plain permissibility stands against a local stringency",
+   "v": 4,
+   "same_without": false,
+   "dir": "strict",
+   "he": "ואתי לאחלופי ובמקום דנהוג נהוג",
+   "why": "Cod is plainly permitted, yet because some communities forbid it he supplies a reason (the name also covered non-kosher dried fish) and upholds it where customary."
+  },
+  {
+   "id": 37,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "אשר על כן אין לסמוך להתיר אם המחט תחוב ופיה נגד הסירכא ע\"י בדיקה הנ\"ל כי אם בהפ\"מ",
+   "why": "Against the slaughterers' probe (cf. Chullin 51, Peleti) he allows reliance only with great loss and pressing need, and even then says a scrupulous person should refrain."
+  },
+  {
+   "id": 38,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "הילכך נ\"ל שאף לכתחלה אורויי מורינן להקל",
+   "why": "Against Magen Avraham and Peri Megadim he shows from Maharik, Noda BiYehudah and many acharonim that the presumption of Rava suffices even for Torah law, adding a double doubt about lishmah kneading."
+  },
+  {
+   "id": 41,
+   "fit": "weak",
+   "fit_why": "New slaughterers' practice; opposed by some rabbis' view",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ולבי לא כך ידמה, כי אדרבה ברור אצלי כשחר שהדבר מותר",
+   "why": "He argues from Chullin, Rema 36 and his own experiment with a shochet that inflating only the affected lobe is a full examination, since we do not follow Behag."
+  },
+  {
+   "id": 42,
+   "fit": "no",
+   "fit_why": "Barely defends it; disputes its extent and supports the questioner",
+   "v": 1,
+   "same_without": null,
+   "dir": "other",
+   "he": "וסייעתא מזה איפוא לדעתו של כת\"ר שליט\"א בקונטרסו החשוב",
+   "why": "He reports that Jerusalem Ashkenazim in fact follow SA YD 265 and finds support for Rav Messas's objection to the other practice, without defending it or demanding change."
+  },
+  {
+   "id": 45,
+   "fit": "weak",
+   "fit_why": "Conflict is inferred; no authority actually forbids it",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ובמקום שנהגו כן הנח להם דמסתמא עשו כן על פי גדול",
+   "why": "Finding no source, he constructs reasons for the three-day soaking and presumes a great authority instituted it; he himself permitted it only under pressure."
+  },
+  {
+   "id": 46,
+   "fit": "weak",
+   "fit_why": "He presents it as a modern breach of modesty, not observant custom",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "וע\"כ למעשה האיסור בחומרתו הוא על כל סוגי מכנסים שלובשים במקום שמלה",
+   "why": "He rejects any leniency from Avnei Tzedek and others and declares all trousers in place of a skirt forbidden under lo yilbash and as immodest."
+  },
+  {
+   "id": 49,
+   "fit": "no",
+   "fit_why": "One shochet's new post, not a common or inherited practice",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "בנידון דידן יש כמה סניפים להיתר",
+   "why": "From Bach, Ritva and others he holds lifnei iver does not apply where the object itself is not forbidden, so he may slaughter though butchers skip the lung check."
+  },
+  {
+   "id": 50,
+   "fit": "weak",
+   "fit_why": "Only some people; he mostly addresses a gentile changing water",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ודי לנו אם נתיר כשמתחמם מעצמו בשבת אף כשלא מגיע לחום יד סולדת בו",
+   "why": "He tolerates lukewarm water warmed by itself (following R. Akiva Eger's note) but rejects hot water or a gentile's refilling, as contrary to the decree on Shabbat-heated water."
+  },
+  {
+   "id": 53,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "אולם לעיני כל ישראל הדת נתונה לברך",
+   "why": "Against Rambam, Shulchan Aruch's reasoning and the Ari, and though he usually follows Chida, he upholds the blessing from Rishonim plus long-standing custom, which overrides doubt about blessings."
+  },
+  {
+   "id": 54,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ובכן צריך למצוא טעם ויסוד לקולא זו שאחזו בה מבלי שמחו נגד זה הרבנים היראים",
+   "why": "Because everyone already eats from unimmersed tins despite the immersion law, he constructs grounds for them (no acquisition, disposable, commercial vessel), calling this a defense of the custom."
+  },
+  {
+   "id": 57,
+   "fit": "weak",
+   "fit_why": "Communities differ; both customs have textual backing",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ועכ\"פ לתירוץ סדר שבחות וזמירות הוא אומר, יש ליישב מנהג המתחילים",
+   "why": "Against Beit Yosef he cites Rashbatz, Peri Chadash, Magen Avraham and others permitting Mizmor Shir, notes objections, and concludes the custom can be justified on their reasoning."
+  },
+  {
+   "id": 58,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "וגם מאחר שאנן כבר מצאנו שנוהגין שלא לנפוח בלא ריעותא יש לנו לתלות",
+   "why": "First concluding Rema's custom binds America to inflate, he then reads Chochmat Adam and Simlah otherwise and presumes early rabbis sanctioned not inflating, permitting it with external inspection."
+  },
+  {
+   "id": 61,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ועכ\"פ לא נכון הדבר לעשות את עדתו מובדלת ומופרדת משאר קהילות ישראל",
+   "why": "Against Shulchan Aruch and Rosh he marshals Natronai, Rashba and Magen Avraham, and argues the community should restore kiddush like all Israel, adding public-educational reasons."
+  },
+  {
+   "id": 62,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "כיון שהוא דבר תמוה אולי נוהגין בטעות כי בפוסקים לא הוזכר מנהג זה",
+   "why": "He finds the custom cited by Mishnah Berurah puzzling, rejects the proposed justification, suggests it may be mistaken and requires eating a full grain kezayit."
+  },
+  {
+   "id": 65,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 1,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "אך מעולם אני תמה על המנהג בא\"י ועוד מקומות לברך גם ברכת שהחיינו",
+   "why": "He argues from Masechet Soferim and logic that no shehecheyanu belongs, leaves the Israeli practice with tzarich iyun, and advises a new fruit outside Israel."
+  },
+  {
+   "id": 66,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ובמקום שליכא מנהג אין לאסור כי בדברים כאלו אין להחמיר",
+   "why": "He explains that kitniyot covers only species people actually adopted, not every one sharing the reason (as potatoes show), so peanuts are permitted where no custom forbids them."
+  },
+  {
+   "id": 69,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "שלכן אין לך לשנות מנהגך ומנהג בית אביך להבדיל מעומד",
+   "why": "Against Tosafot and Shulchan Aruch he builds a defense of the common standing from Rashi, Agur and Rema, adds a proof from Yom Kippur circumcision, and says keep it."
+  },
+  {
+   "id": 70,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ולפי זה אלו שנוהגין דווקא לעמוד, אין זה מנהג מאחר דהוא דלא כהרמ\"א",
+   "why": "He says insisting on standing for home kiddush is no halachic custom, against Rema and unsupported by any authority, and all should sit."
+  },
+  {
+   "id": 73,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 5,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "הנראה ברור שלא נתקבלה הוראת מר\"ן בזה ונשארו נמשכים אחר המנהג הקדום",
+   "why": "Though Rambam, Rivash, Shulchan Aruch, Taz and Shakh protest, he holds Maran's ruling was never accepted and the old practice stands, adding that Jews are not suspected of feeding tereifot."
+  },
+  {
+   "id": 74,
+   "fit": "weak",
+   "fit_why": "Mentioned in passing within a question about a court oath",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ובזה וכיוצא בזה אין בו משום בחוקותיהם",
+   "why": "Against Nachalat Binyamin he cites Rav Hirsch's Frankfurt school enactment and, via the Gra that covering is only piety, holds that baring the head from courtesy is not chukot hagoyim."
+  }
+ ]
+}

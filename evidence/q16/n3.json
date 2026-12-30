@@ -1,0 +1,222 @@
+{
+ "reader": "n3",
+ "items": [
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "לז",
+   "read": "partial",
+   "practice": "Heter-mechira growers separate poor tithe, not second tithe, in Shemitah",
+   "against": "Tosafot Rid, Mishnah Yadayim, Rambam",
+   "dir": "lenient",
+   "v": 1,
+   "same_without": null,
+   "he": "אבל מ\"מ המנהג להפריש מפירות שביעית של נכרים שנגמ\"ל ביד ישראל רק מעשר עני ולא מעשר שני לענ\"ד ודאי תמוה",
+   "why": "Against the practice, which follows Rema and the Gra, he argues from the Mishnah in Yadayim, Rambam and Tosafot Rid that second tithe is due. He calls the custom puzzling and advises separating second tithe conditionally."
+  },
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "כה",
+   "read": "all",
+   "practice": "Not guarding pasteurised grape juice from a non-Jew's touch",
+   "against": "Talmudic 'cooked wine' as Rishonim describe it",
+   "dir": "lenient",
+   "v": 1,
+   "same_without": null,
+   "he": "ולכן חושבני דיש להקפיד ולהזהר בזה ממגע נכרי",
+   "why": "Many rely on Shulchan Arukh that boiled wine is unaffected. He argues from Rashba, Meiri and others that pasteurisation, which changes nothing perceptible, is not that cooking, and says one should be careful."
+  },
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "סב",
+   "read": "partial",
+   "practice": "Observant Jews trust each other on tithes without formal chaver acceptance",
+   "against": "Gemara's demai rules on non-chaverim",
+   "dir": "lenient",
+   "v": 3,
+   "same_without": true,
+   "he": "וכל המושג של דמאי אינו שייך כלל בזמננו",
+   "why": "The Gemara would treat anyone without chaver acceptance as unreliable. He explains that the decree presupposed that institution and a tithing majority of amei haaretz, so it no longer applies; he notes Chazon Ish's different route."
+  },
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "נו",
+   "read": "partial",
+   "practice": "Not tithing grapes bought to eat from non-Jews, then pressed",
+   "against": "Mabit's objection (and later acharonim)",
+   "dir": "lenient",
+   "v": 3,
+   "same_without": true,
+   "he": "לדברינו מצאנו טעם וסברא למנהג זה שיש לו על מה לסמוך",
+   "why": "Mabit and later authorities attacked the custom. From his own analysis of non-Jewish processing for fruit that needs no threshing floor, he supplies a rationale and says the custom has something to rely on."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "יד",
+   "read": "partial",
+   "practice": "Not calling a minor for aliyot other than seventh or maftir",
+   "against": "Mishnah and Rambam: a minor counts among the seven",
+   "dir": "strict",
+   "v": 4,
+   "same_without": false,
+   "he": "וכן ראוי להורות הלכה למעשה גם בכהן קטן ואין כהן גדול אחר בביהכ\"נ",
+   "why": "He concludes from the Mishnah and Rambam that a minor may read any of the seven. Yet because of the Ari (via Chida) and the old Jerusalem practice, which he reports seeing, he rules that way in practice."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "ז",
+   "read": "all",
+   "practice": "Chazzan delays the repetition for a slow worshipper or the rabbi",
+   "against": "Rema: do not wait, even for notables",
+   "dir": "lenient",
+   "v": 4,
+   "same_without": false,
+   "he": "דהואיל ונהגו בכך, כל הבא לבית הכנסת על דעת המנהג הוא בא, והרי זה כאלו פרשו שמחלו את כבודם וטרחתם",
+   "why": "He limits Rema to those who lengthen with additions, using Hagahot Maimoniyot, and for the custom Magen Avraham records of waiting for the rabbi argues that the congregation has thereby waived its trouble, so the custom must not be changed."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ב - יורה דעה",
+   "siman": "לב",
+   "read": "all",
+   "practice": "Women growing manicured nails and immersing without cutting them",
+   "against": "Rema: the accepted custom of cutting nails",
+   "dir": "lenient",
+   "v": 2,
+   "same_without": null,
+   "he": "ולכן אני אומר שמצוה וחובה על כל איש מישראל להזהיר את אשתו שתקצוף את צפורניה כדת וכהלכה",
+   "why": "He finds that nails need not be cut on the law itself and allows thorough inspection for women who would otherwise abandon immersion, but holds that the custom recorded by Rema still binds and women should cut."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "כ",
+   "read": "all",
+   "practice": "Jerusalem Sephardim sit by the ark with their backs to it",
+   "against": "Rule against turning one's back on the Torah",
+   "dir": "lenient",
+   "v": 3,
+   "same_without": true,
+   "he": "מטעמים אלו נהגו בני בבל כן, והופכין פניהם אל הצבור ואחוריהם אל ארון הקודש, וזהו כדין וכהלכה",
+   "why": "Against a correspondent who wanted it abolished, he shows from Rambam, the Tosefta, Shulchan Aruch and Taz that a raised or enclosed ark is a separate domain, answers Chavot Yair, and rebukes the attack on an old custom."
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ב - יורה דעה",
+   "siman": "יט",
+   "read": "partial",
+   "practice": "Burial society members taking burial fees",
+   "against": "No pay for a mitzvah; no profit from the dead",
+   "dir": "lenient",
+   "v": 2,
+   "same_without": null,
+   "he": "ומזה נראה דבאמת ראוי לתקן אשר הקברנים יטלו שכרם מקופת החברה ולא מהאבלים",
+   "why": "He explains pay for burial as compensation for lost work, citing Tashbetz and Tosafot, but rejects charging mourners and unlimited levies: diggers should be paid from the society fund, since pay for a mitzvah is forbidden."
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "נח",
+   "read": "all",
+   "practice": "Scribes make the tefillin shin attached to the leather",
+   "against": "Ruling of the acharonim against an attached shin",
+   "dir": "lenient",
+   "v": 2,
+   "same_without": null,
+   "he": "תמהתי על הסופרים שהמנהג בידיהם לעשות שין דבוקה נגד הכרעת האחרונים",
+   "why": "He objects that the scribes act against later authorities (Yeshuot Yaakov, Beit Yitzchak), while noting that reliance on Sefer HaTerumah that gluing counts as joining explains their leniency."
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "כ",
+   "read": "all",
+   "practice": "Levirate marriage no longer allowed; only chalitzah",
+   "against": "Gemara and Rishonim permitting yibbum",
+   "dir": "strict",
+   "v": 1,
+   "same_without": null,
+   "he": "אם אפשר הדבר ביבום אין שום ספק בדבר שאפשר שתתיבם ותתגרש אח\"כ",
+   "why": "Where the lame yavam may not perform chalitzah, he holds against the prevailing custom that yibbum, followed by divorce, is permitted, citing Ritva, Or Zarua and Beit Meir; otherwise he searches for a way to do chalitzah."
+  }
+ ],
+ "screened_out": [
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "קטו",
+   "reason": "learned orlah/sheviit notes; no contested practice"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "יח",
+   "reason": "practice is Rema/SA's own ruling; explains its reasons"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "סט",
+   "reason": "orlah analysis of transplants; no practice against texts"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "צו",
+   "reason": "reburial mourning custom only noted with tzarich iyun"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "י",
+   "reason": "refrigerator question; no contested practice presented"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "ס",
+   "reason": "tithing theory; no practice"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "נ",
+   "reason": "Pesach dentures query; no practice against texts"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "מז",
+   "reason": "muktzeh for second-day guests; no practice conflict"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "מג",
+   "reason": "theoretical bekhor/sheviit; custom only in passing"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "מ",
+   "reason": "handshake in land sale: commercial usage, excluded"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ב - יורה דעה",
+   "siman": "לה",
+   "reason": "blemish theory; no practice"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "יג",
+   "reason": "chalitzah credibility question; no practice conflict"
+  }
+ ]
+}

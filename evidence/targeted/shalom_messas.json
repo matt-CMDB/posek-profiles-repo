@@ -1,0 +1,265 @@
+{
+ "posek": "shalom_messas",
+ "searched": [
+  "כבתראי",
+  "אילו ראה",
+  "אילו היה רואה",
+  "המנהג",
+  "לשנות המנהג",
+  "לבטל המנהג",
+  "מנהג טעות",
+  "לא למעשה",
+  "להלכה ולא למעשה",
+  "להלכה ולמעשה נראה לי",
+  "לולי דברי",
+  "ולא מסתפינא",
+  "אם יסכימו",
+  "לחלוק על",
+  "לא נהירא לפקוצ\"ד",
+  "משום עיגונא",
+  "שעת הדחק"
+ ],
+ "notes": "Own-voice passages only. Excluded: YD 16 (a letter by R. Baruch Toledano); the 'אמינא ולא מסתפינא' passage in EH 92 (quoted from an earlier authority); the Noda BiYehudah's own disclaimer quoted in OH 58. Q5 has only 3 items (2 theoretical-only disclaimers, 1 practical reliance); 'להלכה ולא למעשה עד שיסכימו' formulas recur, and 'זהו הנ\"ל אם יסכימו מורי הוראה' (YD 3, 33, 55; EH 57) appears in search excerpts but those simanim were not opened. Counter-evidence searched for every question; Q9 counter is OH 25, Q11 counter is OH 50.",
+ "items": [
+  {
+   "q": "Q2",
+   "v": 3,
+   "vol": "יורה דעה",
+   "siman": "טו",
+   "he": "דלית הלכתא כבתראי לגבי קמאי אלא אי חזו לדברי קמאי ופליגי עלייהו, אבל אי לא חזו לקמאי",
+   "why": "States that the later authority prevails only if he saw the earlier one and disagreed; applied to the Knesset HaGedolah.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q2",
+   "v": 3,
+   "vol": "יורה דעה",
+   "siman": "כד",
+   "he": "אבל היכא דלא חזו להו, הלכתא כקמאי",
+   "why": "The same conditional rule, restated in a long exchange with R. Shlomo HaCohen.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q2",
+   "v": 3,
+   "vol": "אורח חיים",
+   "siman": "נח",
+   "he": "וכ\"ש אילו ראה להדיא בדברי הקדמונים להיפך דודאי לא היה סומך",
+   "why": "Argues that the Noda BiYehudah would have dropped his own leniency had he seen an earlier source to the contrary.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q2",
+   "v": 1,
+   "vol": "יורה דעה",
+   "siman": "כד",
+   "he": "שהרשב\"א והש\"ך והפמ\"ג שהוא אחרון גם לפר\"ח, כולם סוברים דהוי דרבנן, הכי נקטינן",
+   "why": "Counts the Peri Megadim's being later than the Peri Chadash in favour of following that side (alongside the Rashba).",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q2",
+   "v": 0,
+   "vol": "חושן משפט",
+   "siman": "מא",
+   "he": "וכוותייהו נקטינן, דהלכה כבתראי, ובפרט של' התקנה מסייעם",
+   "why": "Follows the later Moroccan rabbis because the law follows the later, after arguing that they must have seen the earlier rulings; the takkanah's wording also supports them.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q5",
+   "v": 0,
+   "vol": "יורה דעה",
+   "siman": "סג",
+   "he": "זהו הנ\"ל להלכה ולא למעשה עד ישקיף הרה\"ג על דברי המעטים",
+   "why": "Will not let his own ruling (mikveh by bathtub for a displaced community) be acted on until another authority reviews it.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q5",
+   "v": 0,
+   "vol": "אבן העזר",
+   "siman": "קז",
+   "he": "זהו הנ\"ל להלכה ולא למעשה עד שיסכימו חברי בעלי הוראה",
+   "why": "Mamzer ruling is theoretical only until colleagues agree.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q5",
+   "v": 3,
+   "vol": "אורח חיים",
+   "siman": "כה",
+   "he": "גם מנהגינו מצינו לו שפיר סעיד וסמיך",
+   "why": "Defends the daytime practice on his own reading of Rabbenu Yerucham, against the Beit Yosef's difficulty; own reading is the main ground, with textual backing.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q9",
+   "v": 3,
+   "vol": "אורח חיים",
+   "siman": "נ",
+   "he": "ולכן לפקוצ\"ד אין לשנות המנהג",
+   "why": "Keeps the existing custom, resting on the Baal HaTanya.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 0,
+   "vol": "אורח חיים",
+   "siman": "כה",
+   "he": "ומנהג בטעות הוא בלי ספק",
+   "why": "Declares a local Shabbat practice (returning pots at night) a mistaken custom and calls for protest.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q9",
+   "v": 3,
+   "vol": "אורח חיים",
+   "siman": "כה",
+   "he": "גם מנהגינו מצינו לו שפיר סעיד וסמיך",
+   "why": "In the same responsum he finds support for the daytime custom against an opposing difficulty.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 3,
+   "vol": "אורח חיים",
+   "siman": "נח",
+   "he": "וראיתי כל מה שמתאמץ ידידי הר\"מ יש\"ץ לשנות עלינו את הידוע והמקובל בידינו",
+   "why": "Rejects a colleague's attempt to overturn the received prohibition (chametz after Pesach to others), also citing the maxim to follow custom where law is unsettled.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 2,
+   "vol": "אבן העזר",
+   "siman": "צב",
+   "he": "נהגו לפשר בשבו' אלמנה גם בחייה בדבר מועט מן המועט, ועשינו מעשה מזה הרבה פעמים",
+   "why": "Relies on his court's practice of compromising over the widow's oath and reports acting on it often.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 3,
+   "vol": "יורה דעה",
+   "siman": "טו",
+   "he": "עכ\"ז מעלת האמת גברה אצלי נגד הכל, ובכיוצא בזה אין חולקין כבוד לרב",
+   "why": "Disputes a revered late Moroccan rabbi, saying truth outranks deference.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 2,
+   "vol": "יורה דעה",
+   "siman": "כד",
+   "he": "כי לא ראיתי שום דבר שיכריחני לחזור מסברתי",
+   "why": "Holds his position against a contemporary correspondent.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 3,
+   "vol": "יורה דעה",
+   "siman": "כד",
+   "he": "ועוד נ\"ל ברור שהפר\"ח אשתמיטיה דברי הרשב\"א",
+   "why": "Says the Peri Chadash overlooked a Rashba and would have retracted had he seen it.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 3,
+   "vol": "יורה דעה",
+   "siman": "נב",
+   "he": "לא נניח דעת כל הפוס' בדעת מר\"ן ז\"ל מקמי סברתו",
+   "why": "Refuses to set aside the majority reading of Maran for the Taz's view, against a colleague's appeal to the Taz's stature.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 0,
+   "vol": "אורח חיים",
+   "siman": "נ",
+   "he": "ובמה כחינו לחלוק על גאון גדול מפורסם בדורו",
+   "why": "Declines to disagree with the Baal HaTanya because of his stature.",
+   "kind": "statement",
+   "against": true
+  },
+  {
+   "q": "Q8",
+   "v": 4,
+   "vol": "יורה דעה",
+   "siman": "סג",
+   "he": "מ\"מ בשעת דחק וצורך גדול כזה כדאים הם כל הנך רבוותא המכשירים לסמוך עליהם",
+   "why": "Pressing need is what allows reliance on the lenient authorities (though still subject to review).",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q8",
+   "v": 4,
+   "vol": "אבן העזר",
+   "siman": "סו",
+   "he": "ואין לך שעת הדחק גדולה מזו, וכך חובתנו וכך יפה לנו",
+   "why": "Agunah danger is treated as the decisive emergency justifying a takkanah-contract without added stringencies.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q8",
+   "v": 0,
+   "vol": "יורה דעה",
+   "siman": "סג",
+   "he": "אבל להתיר איסורי תורה החמורים לא מצינו",
+   "why": "Refuses to let the hardship argument reach severe Torah prohibitions.",
+   "kind": "statement",
+   "against": true
+  },
+  {
+   "q": "Q7",
+   "v": 3,
+   "vol": "אבן העזר",
+   "siman": "סו",
+   "he": "עיניך תראינה דעיקר ההלכה היא להקל",
+   "why": "Rules that the basic law is lenient and applies it to protect women from becoming agunot.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q7",
+   "v": 3,
+   "vol": "יורה דעה",
+   "siman": "סג",
+   "he": "כדאים הם כל הנך רבוותא המכשירים לסמוך עליהם",
+   "why": "Relies on the lenient opinions in great need.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q7",
+   "v": 1,
+   "vol": "אבן העזר",
+   "siman": "סו",
+   "he": "צריך ודאי לעשות כל החומרות",
+   "why": "Where compliance costs no trouble, all the stringencies must be observed.",
+   "kind": "statement",
+   "against": true
+  }
+ ]
+}

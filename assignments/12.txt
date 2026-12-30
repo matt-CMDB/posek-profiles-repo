@@ -1,0 +1,24 @@
+key | sample no. | book | volume | siman | length
+MAIN
+tzitz | 12 | ציץ אליעזר | חלק י | נא | 6400 chars
+shternbuch | 12 | תשובות והנהגות | כרך ב | עד | 1584 chars
+melamed | 12 | מלמד להועיל | חלק א (אורח חיים) | פז | 3521 chars
+seridei | 12 | שרידי אש | חלק ב | עו | 3756 chars
+igros | 12 | אגרות משה | אורח חיים חלק ד | א | 1758 chars
+shalom_messas | 12 | תבואות שמ"ש | אורח חיים | לה | 16023 chars
+ovadia | 12 | יביע אומר | חלק ט - אבן העזר | כח | 4027 chars
+ovadia | 24 | יביע אומר | חלק א - אורח חיים | יא | 50187 chars
+shalom_messas | 24 | תבואות שמ"ש | אבן העזר | קכח | 20358 chars
+igros | 24 | אגרות משה | יורה דעה חלק ב | קנד | 2178 chars
+seridei | 24 | שרידי אש | חלק א | קד | 1286 chars
+melamed | 24 | מלמד להועיל | חלק ג (אבן העזר וחושן משפט) | טו | 2179 chars
+shternbuch | 24 | תשובות והנהגות | כרך ב | קה | 1448 chars
+tzitz | 24 | ציץ אליעזר | חלק יח | לח | 4270 chars
+RESERVE (use only to replace a screened-out siman of the same posek)
+tzitz | 36 | ציץ אליעזר | חלק טז | יז | 2978 chars
+shternbuch | 36 | תשובות והנהגות | כרך ג | קנד | 2616 chars
+melamed | 36 | מלמד להועיל | חלק ב (יורה דעה) | סח | 1337 chars
+seridei | 36 | שרידי אש | חלק א | צט | 1487 chars
+igros | 36 | אגרות משה | יורה דעה חלק א | רלה | 5993 chars
+shalom_messas | 36 | תבואות שמ"ש | אורח חיים | מא | 1222 chars
+ovadia | 36 | יביע אומר | חלק ז - אורח חיים | לג | 20157 chars

@@ -1,0 +1,1252 @@
+{
+ "coder": "13",
+ "items": [
+  {
+   "posek": "igros",
+   "n": 14,
+   "vol": "אורח חיים חלק ג",
+   "siman": "מד",
+   "read": "all",
+   "issue": "May an acquisition performed on Friday take effect on Shabbat?",
+   "ruling": "Neither R. Akiva Eiger's proofs nor the Terumat HaDeshen prove the point; in doubt be stringent, especially since R. Akiva Eiger forbade it, until clarified.",
+   "area": "OH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 0,
+     "he": "",
+     "why": "The stringency would fall without R. Akiva Eiger (responsum 159), a posek writing after 1800; he finds no proof from the Gemara either way."
+    },
+    "Q2": {
+     "v": 1,
+     "he": "ובפרט שכבר הורה זקן הגאון רעק\"א לאיסור",
+     "why": "Between the leniency of Terumat HaDeshen and Magen Avraham and R. Akiva Eiger's prohibition he follows the later view, without giving lateness as the reason."
+    },
+    "Q3": {
+     "v": 1,
+     "he": "ועיין בהגר\"א או\"ח סימן של\"ט דכתב ועוד",
+     "why": "He brings the Gra, Pri Megadim, Shach and Mishneh LaMelekh mostly as the argument needs them, with a few side references."
+    },
+    "Q4": {
+     "v": 4,
+     "he": "דקידושין ונישואין אינם שני קנינים שהצריכה תורה באשה",
+     "why": "He rereads Yoma 13 with the principle that nisuin is not an acquisition, and gives new accounts of why redeeming a firstborn is barred on Shabbat."
+    },
+    "Q5": {
+     "v": 1,
+     "he": "ולדינא ראיית רעק\"א ג\"כ אינה ראיה",
+     "why": "His analysis removes R. Akiva Eiger's proofs but he does not let it move the practical ruling."
+    },
+    "Q6": {
+     "v": 1,
+     "he": "אין ראיה לא לאיסור ולא להיתר",
+     "why": "He takes the stringent side out of doubt and leaves the lenient position standing."
+    },
+    "Q7": {
+     "v": 1,
+     "he": "ויש להחמיר בספק ובפרט",
+     "why": "Of the two views (Terumat HaDeshen permits, R. Akiva Eiger forbids) he takes the stricter."
+    },
+    "Q8": {
+     "v": 0,
+     "he": "",
+     "why": "No hardship, policy or social consideration enters the question of delayed effect."
+    },
+    "Q9": {
+     "v": null,
+     "he": "",
+     "why": "No custom bears on the question."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 3,
+     "he": "ולדינא ראיית רעק\"א ג\"כ אינה ראיה",
+     "why": "He rejects R. Akiva Eiger's proofs from Yoma 13 and the Yerushalmi."
+    },
+    "Q12": {
+     "v": 1,
+     "he": "ויש להחמיר בספק ובפרט",
+     "why": "The stringency rests on R. Akiva Eiger's ruling, with the general caution in doubt added to it."
+    },
+    "Q13": {
+     "v": 1,
+     "he": "עד שיבורר יותר בעה\"י",
+     "why": "The stringency is provisional, until the matter is further clarified."
+    },
+    "Q14": {
+     "v": 2,
+     "he": "שהאריך רעק\"א בתשובה סימן קנ\"ט, והביא בתחלה ראיה",
+     "why": "He starts from R. Akiva Eiger and Terumat HaDeshen and interleaves his own analysis of them."
+    },
+    "Q15": {
+     "v": 1,
+     "he": "קיום תנאי שלא במעשה אלא ממילא מותר גם לרעק\"א",
+     "why": "The ruling is general, with the condition that a stipulation fulfilling itself without any act is permitted even to R. Akiva Eiger."
+    }
+   }
+  },
+  {
+   "posek": "igros",
+   "n": 2,
+   "vol": "יורה דעה חלק ד",
+   "siman": "כד",
+   "read": "all",
+   "issue": "May an Israeli in a sparsely Jewish diaspora town work on the second festival day?",
+   "ruling": "No: a town with a few Jews is not a wilderness, so public work is forbidden even if he is not recognised as a Jew; differing court rulings in one city require an established local custom.",
+   "area": "YD",
+   "real_case": null,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 1,
+     "he": "אין להחשיבו כנמצא במדבר (שו\"ע או\"ח סימן תצ\"ו סעיף ג'",
+     "why": "The prohibition rests on Shulchan Aruch OC 496:3 and the Magen Avraham on whether the place counts as a wilderness."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "He reports no dispute between eras."
+    },
+    "Q3": {
+     "v": 0,
+     "he": "",
+     "why": "He cites only the Shulchan Aruch, Magen Avraham, two Talmud passages and his own book, each needed."
+    },
+    "Q4": {
+     "v": 3,
+     "he": "שההיתר דשתי בתי דינים מצריך שיהיה מנהג קבוע באותו עיר",
+     "why": "He reads Yevamot 14a to require a fixed custom in the city before two courts' practices may coexist."
+    },
+    "Q5": {
+     "v": 2,
+     "he": "ולא די בידיעה לחוד שיש בעולם עוד מנהגים",
+     "why": "His reading of the two-courts rule is needed to close off a leniency, alongside the Shulchan Aruch."
+    },
+    "Q6": {
+     "v": null,
+     "he": "",
+     "why": "He reports no dispute among authorities, only an argument he rejects."
+    },
+    "Q7": {
+     "v": 1,
+     "he": "ואסור לעשות מלאכה בפרהסיא ביו\"ט שני",
+     "why": "Facing a possible leniency and a prohibition, he forbids."
+    },
+    "Q8": {
+     "v": 0,
+     "he": "",
+     "why": "No hardship or social consideration is weighed."
+    },
+    "Q9": {
+     "v": 2,
+     "he": "דסוף סוף נכלל בתוך דיני העיר",
+     "why": "He applies the town's second-day observance to the visitor, with no source opposing."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "No outside knowledge; the remark that visitors were common is drawn from Pesachim 51b."
+    },
+    "Q11": {
+     "v": 0,
+     "he": "",
+     "why": "He disagrees with no named person."
+    },
+    "Q12": {
+     "v": 0,
+     "he": "",
+     "why": "One ground decides: the visitor falls under the town's law; the other remarks answer separate objections."
+    },
+    "Q13": {
+     "v": 3,
+     "he": "וגם כשאינו ניכר כיהודי עדיין אסור",
+     "why": "He states the prohibition firmly and extends it even to an unrecognised visitor."
+    },
+    "Q14": {
+     "v": 2,
+     "he": "ואין לטעון שהוי כל כך שכיח",
+     "why": "The Shulchan Aruch source and his own rebuttal of a counterargument from Yevamot are interleaved."
+    },
+    "Q15": {
+     "v": 1,
+     "he": "בן א\"י שנמצא בחו\"ל בעיר שדרים שם רק",
+     "why": "It is a general rule for any such visitor under the stated conditions."
+    }
+   }
+  },
+  {
+   "posek": "tzitz",
+   "n": 27,
+   "vol": "חלק ט",
+   "siman": "לב",
+   "read": "all (R. Welcz's appended letter excluded)",
+   "issue": "Is an etrog spotted or peeled from handling during Sukkot still valid?",
+   "ruling": "Valid: following the Chatam Sofer, marks that come from performing the mitzvah are its beauty, so there is no need to borrow another's etrog.",
+   "area": "OH",
+   "real_case": false,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 0,
+     "he": "",
+     "why": "The ruling stands on the Chatam Sofer's novella on Sukkah 36, a work after 1800; without it there is no leniency."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "He reports no two sides from different eras; the support and the question are not ranged by period."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "כן מצאתי עוד בשו\"ת זכר יהוסף להגרי\"ז שטערין ז\"ל",
+     "why": "He systematically gathers Terumat HaDeshen, Hitorerut Teshuva, Nefesh Chaya, Zecher Yehosef and others who bear on the Chatam Sofer."
+    },
+    "Q4": {
+     "v": 2,
+     "he": "אין הח\"ס בונה בכאן עיקר התירו משום גרדומין",
+     "why": "He resolves the Minchat Pittim's contradiction by distinguishing the Chatam Sofer's main reason from a supplementary one."
+    },
+    "Q5": {
+     "v": 1,
+     "he": "וגרדומין מזכיר רק לרווחא דמילתא",
+     "why": "His resolution only supports a ruling taken from the Chatam Sofer."
+    },
+    "Q6": {
+     "v": null,
+     "he": "",
+     "why": "He reports no real dispute on the validity itself."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "ואין צורך לחזר אחר אתרוג של חבירו",
+     "why": "Between the worry of those who borrow another etrog and the Chatam Sofer's permission he takes the lenient side."
+    },
+    "Q8": {
+     "v": 1,
+     "he": "ומחפשים בצער לקחת לצאת באתרוג חבירו",
+     "why": "He mentions people's distress as why the ruling is needed, not as a ground."
+    },
+    "Q9": {
+     "v": null,
+     "he": "",
+     "why": "No religious custom bears on the validity."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 1,
+     "he": "כן לפלא שלא הזכיר אפילו ממ\"ש בזה זקינו הגאון הח\"ס",
+     "why": "He answers the Minchat Pittim's objection and notes gaps in the Hitorerut Teshuva without rejecting a ruling."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "וא\"כ הרי יוצא דלפנינו סייעתא גדולה לדברי הח\"ס",
+     "why": "The Chatam Sofer's reason, the Terumat HaDeshen's remnants-of-a-mitzvah principle and Zecher Yehosef's reasoning each suffice."
+    },
+    "Q13": {
+     "v": 3,
+     "he": "אבל לפי הוראת הח\"ס הנ\"ל אין מקום לחששא בזה",
+     "why": "He says firmly that there is no room for concern."
+    },
+    "Q14": {
+     "v": 0,
+     "he": "",
+     "why": "He opens with the Chatam Sofer's words and rules from them, adding later support."
+    },
+    "Q15": {
+     "v": 1,
+     "he": "דגם אם כבר נעשה כעין מנומר ממשמוש היד מ\"מ הוא",
+     "why": "It is a general rule, limited only to marks arising from performing the mitzvah."
+    }
+   }
+  },
+  {
+   "posek": "ovadia",
+   "n": 2,
+   "vol": "חלק ב - אבן העזר",
+   "siman": "טו",
+   "read": "all",
+   "issue": "Scribe omitted a word before the names and rewrote the get without a new command; usable?",
+   "ruling": "He permits giving the second get even at the outset, since the names of husband and wife had not yet been written in the first and a fresh command is then only a stringency.",
+   "area": "EH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 1,
+     "he": "ועכ\"פ נראה מדבריהם שכל שלא נכתבו שם האיש והאשה",
+     "why": "The permission rests on the Get Pashut and similar pre-1800 authorities who limit the need for a new command once the names are unwritten."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "The sides of the dispute are each mixed in era, and he does not weigh by period."
+    },
+    "Q3": {
+     "v": 4,
+     "he": "ושוב ראיתי בפתחי תשובה (סי' קלג סק\"ג) שהביא",
+     "why": "He catalogues acharonim on the question and beyond it, including a digression on the sabbatical year in our time."
+    },
+    "Q4": {
+     "v": 2,
+     "he": "ולפע\"ד יש לחלק ביניהם שאם נכתבו בראשון",
+     "why": "He distinguishes, against the Yismach Lev, between a first get with the names written and one without."
+    },
+    "Q5": {
+     "v": 2,
+     "he": "יכולים ליתנו אף לכתחלה. הואיל ובכ\"ד חשבינן להאי מילתא כדיעבד",
+     "why": "His step that this already counts as after the fact is needed, together with earlier leniencies, to permit it at the outset."
+    },
+    "Q6": {
+     "v": 2,
+     "he": "אין להתיר לתת הגט השני לכתחלה, אא\"כ בשעה\"ד",
+     "why": "He gives different answers for names written and unwritten, and for ordinary and pressing cases."
+    },
+    "Q7": {
+     "v": 4,
+     "he": "סוף דבר נלע\"ד להקל בנ\"ד ליתנו להתחלה",
+     "why": "Among a blanket stringency, leniency only after the fact, and his own, he goes furthest by permitting it at the outset."
+    },
+    "Q8": {
+     "v": 0,
+     "he": "",
+     "why": "No hardship or social consideration is used for this case."
+    },
+    "Q9": {
+     "v": 1,
+     "he": "מ\"מ הבו דלא להוסיף עלה, להחמיר אפילו לא סיים כל התורף",
+     "why": "He accepts the practice of requiring a new command but refuses to extend it to this case."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 3,
+     "he": "ולפע\"ד יש לחלק ביניהם שאם נכתבו בראשון",
+     "why": "He rejects the Yismach Lev's equation of the two cases."
+    },
+    "Q12": {
+     "v": 1,
+     "he": "אין שום יסוד לחומרא זו מדין הגמרא והפוסקים הראשונים",
+     "why": "One sufficient ground, that before the names a new command is a baseless stringency, is surrounded by further support."
+    },
+    "Q13": {
+     "v": 2,
+     "he": "סוף דבר נלע\"ד להקל בנ\"ד",
+     "why": "The conclusion is stated plainly, as it seems to him."
+    },
+    "Q14": {
+     "v": 1,
+     "he": "ומרן פסק בסדר הגט (קנד, סנ\"ד) שאם נמצא פיסול בגט",
+     "why": "He opens with the Shulchan Aruch and works mostly through precedent, adding his own distinction."
+    },
+    "Q15": {
+     "v": 1,
+     "he": "כיון שעדיין לא כתב שמות האיש והאשה בגט הראשון",
+     "why": "The ruling holds generally under the condition that the names were not yet written."
+    }
+   }
+  },
+  {
+   "posek": "melamed",
+   "n": 6,
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "לט",
+   "read": "all",
+   "issue": "May a Jew act as agent selling margarine and non-kosher meat for a non-Jewish firm?",
+   "ruling": "Permitted: the meat never reaches the agent, brokerage is neither buying nor selling, and Mikhtam LeDavid allows it; the firm's withholding the whole agency is an added consideration.",
+   "area": "YD",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 1,
+     "he": "אני אומר שראוי לסמוך על דברי גאון זה ולהתיר סרסרות דילן",
+     "why": "The ruling leans chiefly on the Mikhtam LeDavid of David Pardo, an acharon before 1800, with the Taz and Arukh HaShulchan."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "The permitting and forbidding sides are not clearly from different eras and he does not weigh by period."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "וראיתי בספר עיקרי הד\"ט י\"ד סי' י\"ז שהביא",
+     "why": "He collects Beit Yitzchak, Ikrei HaDat, Mikhtam LeDavid, Arukh HaShulchan, Birkei Yosef, Shoel uMeshiv and others."
+    },
+    "Q4": {
+     "v": 2,
+     "he": "מ\"מ בנ\"ד דהוא רק סרסור יש ליקח סברא זו לסניף",
+     "why": "He adapts the Arukh HaShulchan's mixed-stock defence to a broker even where the forbidden trade equals the permitted."
+    },
+    "Q5": {
+     "v": 2,
+     "he": "כיון דהסחורה אינה באה לידי האגענט כלל",
+     "why": "His own reasons, applying the Rashba's concern about eating, are needed beside the earlier permissions."
+    },
+    "Q6": {
+     "v": 1,
+     "he": "אמנם בשם מכתם לדוד סי' י\"ד הביא שמותר",
+     "why": "He adopts the permitting side and leaves the forbidding sources standing without refuting them."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "ואף לענ\"ד נראה להתיר בנ\"ד",
+     "why": "Between the Ikrei HaDat's prohibition and the Mikhtam LeDavid's permission he takes the lenient side."
+    },
+    "Q8": {
+     "v": 2,
+     "he": "ואם לא יקבל עליו להתעסק גם בנבלות הבית מסחר לא יתן לו אגענטור",
+     "why": "The loss of the whole agency is offered as a supporting consideration."
+    },
+    "Q9": {
+     "v": null,
+     "he": "",
+     "why": "No religious or court custom bears on the case."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 3,
+     "he": "אני אומר שראוי לסמוך על דברי גאון זה ולהתיר סרסרות דילן",
+     "why": "He sides with Pardo against the Ikrei HaDat's prohibition, though without refuting it point by point."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "מ\"מ בנ\"ד דהוא רק סרסור יש ליקח סברא זו לסניף",
+     "why": "The precedent and the argument from the goods never reaching him each support it, with the loss argument as an added adjunct."
+    },
+    "Q13": {
+     "v": 2,
+     "he": "ואף לענ\"ד נראה להתיר בנ\"ד",
+     "why": "The permission is stated plainly, as it seems to him."
+    },
+    "Q14": {
+     "v": 1,
+     "he": "וראיתי בספר עיקרי הד\"ט י\"ד סי' י\"ז שהביא בשם גור אריה",
+     "why": "He works mostly from precedent, adding his own two reasons in the middle."
+    },
+    "Q15": {
+     "v": 1,
+     "he": "כיון דהסחורה אינה באה לידי האגענט כלל",
+     "why": "It holds for agency of this kind, on the ordinary condition that the goods do not pass through the agent."
+    }
+   }
+  },
+  {
+   "posek": "shternbuch",
+   "n": 26,
+   "vol": "כרך ב",
+   "siman": "פג",
+   "read": "all",
+   "issue": "May a deaf man who hears through a hearing aid be called up to the Torah?",
+   "ruling": "He may: the Torah reading serves Torah study, so hearing this way suffices; in an unclear law one does not bar him forever, and the custom is to call him occasionally.",
+   "area": "OH",
+   "real_case": null,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 4,
+     "he": "שקריאת התורה שאני שעיקרה לקיום המצוה דתלמוד תורה",
+     "why": "The permission rests on his own argument about what the Torah reading is for."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "He reports no dispute between eras."
+    },
+    "Q3": {
+     "v": 0,
+     "he": "",
+     "why": "He cites only the Peri Megadim and the concepts the argument needs."
+    },
+    "Q4": {
+     "v": 2,
+     "he": "שקריאת התורה שאני שעיקרה לקיום המצוה דתלמוד תורה",
+     "why": "He distinguishes the Torah reading from other hearing duties such as a recording."
+    },
+    "Q5": {
+     "v": 3,
+     "he": "ושפיר כיון ששמע מותר לברך",
+     "why": "His distinction is the main ground, backed by the custom and the rule of acting for God."
+    },
+    "Q6": {
+     "v": null,
+     "he": "",
+     "why": "He reports no dispute among authorities."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "ושפיר כיון ששמע מותר לברך",
+     "why": "Between barring him as a blessing in vain and calling him up, he takes the lenient side."
+    },
+    "Q8": {
+     "v": 3,
+     "he": "ולא נמנע אותו לעולם מלקרוא בתורה",
+     "why": "Because the law is unclear, the need not to exclude him permanently from the reading is a ground."
+    },
+    "Q9": {
+     "v": 2,
+     "he": "וכמדומני שהמנהג דקורין אותו לפרקים ולא קפדינן",
+     "why": "He follows the reported practice of calling such a man, with no source clearly opposing."
+    },
+    "Q10": {
+     "v": 2,
+     "he": "המומחים מאשרים שפעולת המכונה הוא כעין טייפריקורדער",
+     "why": "Experts' account of how the device reproduces sound sets the facts of the question."
+    },
+    "Q11": {
+     "v": 1,
+     "he": "ומיהו דבריו צ\"ב שאינו דומה לסומא",
+     "why": "He raises a difficulty with the Peri Megadim at Orach Chaim 139."
+    },
+    "Q12": {
+     "v": 3,
+     "he": "כשהדין אינו מבורר דעת לעשות לה' הפרו תורתך",
+     "why": "His distinction leaves a doubt, which the principle of acting for God and the custom help to close."
+    },
+    "Q13": {
+     "v": 1,
+     "he": "וכמדומני שהמנהג דקורין אותו לפרקים",
+     "why": "The language is tentative throughout."
+    },
+    "Q14": {
+     "v": 3,
+     "he": "ומיהו שוב עיינתי בדבר, ומסתברא",
+     "why": "His own reasoning comes first, with custom and the Peri Megadim brought afterwards."
+    },
+    "Q15": {
+     "v": 1,
+     "he": "הלוא גם בו יש סברא למצות ת\"ת שיוצא בשמיעה שלו",
+     "why": "It applies generally to a man who hears through such a device."
+    }
+   }
+  },
+  {
+   "posek": "shalom_messas",
+   "n": 3,
+   "vol": "אבן העזר",
+   "siman": "קכו",
+   "read": "all",
+   "issue": "May a husband who strayed force divorce on his first wife?",
+   "ruling": "No: the Moroccan rabbinical council rightly stopped such divorces, since without unchastity or cause a man may not divorce, and the precedents for leniency concern blameless husbands.",
+   "area": "EH",
+   "real_case": false,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 1,
+     "he": "והלכה פסוקה היא לא יגרש אדם אשתו אא\"כ מצא ערות דבר",
+     "why": "The ruling rests on the settled law of Gittin 90a, following Beit Hillel, that divorce needs cause."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "He reports no dispute divided by era."
+    },
+    "Q3": {
+     "v": 0,
+     "he": "",
+     "why": "He cites only the correspondent's proofs, to answer them, and references to his own responsa."
+    },
+    "Q4": {
+     "v": 2,
+     "he": "דההיא דחו\"ש איירי לכוף את האיש לגרש",
+     "why": "He distinguishes the proofs from Maharashdam, the Taz and others as concerning a blameless husband."
+    },
+    "Q5": {
+     "v": 2,
+     "he": "ובפרט שהפוס' הנז' עצמם מדברים בסתם אנשים כשרים",
+     "why": "His distinctions are needed, beside the basic law and the council's measure, to dispose of the precedents."
+    },
+    "Q6": {
+     "v": 0,
+     "he": "",
+     "why": "He adopts the council's position and argues that the correspondent is entirely wrong."
+    },
+    "Q7": {
+     "v": 1,
+     "he": "רק מפני שנתן עיניו בבנות הארץ, לא תעשינה ידיו תושיה",
+     "why": "Between allowing and refusing the divorce he refuses."
+    },
+    "Q8": {
+     "v": 4,
+     "he": "ואם באנו להניח הענין כמות שהיה, לא הנחת בת לא\"א",
+     "why": "The social harm of men exchanging wives and the injustice to the wife drive the argument."
+    },
+    "Q9": {
+     "v": 0,
+     "he": "",
+     "why": "He endorses dropping the earlier court practice of letting a man divorce by paying the ketubah, as contrary to the law in present conditions."
+    },
+    "Q10": {
+     "v": 1,
+     "he": "ובזה משפט תורתנו הקדושה הוא מחמיר מאד על הבעל יותר מחקי המדינה",
+     "why": "He refers in passing to how state law treats divorce, to contrast it."
+    },
+    "Q11": {
+     "v": 2,
+     "he": "ולפקוצ\"ד אין שום ריח ראיה מהם כלל",
+     "why": "He rejects the proofs brought by his contemporary correspondent."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "רק העמידה הדבר על הדין",
+     "why": "The basic law, the council's measure and the social harm each support the refusal."
+    },
+    "Q13": {
+     "v": 4,
+     "he": "ישתקע הדבר ולא יאמר ח\"ו",
+     "why": "He dismisses the contrary view as something that must not be said."
+    },
+    "Q14": {
+     "v": 3,
+     "he": "והנסיון הוכיח בבית דיננו הצדק",
+     "why": "He argues first from his court's experience and reason, and takes up precedents afterwards."
+    },
+    "Q15": {
+     "v": 2,
+     "he": "אבל בלא ערוה ובלא דבר, רק מפני שנתן עיניו",
+     "why": "It concerns the class of husbands at fault; where the wife is at fault the court allows divorce."
+    }
+   }
+  },
+  {
+   "posek": "seridei",
+   "n": 1,
+   "vol": "חלק ב",
+   "siman": "מג",
+   "read": "all",
+   "issue": "Whether to keep custom of immersing Friday before nightfall on seventh day",
+   "ruling": "Keep it: better let women immerse by day than risk Sabbath violations, provided they arrive after dark, and do not abolish earlier rabbis' custom; women who choose night immersion are blessed.",
+   "area": "YD",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 1,
+     "he": "בסדרי טהרה שם וכן בחכמת אדם שם כתבו, שאם היתה מתביישת",
+     "why": "The leniency is built on the Bach, Sidrei Taharah and Chokhmat Adam, acharonim of about or before 1800."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "Both sides of the dispute are chiefly acharonim, and he does not weigh by period."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "וכן החכם צבי ובתשובת עבודת הגרשוני מפרשים",
+     "why": "In a short letter he gathers the authorities on both sides, from Shulchan Aruch and Shach to Chatam Sofer and Taharat Yisrael."
+    },
+    "Q4": {
+     "v": 2,
+     "he": "מ\"מ נראה דדוקא בבית אחר, שיש לחשוש לסרך בתה",
+     "why": "He limits the Chatam Sofer's ban to another house, so that going to the synagogue is allowed."
+    },
+    "Q5": {
+     "v": 2,
+     "he": "בתה של אשה אחרת, אבל לביהכנ\"ס מותרת",
+     "why": "His distinction is needed for the arrangement he permits, beside the earlier leniencies and the custom."
+    },
+    "Q6": {
+     "v": 3,
+     "he": "אבל הנשים שרוצות להחמיר על עצמן, לא רק שמותרות אלא",
+     "why": "He rules leniently but says women who keep the stricter view are to be blessed."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "ולכן טוב יותר להתיר להן לטבול מבעוד יום",
+     "why": "Against the Shulchan Aruch and Shach, and beyond the duress cases, he permits daytime immersion."
+    },
+    "Q8": {
+     "v": 3,
+     "he": "שקרוב מאד לבוא לכמה איסורים של חילול שבת",
+     "why": "The likelihood of Sabbath violations from hair-dressing is a needed ground for preferring daytime immersion."
+    },
+    "Q9": {
+     "v": 3,
+     "he": "אין לבטל את המנהג שנהגו הרבנים הקודמים להקל",
+     "why": "He defends the local lenient custom although the Shulchan Aruch and Shach are stricter."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "Only the ordinary facts of current practice enter."
+    },
+    "Q11": {
+     "v": 1,
+     "he": "ואף שהחתם סופר אסר לטובלת ביום ז' להיכנס לבית אחר",
+     "why": "He narrows the Chatam Sofer's prohibition."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "ויש בזה חשש שאתה מוציא לעז על הדורות הראשונים",
+     "why": "The risk to the Sabbath and the duty not to discredit earlier practice each support keeping the custom."
+    },
+    "Q13": {
+     "v": 2,
+     "he": "ולכן טוב יותר להתיר להן לטבול",
+     "why": "He states the ruling plainly, without emphasis or hesitation."
+    },
+    "Q14": {
+     "v": 1,
+     "he": "הן כל טוב ראתה עינו דעות המחמירים ודעות המקילים",
+     "why": "He works mainly from the precedents on both sides, adding his own considerations."
+    },
+    "Q15": {
+     "v": 2,
+     "he": "והנה בנשים שבזמננו הלהוטות אחרי קישוט שערותיהן",
+     "why": "It is tied to women of this time and to a community with this established custom."
+    }
+   }
+  },
+  {
+   "posek": "tzitz",
+   "n": 1,
+   "vol": "חלק כ",
+   "siman": "ע",
+   "read": "all",
+   "issue": "Is a jeweller liable for a customer's bracelet stolen from his shop by armed robbers",
+   "ruling": "Exempt: armed robbery is unavoidable accident (Netivot), and he guarded it in the locally customary way the owner implicitly accepted; her delay in claiming insurance adds a further consideration.",
+   "area": "HM",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 0,
+     "he": "",
+     "why": "Both main grounds rest on works of about 1800 or later: Netivot HaMishpat 303:2 on armed robbers and Arukh HaShulchan 303:7 on customary guarding."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "He reports no dispute between eras."
+    },
+    "Q3": {
+     "v": 0,
+     "he": "",
+     "why": "He cites only the Shulchan Aruch, Netivot, Sma, Arukh HaShulchan and his own responsum, as needed."
+    },
+    "Q4": {
+     "v": 1,
+     "he": "וא\"כ דון מינה לבזמנינו שידוע לכל דכשנותנים לאומן לתקן",
+     "why": "He applies the Sma's rule on changed conditions of safekeeping to a modern jeweller's locked shop."
+    },
+    "Q5": {
+     "v": null,
+     "he": "",
+     "why": "Q4 is below 2."
+    },
+    "Q6": {
+     "v": null,
+     "he": "",
+     "why": "He reports no dispute among authorities."
+    },
+    "Q7": {
+     "v": null,
+     "he": "",
+     "why": "This is a dispute between two parties about money."
+    },
+    "Q8": {
+     "v": 0,
+     "he": "",
+     "why": "No hardship or policy consideration is used."
+    },
+    "Q9": {
+     "v": null,
+     "he": "",
+     "why": "Only commercial practice of safekeeping bears, which is not religious or court custom."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "Only the facts of the case are used."
+    },
+    "Q11": {
+     "v": 0,
+     "he": "",
+     "why": "He disagrees with no one."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "שנית, נראה דישנו לפנינו נימוק שני חשוב לפטור את הנתבע",
+     "why": "Armed robbery and customary guarding are each offered as sufficient to exempt, the second even for ordinary thieves."
+    },
+    "Q13": {
+     "v": 3,
+     "he": "ויש לפטור את הנתבע מכל תשלום שהוא",
+     "why": "He states the exemption firmly and completely."
+    },
+    "Q14": {
+     "v": 1,
+     "he": "והנה הלכה פסוקה היא בחו\"מ סימן ש\"ו סעי' א'",
+     "why": "He proceeds from the Shulchan Aruch and its commentaries, adding his own inference about present practice."
+    },
+    "Q15": {
+     "v": 3,
+     "he": "לכן יש לפטור את הנתבע מלשלם כל תשלומי כסף",
+     "why": "It is a court verdict on this defendant and these facts."
+    }
+   }
+  },
+  {
+   "posek": "seridei",
+   "n": 2,
+   "vol": "חלק א",
+   "siman": "יג",
+   "read": "all",
+   "issue": "May the Torah be read again after listeners intended not to fulfil the duty?",
+   "ruling": "Permitted: despite several doubts about a needless blessing, the explicit intention joins the Noda BiYehuda's view that the scroll may be read again; six such listeners suffice.",
+   "area": "OH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 1,
+     "he": "עפ\"י דברי הנו\"ב מהד\"ת ח' או\"ח סי' ט\"ו",
+     "why": "The permission falls without the Noda BiYehudah, an eighteenth-century authority, after his own objections had pointed to stringency."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "The opposing views on intention are mainly Rishonim on both sides, with acharonim on each."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "וגם הפמ\"ג בפתיחה הכוללת כתב, שרבים חולקים",
+     "why": "He marshals Rishonim from Tosafot to Ra'ah and many acharonim for and against."
+    },
+    "Q4": {
+     "v": 2,
+     "he": "בנידון דידן י\"ל, שהעומדים בשעת קריאת התורה מעשיהם מוכיחים",
+     "why": "He argues from later sources that the listeners' conduct shows intent, overriding their thought not to fulfil."
+    },
+    "Q5": {
+     "v": 1,
+     "he": "ועדיין אני עומד בדעתי הראשונה, שדי אם יש ו' אנשים",
+     "why": "His own arguments are tried and mostly set aside; the decision rests on the Noda BiYehudah and the later consensus on six."
+    },
+    "Q6": {
+     "v": 1,
+     "he": "ואף שיש לפקפק בדבריו, מ\"מ במקום שנתכוונו בפירוש",
+     "why": "He permits while leaving the contrary considerations and doubts standing."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "אחרי העיון נ\"ל להתיר לקרוא פעם שני'",
+     "why": "Between forbidding for fear of a needless blessing and permitting he takes the lenient side."
+    },
+    "Q8": {
+     "v": 0,
+     "he": "",
+     "why": "No hardship or social consideration is weighed."
+    },
+    "Q9": {
+     "v": null,
+     "he": "",
+     "why": "The custom about taking out a scroll twice appears only inside a cited source."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 1,
+     "he": "ואף שיש לפקפק בדבריו",
+     "why": "He raises doubts about the Noda BiYehudah and difficulties with the correspondent's reasoning without rejecting them."
+    },
+    "Q12": {
+     "v": 4,
+     "he": "ודאי יש לצרף דעת הנו\"ב הנ\"ל ולהתיר",
+     "why": "He expressly combines the intention not to fulfil with the Noda BiYehudah's view, neither trusted alone."
+    },
+    "Q13": {
+     "v": 2,
+     "he": "אחרי העיון נ\"ל להתיר לקרוא פעם שני'",
+     "why": "He states it as how it appears to him after reflection."
+    },
+    "Q14": {
+     "v": 1,
+     "he": "נתכוין למה שהביא הר\"י בסוף פ\"ק דברכות בשם רבנו שמואל",
+     "why": "He works chiefly through precedents, interjecting his own suggestions."
+    },
+    "Q15": {
+     "v": 2,
+     "he": "ובנידון דידן מותר בששה שנתכוונו שלא לצאת",
+     "why": "It concerns a remedy where the first reading was defective and at least six expressly withheld intent."
+    }
+   }
+  },
+  {
+   "posek": "melamed",
+   "n": 15,
+   "vol": "חלק א (אורח חיים)",
+   "siman": "יב",
+   "read": "all (only part א coded)",
+   "issue": "May reformers have the Amidah said aloud at once instead of silently first?",
+   "ruling": "No: there is a duty to say it silently, custom may not be changed even if others permissibly differ, and abolishing it would deprive each person of praying with intent.",
+   "area": "OH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 0,
+     "he": "",
+     "why": "The legal duty is taken from R. Avraham Emden's Tzeror HaChayim, a work after 1800, to which he refers the law."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "He reports no sides divided by era."
+    },
+    "Q3": {
+     "v": 1,
+     "he": "והנה המג\"א רסי' תקצ\"א כ' דבר\"ה שאומרים פיוטים",
+     "why": "He adds the Magen Avraham and Maharam Schick to Emden, a few references for the argument."
+    },
+    "Q4": {
+     "v": 2,
+     "he": "יש לדמות התפלה בלחש לקרבן שמביא כל איש לבדו לאלקיו",
+     "why": "He builds his own argument distinguishing the individual's silent offering from the congregation's."
+    },
+    "Q5": {
+     "v": 1,
+     "he": "ולהשיב להמחדשים עפ\"י השכל נ\"ל דידוע דהנביאה חנה",
+     "why": "The argument from Hannah and sacrifice is offered as reasoning to answer the reformers, beside the law."
+    },
+    "Q6": {
+     "v": 0,
+     "he": "",
+     "why": "He takes one side and argues that the reformers are wrong, including their proof from the Radbaz."
+    },
+    "Q7": {
+     "v": 1,
+     "he": "ושם מבואר היטב שיש חיוב לומר ש\"ע בלחש",
+     "why": "Between permitting and forbidding the change he forbids it."
+    },
+    "Q8": {
+     "v": 3,
+     "he": "אין לעקור התפלה בלחש ולבטל עי\"ז האפשרות",
+     "why": "Keeping every person able to pray with intent is a needed ground."
+    },
+    "Q9": {
+     "v": 3,
+     "he": "מ\"מ אין אנו רשאין לשנות מנהגנו",
+     "why": "He upholds the community's custom even against a practice elsewhere that may be legitimate."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 2,
+     "he": "ומי הוא זה אשר ירהיב בנפשו עוז לבטל תפלת לחש",
+     "why": "He rejects the position of the contemporary reformers."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "היתכן כי בשביל זמן מועט כזה נבטל מנהג אבותינו",
+     "why": "The legal duty, the binding custom and the loss of devotion each suffice."
+    },
+    "Q13": {
+     "v": 3,
+     "he": "ומי הוא זה אשר ירהיב בנפשו עוז לבטל תפלת לחש",
+     "why": "He speaks firmly and with indignation."
+    },
+    "Q14": {
+     "v": 2,
+     "he": "ודחה מה שהביאו המחדשים ראיה מרדב\"ז",
+     "why": "Precedent and his own reasoning are interleaved."
+    },
+    "Q15": {
+     "v": 1,
+     "he": "נבטל מנהג אבותינו ומנהג כל הקהלות",
+     "why": "It is a general rule for communities that have the silent Amidah."
+    }
+   }
+  },
+  {
+   "posek": "shalom_messas",
+   "n": 2,
+   "vol": "אורח חיים",
+   "siman": "מט",
+   "read": "all",
+   "issue": "May a cantor recite havdalah for the synagogue while intending to repeat it at home?",
+   "ruling": "Yes: like daytime kiddush, havdalah over wine is a mitzvah blessing that may be said for others without tasting, and the Shulchan Aruch HaRav says so.",
+   "area": "OH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 1,
+     "he": "משום דהוי ברכת המצות ולא ברכת הנהנין וכמ\"ש סי' רע\"ג",
+     "why": "The ruling falls without the Shulchan Arukh's rule at 273 and 167 that a mitzvah blessing may be said for others without tasting."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "He reports no sides divided by era."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "וכ\"כ להדיא הרב חיי אדם",
+     "why": "He collects Rambam, Tosafot, Maggid Mishneh, Ramban, Magen Avraham, Chayei Adam and others, more than the point strictly needs."
+    },
+    "Q4": {
+     "v": 2,
+     "he": "ה\"ה הבדלה נמי דכוותה, ואדרבה הבדלה לדעת הרמב\"ם",
+     "why": "He derives havdalah from kiddush by his own argument and rejects the correspondent's inference from the wording of Shulchan Arukh 273."
+    },
+    "Q5": {
+     "v": 3,
+     "he": "כיון שמצינו דאפי' בקדוש דרבנן של יום שבת",
+     "why": "His a fortiori argument from daytime kiddush is the main ground, later confirmed by the Shulchan Aruch HaRav."
+    },
+    "Q6": {
+     "v": 0,
+     "he": "",
+     "why": "He argues that the correspondent's distinction is wholly mistaken."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "יכול להוציא בין אחר שיצא בין קודם שיצא ולא יטעום",
+     "why": "Between forbidding the practice and allowing it he allows."
+    },
+    "Q8": {
+     "v": 0,
+     "he": "",
+     "why": "No hardship or social consideration is weighed."
+    },
+    "Q9": {
+     "v": null,
+     "he": "",
+     "why": "The practice of the cantor's havdalah appears only in a cited source and is not at issue."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 2,
+     "he": "ולפקוצ\"ד אין שום טעם וריח לחלק בין הבדלה לקדוש",
+     "why": "He rejects the view of his contemporary correspondent."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "ושוב מצאתי הדבר מפורש באר היטב בש\"ע לרבינו",
+     "why": "The analogy to kiddush and the explicit ruling of the Shulchan Aruch HaRav each suffice."
+    },
+    "Q13": {
+     "v": 3,
+     "he": "זה נ\"ל ברור אחה\"מ מכת\"ר",
+     "why": "He calls the conclusion clear and denies any ground for the distinction."
+    },
+    "Q14": {
+     "v": 3,
+     "he": "ושוב מצאתי הדבר מפורש באר היטב בש\"ע לרבינו",
+     "why": "His own argument comes first and an explicit precedent found afterwards confirms it."
+    },
+    "Q15": {
+     "v": 1,
+     "he": "ודין א' להם שיכול להוציא בין אחר שיצא",
+     "why": "It is a general rule for those reciting for men who have not yet fulfilled the duty."
+    }
+   }
+  },
+  {
+   "posek": "shternbuch",
+   "n": 40,
+   "vol": "כרך ד",
+   "siman": "ע",
+   "read": "all",
+   "issue": "Must listeners stay silent until the one reciting Kiddush or Havdalah drinks a cheekful?",
+   "ruling": "At Friday night Kiddush yes, since drinking is part of the Kiddush per the Geonim; at daytime Kiddush and Havdalah waiting is proper but not obligatory once he has tasted.",
+   "area": "OH",
+   "real_case": false,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 3,
+     "he": "לדעת הגאונים (הובאו בטור סימן רע\"א) צריך המקדש לטעום",
+     "why": "The strict night ruling rests on the Geonim in Tur 271, and the Havdalah leniency on Rashi Eruvin 40b."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "The contrary opinions are not ranged by era in a way he reports as one dispute."
+    },
+    "Q3": {
+     "v": 2,
+     "he": "וכן שמעתי בשם הגר\"ח מבריסק זצ\"ל בשם רש\"י",
+     "why": "He adds several supporting names: Taz, Iggerot Moshe, R. Chaim of Brisk, the Brisker Rav and Sha'ar HaTziyun."
+    },
+    "Q4": {
+     "v": 3,
+     "he": "שהשתייה בקידוש דליל שבת הוא חלק מהקידוש",
+     "why": "From the Geonim and Rashi he draws his own distinction between drinking at night Kiddush and at Havdalah."
+    },
+    "Q5": {
+     "v": 3,
+     "he": "שהשתייה בקידוש דליל שבת הוא חלק מהקידוש",
+     "why": "That distinction is the main ground, with the Brisk tradition and custom behind it."
+    },
+    "Q6": {
+     "v": 3,
+     "he": "בקידוש דיום ובהבדלה נראה דמצוה להמתין, אבל אין בזה חיוב",
+     "why": "He denies an obligation but says it is still a mitzvah to wait."
+    },
+    "Q7": {
+     "v": 2,
+     "he": "בלילה יש להקפיד לא להשיח עד שהמקדש ישתה",
+     "why": "He is strict for night and lenient for day and Havdalah, a middle position."
+    },
+    "Q8": {
+     "v": 0,
+     "he": "",
+     "why": "No hardship or social consideration is weighed."
+    },
+    "Q9": {
+     "v": 2,
+     "he": "וכמדומני שכן המנהג פשוט שאין מקפידים להמתין",
+     "why": "He cites the prevalent practice of not waiting at Havdalah in support."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 2,
+     "he": "ומיהו מהראיות שמביא היינו שצריך טעימה אבל לא מלא לוגמיו",
+     "why": "He rejects the reach of Iggerot Moshe's proofs, saying they require only tasting."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "וכיון שהטעימה היא רק משום גנאי, ע\"כ אף שמצוה",
+     "why": "The nature of the tasting and the other view that any taste suffices for such cups independently support the leniency."
+    },
+    "Q13": {
+     "v": 2,
+     "he": "ונראה לע\"ד דבקידוש דבליל שבת צריך לשתוק",
+     "why": "He states it modestly but plainly as his view."
+    },
+    "Q14": {
+     "v": 3,
+     "he": "ויש לדון אי אריך למעבד הכי. ונראה לע\"ד",
+     "why": "He reasons first and brings precedents to confirm, noting he later found the Iggerot Moshe."
+    },
+    "Q15": {
+     "v": 0,
+     "he": "",
+     "why": "It is a general rule for all who hear Kiddush or Havdalah."
+    }
+   }
+  },
+  {
+   "posek": "ovadia",
+   "n": 3,
+   "vol": "חלק י - אבן העזר",
+   "siman": "טז",
+   "read": "all",
+   "issue": "May a divorcee whose ten-month-old is weaned remarry within twenty-four months?",
+   "ruling": "Permitted: following Rishonim lenient for divorcees and many later authorities, the child having been weaned over six months, and the suitor's support being to its benefit.",
+   "area": "EH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 3,
+     "he": "והנה לדעת הרשב\"א שהתיר בגרושה שהניקה אם אינו מכירה",
+     "why": "The leniency falls without the Rishonim (Rashba, Rabbeinu Shimshon and others) who exempt a divorcee from the nursing decree."
+    },
+    "Q2": {
+     "v": null,
+     "he": "",
+     "why": "He does not report the stringent side, so no contest between eras appears."
+    },
+    "Q3": {
+     "v": 4,
+     "he": "וכן פסקו בשו\"ת אמונת שמואל, הביאו השבות יעקב",
+     "why": "A short responsum lists a long chain of Rishonim and acharonim, beyond what the point needs."
+    },
+    "Q4": {
+     "v": 1,
+     "he": "הילכך בנ\"ד שנתגרשה עוד לפני שנולד התינוק",
+     "why": "He only applies the reported rules to this woman's facts."
+    },
+    "Q5": {
+     "v": null,
+     "he": "",
+     "why": "Q4 is below 2."
+    },
+    "Q6": {
+     "v": 1,
+     "he": "ומכל שכן לפמ\"ש הריטב\"א כתובות (נט ב)",
+     "why": "He adopts the lenient opinions and leaves the stricter one unaddressed and unrefuted."
+    },
+    "Q7": {
+     "v": 4,
+     "he": "מסקנא דדינא שהאשה א. ח. רשאית להנשא",
+     "why": "He permits outright although the child now knows its mother, the furthest of the positions he cites."
+    },
+    "Q8": {
+     "v": 2,
+     "he": "ויש בזה טובת הולד עצמו, שהשבות יעקב פסק להקל",
+     "why": "The child's benefit from the suitor's undertaking is added to a leniency already reached."
+    },
+    "Q9": {
+     "v": 2,
+     "he": "שכן נהגו בתי הדין בירושלים",
+     "why": "He cites the Jerusalem courts' practice in support."
+    },
+    "Q10": {
+     "v": 0,
+     "he": "",
+     "why": "Only the facts of the child's feeding and health appear."
+    },
+    "Q11": {
+     "v": 0,
+     "he": "",
+     "why": "He disagrees with no one."
+    },
+    "Q12": {
+     "v": 3,
+     "he": "וכבר נגמל זה יותר מששה חדשים וניזון ממזון תינוקות",
+     "why": "The divorcee leniency, the long weaning and the child's benefit are combined, none presented as enough alone."
+    },
+    "Q13": {
+     "v": 2,
+     "he": "יש להקל, וכמ\"ש בשו\"ת האלף לך שלמה",
+     "why": "He states the leniency plainly."
+    },
+    "Q14": {
+     "v": 0,
+     "he": "",
+     "why": "He opens with precedent and rules directly from it."
+    },
+    "Q15": {
+     "v": 3,
+     "he": "הילכך בנ\"ד שנתגרשה עוד לפני שנולד התינוק",
+     "why": "The permission is given to this woman on her circumstances."
+    }
+   }
+  }
+ ],
+ "excluded": []
+}

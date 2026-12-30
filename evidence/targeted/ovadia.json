@@ -1,0 +1,248 @@
+{
+ "posek": "ovadia",
+ "searched": [
+  "הלכה כבתראי",
+  "אילו ראה דבריו",
+  "אילו ראו דברי",
+  "אילו ראה דברי הראשונים",
+  "כדאים הם האחרונים",
+  "אין כח באחרונים",
+  "אין לנו אלא דברי",
+  "קבלנו הוראות מרן",
+  "ולא למעשה",
+  "להלכה אבל למעשה",
+  "לולא דמסתפינא",
+  "ולולא דמסתפינא הייתי אומר",
+  "לולא דבריהם הייתי אומר",
+  "ולולי דבריהם הייתי אומר",
+  "אם יסכימו",
+  "שיסכימו עמנו",
+  "ומכל מקום למעשה צריך עיון",
+  "ואיני סומך על זה",
+  "כן נראה לי ברור",
+  "מנהג טעות הוא",
+  "לבטל המנהג",
+  "ומנהג ישראל תורה",
+  "להקל בעגונה",
+  "משום עיגונא",
+  "תקנת עגונה",
+  "תורה היא וללמוד אני צריך",
+  "ואין משוא פנים בתורה",
+  "כח דהתירא עדיף",
+  "אין אנו צריכים",
+  "ואין משגיחים"
+ ],
+ "notes": "Own voice only: passages that fall inside quotations (e.g. the Mishneh Halakhot passage in 7 OH 34, the Admat Kodesh disclaimer in 5 EH 18, Faraji in 7 OH 47, the lines in 8 YD 2 and 4 EH 5) were excluded. Q5 falls short (3 of 4); own-voice hedges on his own readings were very hard to find. Unread search hits were not used.",
+ "items": [
+  {
+   "q": "Q2",
+   "v": 3,
+   "vol": "חלק י - חושן משפט",
+   "siman": "א",
+   "he": "בהגלות נגלות דברי הראשונים שפסקו דלא כמרן, אין להוציא מן המוחזק",
+   "why": "Money case: rulings of Rishonim printed only recently contradict the Shulchan Aruch. He lets the defendant rely on them although the Shulchan Aruch is normally binding, because its author had not seen them.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q2",
+   "v": 4,
+   "vol": "חלק א - אורח חיים",
+   "siman": "לד",
+   "he": "ואנו אין לנו אלא דברי הקדמונים אשר מפיהם אנו חיים, וכ\"ש שכן הסכמת האחרונים",
+   "why": "He sets aside a stringency of R. Yaakov Emden (18th century) that runs against the Rishonim and later authorities.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q2",
+   "v": 3,
+   "vol": "חלק ט - אורח חיים",
+   "siman": "ב",
+   "he": "וכ\"ש כאן שהראשונים טעמם ונימוקם עמם, שכן המנהג פשוט",
+   "why": "Against a correspondent who argued that the law follows the later authority, he holds that this does not apply where the later one gives no reason against an earlier reasoned view backed by custom.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q2",
+   "v": 1,
+   "vol": "חלק ה - אבן העזר",
+   "siman": "יח",
+   "he": "נקטינן כד' האחרונים. וכמו שעשה מעשה מהר\"י אליקים להקל",
+   "why": "Levirate marriage followed by divorce: he finds a difficulty in the older prohibiting view (Radbaz) and follows the later permitting authorities.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q5",
+   "v": 4,
+   "vol": "חלק ב - אורח חיים",
+   "siman": "יד",
+   "he": "מ\"מ לפע\"ד לדינא נראה כמש\"כ",
+   "why": "Birkat ha-gomel after a flight: he keeps his own conclusion against the Rogatchover, suggesting the gaon spoke only theoretically.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q5",
+   "v": 4,
+   "vol": "חלק ה - אבן העזר",
+   "siman": "יח",
+   "he": "הנה כן דרך הפוסקים לכתוב כן בדרך ענוה",
+   "why": "An authority had added that his leniency was not for practice without two others agreeing. He says such clauses are written out of humility and relies on the ruling.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q5",
+   "v": 0,
+   "vol": "חלק א - אורח חיים",
+   "siman": "לד",
+   "he": "ולולא דמסתפינא הייתי אומר שהוא ט\"ס",
+   "why": "On a side point he proposes that a source has a printing error but holds back from asserting it; nothing is decided on the suggestion.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q9",
+   "v": 0,
+   "vol": "חלק א - אורח חיים",
+   "siman": "מ",
+   "he": "אין להתחשב במנהג קצת נשים הללו שנהגו לברך על הלולב",
+   "why": "Sephardi women blessing over lulav: he rejects the practice as contrary to Maran and as a recent custom taken up without knowledge.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 0,
+   "vol": "חלק א - אורח חיים",
+   "siman": "ל",
+   "he": "ותלי\"ת כי עזרנו לבטל המנהג הרע הזה",
+   "why": "Cairo: he had the butchers stop slaughtering on Yom Tov, over the opposition of those (including the chief rabbi) who defended the custom.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 0,
+   "vol": "חלק ו - יורה דעה",
+   "siman": "טו",
+   "he": "מאחר שיש חשש שמנהג זה בטעות יסודו ע\"פ הקראים",
+   "why": "A niddah stringency after childbirth that he suspects arose from Karaite influence: he says one should certainly rule like Rambam and Maran against it.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 3,
+   "vol": "חלק ט - אורח חיים",
+   "siman": "ב",
+   "he": "הרי כלל ידוע הוא שספק ברכות להקל במקום מנהג לא אמרינן",
+   "why": "He upholds repeating a blessing where custom is established, although doubts over blessings are otherwise resolved by omitting them.",
+   "kind": "statement",
+   "against": true
+  },
+  {
+   "q": "Q9",
+   "v": 3,
+   "vol": "חלק א - אורח חיים",
+   "siman": "טו",
+   "he": "ומנהג ישראל תורה הוא, והמערער ע\"ז אין רוח חכמים נוחה הימנו",
+   "why": "He defends kiddush in Egyptian synagogues against those who wanted it stopped because kiddush belongs where one eats.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q9",
+   "v": 3,
+   "vol": "חלק א - אורח חיים",
+   "siman": "כד",
+   "he": "ומעתה אין לבטל המנהג שנהגו פה מצרים זה שנים רבות להקל",
+   "why": "A long-standing lenient Egyptian practice about matzah made with a non-Jew: he combines doubts and refuses to abolish it.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q11",
+   "v": 3,
+   "vol": "חלק א - אורח חיים",
+   "siman": "לד",
+   "he": "ולית דחש להא דהרב יעב\"ץ אשר במחכ\"ת גדש סאה להחמיר",
+   "why": "He dismisses R. Yaakov Emden's stringency as excessive.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 2,
+   "vol": "חלק ו - יורה דעה",
+   "siman": "טו",
+   "he": "לפמש\"כ לעיל אין זה נכון להלכה, דנדה לא חשיבא כדבר שבערוה",
+   "why": "He rejects the position of R. Ben-Zion Uziel, a recent Rishon LeZion.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 2,
+   "vol": "חלק י - חושן משפט",
+   "siman": "א",
+   "he": "ולכן אין לסמוך על פסקיו להלכה ולמעשה, מבלי לעיין היטב",
+   "why": "He says his late friend R. Ben Zion Abba Shaul missed later literature, so his rulings in Or LeZion need checking before reliance.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 0,
+   "vol": "חלק א - אורח חיים",
+   "siman": "מ",
+   "he": "ומה נעני אבתריה אנן דקבלנו עלינו הוראות מרן",
+   "why": "Since even an Ashkenazi authority forbade the blessing, he says Sephardim, bound to Maran, can say nothing to the contrary: deference to the accepted authority.",
+   "kind": "statement",
+   "against": true
+  },
+  {
+   "q": "Q8",
+   "v": 3,
+   "vol": "חלק א - אורח חיים",
+   "siman": "טו",
+   "he": "מצוה רבה להחזיק במעוז המנהג הזה",
+   "why": "Because many no longer make kiddush at home, he calls it a great mitzvah to keep synagogue kiddush; the social fact supports the ruling together with Rishonim.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q8",
+   "v": 4,
+   "vol": "חלק ו - אבן העזר",
+   "siman": "ג",
+   "he": "אולם נתתי אל לבי מ\"ש הרב הפוסק",
+   "why": "Yom Kippur War agunot: despite saying he feels unfit for so grave a matter, he says the weight earlier authorities gave to freeing an agunah moved him to take on the cases.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q7",
+   "v": 3,
+   "vol": "חלק ו - אבן העזר",
+   "siman": "ג",
+   "he": "ועכ\"פ בנ\"ד שיצאה מאיסור תורה נראה ודאי שיש להקל",
+   "why": "He accepts identification of a fallen soldier from a photograph.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q7",
+   "v": 4,
+   "vol": "חלק ד - אבן העזר",
+   "siman": "ה",
+   "he": "אין לנו להחמיר להצריך גט לחומרא",
+   "why": "He releases a woman without a get, piling up doubts, and argues that requiring one as a precaution would harm women and encourage abusers.",
+   "kind": "practice",
+   "against": false
+  }
+ ]
+}

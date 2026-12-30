@@ -1,0 +1,296 @@
+{
+ "reader": 3,
+ "items": [
+  {
+   "posek": "ovadia",
+   "vol": "חלק ח - יורה דעה",
+   "siman": "ב",
+   "read": "sections",
+   "practice": "Moshav farmers puncture bloated cows' rumen and keep using the milk",
+   "against": "Shulchan Aruch/Rema: a punctured rumen makes treifah",
+   "dir": "lenient",
+   "v": 3,
+   "he": "לפיכך יש להסתמך על הוראת הגרצ\"פ פראנק להקל",
+   "end": "ולכן יש לערב את החלב של הבהמה שנדקרה בכרס",
+   "why": "The Gemara, Tur and Shulchan Aruch treat a perforated inner rumen as treifah. He marshals Rishonim and acharonim to make it only a doubt, adds the cows' survival, and follows Rabbi Frank in allowing the milk when mixed into a majority of permitted milk."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ט - אורח חיים",
+   "siman": "כב",
+   "read": "all",
+   "practice": "Opening Yom Tov weekday psalms of praise with Mizmor Shir LeYom HaShabbat",
+   "against": "Beit Yosef (Orchot Chaim): begin from Tov Lehodot",
+   "dir": "other",
+   "v": 3,
+   "he": "יש ליישב מנהג המתחילים מזמור שיר ליום השבת",
+   "end": "",
+   "why": "The Beit Yosef has Yom Tov start at Tov Lehodot since the psalm was instituted for Shabbat. He collects authorities and communities who say it, questions the 'Yom Tov is called Shabbat' defence, and upholds the custom on another explanation."
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק יא",
+   "siman": "נז",
+   "read": "all",
+   "practice": "Chassidim immersing in a mikveh daily during the Nine Days",
+   "against": "Custom/Shulchan Aruch ban on washing before Tisha BeAv",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ומעניין הדבר שגם הערוה\"ש בסי' תקנ\"א סעי' ל\"ה פוסק נמי",
+   "end": "",
+   "why": "The washing ban seems to cover it. He assembles three responsa saying immersion for purity or prayer is not washing for pleasure, and adds the Arukh HaShulchan, with no reservation; most of the discussion is quotation. (Second section of the siman.)"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק ה - רמת רחל",
+   "siman": "לב",
+   "read": "all",
+   "practice": "Saying Tzidduk HaDin at the cemetery rather than at the moment of death",
+   "against": "Shulchan Aruch: said at the departure of the soul",
+   "dir": "other",
+   "v": 3,
+   "he": "וגם מילתא בטעמא למנהג אלה שאומרים בבית הקברות",
+   "end": "",
+   "why": "The Shulchan Aruch says to recite it at death. He reads that ruling as mainly excluding recital before death, shows from Rokeach and others that customs varied, and explains the later recital as honour of the dead, though earlier would be more correct in law."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ג",
+   "siman": "רצג",
+   "read": "all",
+   "practice": "Fathers give the honour of sandek to a scholar instead of holding the baby",
+   "against": "Principle that one performs one's own mitzvah (mitzvah bo)",
+   "dir": "other",
+   "v": 3,
+   "he": "אבל כבר נהגו כל ישראל שמכבד ת\"ח וצדיק או סבא",
+   "end": "",
+   "why": "A book asks why a father passes up so great a mitzvah. He rejects its answer and holds the father may be sandek, but justifies the custom: the honoured man acts as his agent, the father shares the mitzvah, and Rema says to seek a righteous participant."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ב",
+   "siman": "קכב",
+   "read": "all",
+   "practice": "Many guests omit the Talmudic blessing for the host in Birkat HaMazon",
+   "against": "Gemara, Rambam and Shulchan Aruch: guest adds the host blessing",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ולכן רבים לא נהגו היום לברך בעה\"ב בנוסח יהי רצון",
+   "end": "",
+   "why": "Rambam and the Shulchan Aruch oblige the guest to bless the host. He says the Harachaman for the householder already fulfils the Talmudic duty, citing the Mishnah Berurah's gloss, so those who omit the formula have not transgressed."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "קלח",
+   "read": "all",
+   "practice": "Mourners put on tefillin after a burial held the day after death",
+   "against": "Nearly all acharonim: no tefillin on the first day of mourning",
+   "dir": "lenient",
+   "v": 2,
+   "he": "ובאופן זה יש להניח המנהג, אכן אם הטהרה היא ביום הקבורה",
+   "end": "אין להניח תפילין על סמך דעת מהריט\"ץ לחודא",
+   "why": "Almost all acharonim forbid it, against Maharit Tzahalon and Chayei Adam. He combines Rashi's view of when aninut ends to let it stand, without a blessing, where the coffin was closed the previous day, but rejects it where purification is on the burial day."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "כט",
+   "read": "all",
+   "practice": "Counting public Sabbath violators towards a minyan",
+   "against": "Peri Megadim, Chakham Tzvi: a public violator does not count",
+   "dir": "lenient",
+   "v": 2,
+   "he": "המקיל לצרף אנשים כאלו למנין יש לו על מי שיסמוך",
+   "end": "פשיטא דמהיות טוב שלא יסמוך על היתר זה",
+   "why": "By strict law such a man does not count. He reports the lenient custom in Hungary and Germany, supports it (captive child among gentiles; violation by the majority is not defiance), but says whoever can go to another synagogue without shaming anyone should."
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "קלח",
+   "read": "all",
+   "practice": "A Dutch community levies its communal tax on its rabbis too",
+   "against": "Bava Batra, Rambam, Shulchan Aruch: Torah scholars are tax-exempt",
+   "dir": "other",
+   "v": 3,
+   "he": "בוודאי שאין לרבנים למחות נגד זה",
+   "end": "",
+   "why": "The sources exempt scholars from taxes. He argues this covers government and wall taxes, not communal charitable levies, that a salaried communal rabbi accepted the old ordinance, and cites Mordechai and others that local custom in taxes overrides the Talmudic rule."
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ה",
+   "siman": "כ",
+   "read": "section",
+   "practice": "Saying Havdalah standing",
+   "against": "Tosafot and Shulchan Aruch: Havdalah is said sitting",
+   "dir": "other",
+   "v": 3,
+   "he": "שלכן אין לך לשנות מנהגך ומנהג בית אביך להבדיל מעומד",
+   "end": "ואדרבה תמוה על אלו ששינו ממנהגם להבדיל מעומד",
+   "why": "Tosafot and the Shulchan Aruch require sitting. He argues from Rashi and the Agudah that the wine blessing here serves the mitzvah, ties this to the Ashkenazi custom at a Yom Kippur circumcision, and follows the Rema; he himself sits because his father did."
+  },
+  {
+   "posek": "igros",
+   "vol": "יורה דעה חלק ג",
+   "siman": "קנד",
+   "read": "section",
+   "practice": "Cutting the grass in Jewish cemeteries",
+   "against": "Megillah 29a: one does not gather grass in a cemetery",
+   "dir": "lenient",
+   "v": 3,
+   "he": "יש להתיר דשוב לא שייך להחשיב זה לבזיון ולקלות ראש",
+   "end": "",
+   "why": "The Gemara, as codified by Rema, forbids it. He reads the ban as protecting the dead from disrespect, so where people now cut grass to honour them it may be done, and the living are presumed to waive the honour; earlier burials cannot be charged for it."
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "קלח",
+   "read": "all",
+   "practice": "Religious married women going out in wigs",
+   "against": "Rav Ovadia Yosef and stringent acharonim forbid exposed wigs",
+   "dir": "lenient",
+   "v": 3,
+   "he": "אדרבה ראוי להקל בזה לנשים צדקניות לעשות פאה נכרית",
+   "end": "פאה נכרית מותרת בשופי ואין בה שום חשש",
+   "why": "Rav Ovadia Yosef bans wigs. He answers the objections, relies on Shiltei HaGibborim, Rema and others, and argues from present conditions that wigs should be encouraged. (The same siman flatly rejects a defence of going with hair uncovered.)"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אורח חיים",
+   "siman": "עד",
+   "read": "section",
+   "practice": "Standing for Kedushah DeSidra on Saturday night",
+   "against": "Sefer HaKaneh (in Magen Avraham): that kind of Kedushah is said sitting",
+   "dir": "other",
+   "v": 3,
+   "he": "ומי הוא זה ואיזה הוא אשר יוכל לשנות מנהג כזה שיש לו סמך",
+   "end": "",
+   "why": "A scholar wanted it said sitting, from a ruling about the Kedushah in Yotzer. He says that ruling need not extend here, and that Rema of Fano disputes it anyway, so the ancestral practice has support and may not be changed."
+  }
+ ],
+ "screened_out": [
+  {
+   "posek": "ovadia",
+   "vol": "חלק ב - אורח חיים",
+   "siman": "א",
+   "reason": "cutting down tallit gadol: no practice in conflict"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ט - יורה דעה",
+   "siman": "מז",
+   "reason": "dispute among poskim on shloshim count, no text-conflict"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ד - יורה דעה",
+   "siman": "ה",
+   "reason": "Pyrex follows Maran; no practice against books"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ג (אבן העזר וחושן משפט)",
+   "siman": "מא",
+   "reason": "get spelling: rival scribal customs, no text-conflict"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "עב",
+   "reason": "halakhic measures; no practice defended against texts"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "יג",
+   "reason": "dropping a local maariv custom; not against books"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "ב",
+   "reason": "two related shochtim; custom not against a text"
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך א",
+   "siman": "תשה",
+   "reason": "handwashing: proposed stringency; omission only in passing"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "יג",
+   "reason": "smoked meat unsalted; no common practice at issue"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "ד",
+   "reason": "monograph on stunning; no existing practice defended"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "סה",
+   "reason": "case ruling on 100 rabbis; no practice against books"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "כא",
+   "reason": "cantor's claim to an honour; a dispute, no practice"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "סו",
+   "reason": "get and reburial customs; nothing against the books"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "יח",
+   "reason": "selling a synagogue; seat-selling custom only in passing"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "יב",
+   "reason": "theoretical study of Rambam on two courts"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "מו",
+   "reason": "kashering plastic; follows Rema, no conflict"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "לו",
+   "reason": "penance after fatal accident; no practice in conflict"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "קלז",
+   "reason": "maarufia clause in Rema; no practice at issue"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "נ",
+   "reason": "asks if permitted (Lag BaOmer wedding, peanut oil); no practice"
+  },
+  {
+   "posek": "igros",
+   "vol": "אבן העזר חלק ג",
+   "siman": "כו",
+   "reason": "Levi in ketubah; no practice against books"
+  }
+ ]
+}

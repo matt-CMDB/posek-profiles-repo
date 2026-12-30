@@ -1,0 +1,590 @@
+{
+ "coder": "23",
+ "items": [
+  {
+   "posek": "auerbach",
+   "n": 26,
+   "vol": "תניינא (ב - ג)",
+   "siman": "צה",
+   "read": "all",
+   "issue": "Tefillin on the second day, after the body was handed to bearers, before burial",
+   "ruling": "He must put on tefillin with a blessing: it is neither the day of death nor of burial and the body is no longer before him; hesitates because of a Yerushalmi inference.",
+   "area": "OH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 2,
+     "he": "מעיקר הדין אין אבל פטור מתפלין אלא ביום ראשון",
+     "why": "The ruling rests on the Gemara rule as worded by the Rambam (Avel 4) that a mourner is exempt only the first day, read with later authorities on what counts as that day."
+    },
+    "Q2": {
+     "v": null,
+     "why": "No dispute he reports sets one era against another in a way that bears on the question."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "ראיתי בתפא\"י ריש פ\"ג דברכות שלהדיא סובר כן",
+     "why": "He gathers Tiferet Yisrael, Gidulei Taharah, Mahari Assad, Tzelach, Peri Megadim, Sha'arei De'ah, Ha'amek She'elah and others."
+    },
+    "Q4": {
+     "v": 3,
+     "he": "נמצינו ודאי למדים מזה דאין לפטור מתפלין כי אם בחד מהני תלתא גווני",
+     "why": "He builds his own threefold account of the exemption and reads the Yerushalmi in Berakhot with the Tzelach against the inference drawn from it."
+    },
+    "Q5": {
+     "v": 3,
+     "he": "משא\"כ בנד\"ד הרי יום שני אינו לא יום מיתה ולא יום קבורה",
+     "why": "His own analysis that none of the three exemptions applies is the main ground, with the Rambam and Maharitz behind it."
+    },
+    "Q6": {
+     "v": 1,
+     "he": "ובפרט שכדאי הוא המהריט\"ץ לסמוך עליו בזה",
+     "why": "He adopts the view that obliges, relying on the Maharitz, and leaves the contrary practice and Rabbi Akiva Eiger's reasoning standing with a possible defence."
+    },
+    "Q7": {
+     "v": 1,
+     "he": "צריך שפיר גם בזה להניח תפלין בברכה",
+     "why": "He requires tefillin with a blessing, the more demanding side on obligation versus exemption."
+    },
+    "Q8": {
+     "v": 0,
+     "why": "No hardship, policy or social consideration is raised."
+    },
+    "Q9": {
+     "v": 1,
+     "he": "ואף שכמדומה לי המנהג גם בזה שלא להניח",
+     "why": "He argues the custom of not putting them on is mistaken here, though he offers a strained defence if it proves universal."
+    },
+    "Q10": {
+     "v": 0,
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 2,
+     "he": "אינו נראה, דלפי המבואר פשוט הוא",
+     "why": "He rejects the correspondent's claim that tefillin are obligatory on the day of burial when it is the third day."
+    },
+    "Q12": {
+     "v": 1,
+     "he": "לכן היה נלענ\"ד פשוט שצריך ודאי להניח תפלין",
+     "why": "The elimination of the grounds for exemption suffices by itself; the Maharitz is added support."
+    },
+    "Q13": {
+     "v": 1,
+     "he": "כיון שכל המפרשים לא פירשו כן לכן צע\"ג למעשה",
+     "why": "He states his view as clear on reason but flags that it needs much study for practice."
+    },
+    "Q14": {
+     "v": 3,
+     "he": "לכן היה נלענ\"ד פשוט שצריך ודאי להניח תפלין",
+     "why": "He states his own conclusion at the outset and argues it, bringing precedent to confirm."
+    },
+    "Q15": {
+     "v": 1,
+     "he": "משא\"כ בנד\"ד הרי יום שני אינו לא יום מיתה ולא יום קבורה",
+     "why": "The rule covers any mourner in this situation, on the ordinary condition that the body has been handed over."
+    }
+   }
+  },
+  {
+   "posek": "grodzenski",
+   "n": 37,
+   "vol": "חלק א - אבן העזר",
+   "siman": "כז",
+   "read": "all",
+   "issue": "Agunah: divorcee deceived by a kohen who vanished; one kiddushin witness was her relative",
+   "ruling": "Kiddushin are at most doubtful (disqualified witness, deception, double doubt, presumption of being unmarried); given severe igun she may be permitted if two leading rabbis agree.",
+   "area": "EH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 3,
+     "he": "הדבר תלוי במחלוקת הראשונים אי מתבטל בעדי ראי' לבד",
+     "why": "The doubt over the kiddushin rests on the Rishonim's dispute about a disqualified witness and on the Ran about deception."
+    },
+    "Q2": {
+     "v": 4,
+     "he": "אבל זהו נגד ד' הראשונים",
+     "why": "He declines the Avnei Miluim and Chatam Sofer on intended valid witnesses because it runs against the Rishonim (Rashba, Tosafot, Ramban)."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "וכ\"כ הרדב\"ז ח\"ב סי' תש\"ז ובדברי ריבות סי' רכ\"ח",
+     "why": "He collects many responsa and works on both the deception question and the disqualified witness."
+    },
+    "Q4": {
+     "v": 3,
+     "he": "ולהכי לא מצינו שהחמירו מדבריהם להצריך גט",
+     "why": "He argues from his own reading of the Ran, Tosafot Yevamot 92b and the Rambam that deception may leave no need for a get."
+    },
+    "Q5": {
+     "v": 2,
+     "he": "נראה דבכה\"ג שיש בזה פסול דקרוב או פסול",
+     "why": "His analysis that deception needs only a rabbinic get is one ground combined with the witness defect; alone he would not act on it."
+    },
+    "Q6": {
+     "v": 2,
+     "he": "באופן שיסכימו לזה שני רבנים מגדולי ההוראה",
+     "why": "Because of the agunah need he permits, but only with the agreement of two leading authorities."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "וכיון שהוא מקום עיגון גדול לדעתי יש מקום להתירה",
+     "why": "He permits the woman to remarry without a get, the lenient side of the dispute."
+    },
+    "Q8": {
+     "v": 3,
+     "he": "וכיון שהוא מקום עיגון גדול לדעתי",
+     "why": "Severe igun is a stated ground needed for acting on the doubts."
+    },
+    "Q9": {
+     "v": null,
+     "why": "No religious or court practice bears on the case."
+    },
+    "Q10": {
+     "v": 0,
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 3,
+     "he": "ואם כי החת\"ס חאה\"ע סי' ק' הסכים לד' האבני מלואים",
+     "why": "He rejects the position of the Chatam Sofer and Avnei Miluim that invited disqualified witnesses do not spoil the kiddushin."
+    },
+    "Q12": {
+     "v": 4,
+     "he": "מ\"מ הרי יש בזה ס\"ס =ספק ספיקא= בחלות הקידושין",
+     "why": "Witness defect, deception, double doubt and presumption are combined, and he names the double doubt."
+    },
+    "Q13": {
+     "v": 1,
+     "he": "לדעתי יש מקום להתירה באופן שיסכימו",
+     "why": "He only says there is room to permit and makes it depend on others agreeing."
+    },
+    "Q14": {
+     "v": 2,
+     "he": "והנה בעיקר הדין בחייב לאוין שלא הכיר בה כתב הר\"ן",
+     "why": "He opens from the Ran and later rulings and interleaves his own arguments with them."
+    },
+    "Q15": {
+     "v": 3,
+     "he": "והנה יש לדון בנ\"ד ששאלה אם הוא כהן",
+     "why": "The permission is confined to the facts of this case."
+    }
+   }
+  },
+  {
+   "posek": "grodzenski",
+   "n": 44,
+   "vol": "חלק ב - יורה דעה",
+   "siman": "לד",
+   "read": "all",
+   "issue": "Firstborn animal of a kohen castrated by the gentile shepherd: may it be slaughtered",
+   "ruling": "Lenient: later authorities accept this blemish, certainly if detached; the shepherd did not intend to permit it, so it is like a blemish arising by itself; a court of three may permit.",
+   "area": "YD",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 1,
+     "he": "בעיקר הדין בסירוס בביצים ראיתי להאחרונים שהקילו בזה",
+     "why": "The practical conclusion rests on the Shakh, the Levush and later responsa, with the Rosh on a fully detached organ."
+    },
+    "Q2": {
+     "v": 1,
+     "he": "ויעוי' בשו\"ת כתב סופר חיו\"ד סי' קס\"ב דפשיטא לי'",
+     "why": "On intent he follows the Ketav Sofer and Beit Shlomo against the earlier Chavot Yair."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "כבר העירו המחברים בשו\"ת שאילת שמואל ובס' עמו\"א",
+     "why": "He collects later works and responsa on both the blemish and the shepherd's act."
+    },
+    "Q4": {
+     "v": 4,
+     "he": "ואת אשר אחזה בזה בישוב דהר\"מ על פי המבואר בבכורות",
+     "why": "Several readings of his own, reconciling the Rambam and reading Bekhorot 37-39 and Kiddushin 24-25, carry most of the discussion."
+    },
+    "Q5": {
+     "v": 1,
+     "he": "אולם הדברים נאמרים דרך פלפול ופשטות הדברים נראה",
+     "why": "His analytic constructions are partly set aside as pilpul; the ruling rests on later authorities."
+    },
+    "Q6": {
+     "v": 0,
+     "why": "He adopts the lenient side and argues the Chavot Yair's stringency is not correct law."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "ועל כן יראו בי\"ד של שלשה את מום הסירוס ויתירו",
+     "why": "He permits the animal on the strength of the blemish."
+    },
+    "Q8": {
+     "v": 0,
+     "why": "No hardship or social consideration is raised."
+    },
+    "Q9": {
+     "v": null,
+     "why": "No religious or court practice bears; the gentiles' habit of castrating is only a fact."
+    },
+    "Q10": {
+     "v": 0,
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 3,
+     "he": "אינו נראה להלכה דאין מצות שימור על הבעלים בבכור",
+     "why": "He rejects the ruling of the Chavot Yair, quoted in Pitchei Teshuvah 313."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "ובפרט היכי שהסירוס הי' כמו שהודיע כת\"ר שנתקן מן הכיס לגמרי",
+     "why": "The later leniency is one sufficient ground and the detached organ, visible to all views per the Rosh, strengthens it; intent is a separate point."
+    },
+    "Q13": {
+     "v": 2,
+     "he": "ועל כן יראו בי\"ד של שלשה את מום הסירוס ויתירו",
+     "why": "He states the permission plainly."
+    },
+    "Q14": {
+     "v": 2,
+     "he": "ע\"ד השאלה שהרועה סירס בכור שחשב שהוא של האדון",
+     "why": "His own analysis and earlier authorities are interleaved, with precedent given at the close."
+    },
+    "Q15": {
+     "v": 3,
+     "he": "עכ\"פ בזה שהרועה סירס כל הבהמות בפקודת האדון",
+     "why": "The permission is tied to these facts: the shepherd castrated all the animals on his master's order."
+    }
+   }
+  },
+  {
+   "posek": "grodzenski",
+   "n": 46,
+   "vol": "חלק א - אבן העזר",
+   "siman": "טו",
+   "read": "all",
+   "issue": "Agunah: body of missing madman identified after three days by face, clothes, mole and scar",
+   "ruling": "Joins him to permit, by a court of three: the located mole and scar are a distinctive sign, supported by clothes recognition and Rabbeinu Tam on late identification.",
+   "area": "EH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 2,
+     "he": "כמו שהכריע הרמ\"א דסימן מובהק מהני גם לאחר ג\"י",
+     "why": "The permission rests on the Rema's ruling that a distinctive sign counts after three days, read with Rishonim (Rabbeinu Tam, Rashba, Rambam)."
+    },
+    "Q2": {
+     "v": null,
+     "why": "The disputes that matter are among Rishonim or among acharonim of the same age."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "והמ\"ב בסי' ס\"ג השיג ע\"ז",
+     "why": "He goes through Avodat HaGershuni, Noda BiYehudah, Beit Yosef, Taz, Masat Binyamin, Beit Shmuel, Maharal, Radakh and others."
+    },
+    "Q4": {
+     "v": 4,
+     "he": "אולם נראה לפמש\"כ בסי' י\"ג דעיקר ספיקת הראשונים",
+     "why": "His own readings of Yevamot 120, the two versions in Bekhorot 46 and the Rambam on signs carry most of the discussion."
+    },
+    "Q5": {
+     "v": 2,
+     "he": "עוד י\"ל דהשומא והשניט בעורף הוי כשני סימנים אמצעים",
+     "why": "His own arguments about the mole and scar as signs support the permission alongside the Taz, Rema and Rabbeinu Tam."
+    },
+    "Q6": {
+     "v": 1,
+     "he": "ובנ\"ד ממנ\"פ מהני וכדאמרן",
+     "why": "He adopts the permitting view and argues it holds on either side of the doubts, without requiring stricter views to be met."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "הנני נמנה עם מעכת\"ר להתירה ע\"י ב\"ד של שלשה",
+     "why": "He permits the woman to remarry, the lenient side."
+    },
+    "Q8": {
+     "v": 0,
+     "why": "No hardship or social consideration is mentioned."
+    },
+    "Q9": {
+     "v": null,
+     "why": "No religious or court practice bears."
+    },
+    "Q10": {
+     "v": 0,
+     "why": "Only facts of the case, such as the habits of a madman, are used."
+    },
+    "Q11": {
+     "v": 3,
+     "he": "ונסתר דין העבודת הגרשוני",
+     "why": "He rejects the Avodat HaGershuni's inference from the Mishnah that ordinary signs help after three days."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "אבל השניט בודאי מהני בצירוף צימצום המקום",
+     "why": "He holds the located scar sufficient, adds that two intermediate signs together would also serve, and supports it with Rabbeinu Tam."
+    },
+    "Q13": {
+     "v": 2,
+     "he": "וע\"כ נראה העיקר שיש לסמוך בזה על הסימנים",
+     "why": "He states the permission plainly, joining the correspondent."
+    },
+    "Q14": {
+     "v": 2,
+     "he": "והנה בעיקר הדין בהכרה דאחר ג' ימים וצירוף טב\"ע",
+     "why": "Precedent and his own analysis alternate from the opening on."
+    },
+    "Q15": {
+     "v": 3,
+     "he": "ובנ\"ד ממנ\"פ מהני וכדאמרן",
+     "why": "The permission is argued for this body and these signs."
+    }
+   }
+  },
+  {
+   "posek": "grodzenski",
+   "n": 48,
+   "vol": "חלק א - אבן העזר",
+   "siman": "יב",
+   "read": "all",
+   "issue": "Agunah: husband identified only by passport and coat of a patient who died in hospital",
+   "ruling": "Permit on the passport alone without hesitation: loan, loss or deposit are not realistic concerns here, and his illness did not remove the presumption analysis in her favor.",
+   "area": "EH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 1,
+     "he": "שיש להתיר על פאספארט /דרכון/ לחוד",
+     "why": "The ruling leans on later responsa, chiefly Maharim Padua siman 43, and on reading the Beit Yosef's view on identifying objects."
+    },
+    "Q2": {
+     "v": null,
+     "why": "No dispute he reports turns on one era against another."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "ויעוי' בתשו' כנס\"י סי' נ\"ב וסי' נ\"ה ותשו' נובי\"ת סי' מ\"ו",
+     "why": "He collects many responsa (Geonim Batra'i, Avnei Milluim, Noda BiYehudah, Chemdat Shlomo, Netivot and others)."
+    },
+    "Q4": {
+     "v": 4,
+     "he": "וע\"כ נראה דבאמת עיקר החילוק בין סימני גופו וסימני כלים",
+     "why": "He offers his own principle of combined remote chances to explain the Beit Yosef and resolve the Noda BiYehudah's and Shev Shema'tata's difficulties."
+    },
+    "Q5": {
+     "v": 3,
+     "he": "גם לשי' הב\"י כיון דל\"ש בזה איתרמוי איתרמי",
+     "why": "His own account of the Beit Yosef is the main ground for applying the permit, backed by the earlier passport responsum."
+    },
+    "Q6": {
+     "v": 1,
+     "he": "והנה העיקר שיש לסמוך בזה הוא תעודת הפאס",
+     "why": "He adopts reliance on the passport and argues it holds even for the Beit Yosef, without demanding that stricter views be met."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "יש להתיר בנ\"ד על פי הפאס",
+     "why": "He permits the woman to remarry on the passport alone."
+    },
+    "Q8": {
+     "v": 0,
+     "why": "No hardship or social consideration is raised."
+    },
+    "Q9": {
+     "v": null,
+     "why": "No religious or court practice bears on the permit."
+    },
+    "Q10": {
+     "v": 0,
+     "why": "Only case facts, including the doctors' view of the illness, are used."
+    },
+    "Q11": {
+     "v": 3,
+     "he": "אף דגוף דברי החת\"ס לא נהירין לכאורה",
+     "why": "He says the Chatam Sofer's argument (Yoreh De'ah 20) does not seem right."
+    },
+    "Q12": {
+     "v": 2,
+     "he": "ובזה יש לצרף עוד סי' החולי",
+     "why": "He says the passport alone suffices and adds the illness signs with the Maharal's combination as further grounds."
+    },
+    "Q13": {
+     "v": 3,
+     "he": "מכל הלין טעמי נראה דיש להתיר בנ\"ד על פי הפאס בלי שום פקפוק",
+     "why": "He says she may be permitted without any hesitation."
+    },
+    "Q14": {
+     "v": 2,
+     "he": "והנה העיקר שיש לסמוך בזה הוא תעודת הפאס",
+     "why": "Examination of the testimony, precedent and his own analysis are interleaved."
+    },
+    "Q15": {
+     "v": 3,
+     "he": "ולהכי בנ\"ד אשר לדברי הרופאים יש לו רפואה",
+     "why": "The permit is argued for these facts."
+    }
+   }
+  },
+  {
+   "posek": "grodzenski",
+   "n": 49,
+   "vol": "חלק א - אבן העזר",
+   "siman": "כה",
+   "read": "0-8000, 19000-23000, 32400-41915 (end)",
+   "issue": "Kiddushin with the woman's own borrowed ring before father, son and a third who missed the handing",
+   "ruling": "She may be permitted without a get, even outside igun, unless a rumor was established in court: third witness worthless, father and son count as at most one, further doubts.",
+   "area": "EH",
+   "real_case": true,
+   "blocked": "",
+   "codes": {
+    "Q1": {
+     "v": 1,
+     "he": "עפ\"י הכרעת הרמ\"א דידיעה בלא ראי' לא מהני בקדושין",
+     "why": "The grounds listed at the end rest on the Rema's decision (Even Ha'ezer 42), Maharit, Beit Shmuel and Chelkat Mechokek."
+    },
+    "Q2": {
+     "v": null,
+     "why": "No dispute that bears on the ruling sets one era against another."
+    },
+    "Q3": {
+     "v": 3,
+     "he": "ולכאורה אמרתי לדון בזה הא דעדי ידיעה לא מהני",
+     "why": "He surveys Mordechai, Tashbetz, Tumim, Maharit, Ketzot, Netivot, Noda BiYehudah, Rabbi Akiva Eiger and many responsa on each point."
+    },
+    "Q4": {
+     "v": 4,
+     "he": "ונראה למשנ\"ת בסברת הר\"ן",
+     "why": "Several long readings of his own (the Ran and Tosafot on kiddushin witnesses as capital-case witnesses, admission as acquisition) carry the discussion."
+    },
+    "Q5": {
+     "v": 2,
+     "he": "ועוד נראה דבדין שדיך בעינן שני עדים שהי' שדיך מתחלה",
+     "why": "His own argument that prior engagement needs two witnesses is one of several grounds; much of the pilpul he sets aside."
+    },
+    "Q6": {
+     "v": 1,
+     "he": "ובקדושי ע\"א גם המחמירים בספק קדושין מודים",
+     "why": "He adopts the permitting positions and argues that even some who are strict elsewhere would agree here."
+    },
+    "Q7": {
+     "v": 3,
+     "he": "יש מקום להתירה בלא גט אף שלא במקום עיגון",
+     "why": "He permits her without a get, even where there is no igun."
+    },
+    "Q8": {
+     "v": 0,
+     "why": "He expressly does not rely on hardship."
+    },
+    "Q9": {
+     "v": null,
+     "why": "No religious or court practice bears on the case."
+    },
+    "Q10": {
+     "v": 0,
+     "why": "No outside knowledge is used."
+    },
+    "Q11": {
+     "v": 3,
+     "he": "ובל\"ז דברי הקצוה\"ח אינם נכונים מצד הסברא",
+     "why": "He rejects the Ketzot HaChoshen's explanation of the Raavad as unsound."
+    },
+    "Q12": {
+     "v": 4,
+     "he": "יש בזה ס\"ס וחזקת פנוי'",
+     "why": "Several defects in witnesses and consent are combined, and he names double doubt and the presumption of being unmarried."
+    },
+    "Q13": {
+     "v": 2,
+     "he": "עכ\"פ אם לא הוחזק הקול בב\"ד מתחלה",
+     "why": "He concludes plainly that he joins in permitting, with a condition about an established rumor."
+    },
+    "Q14": {
+     "v": 2,
+     "he": "כל זה כתבתי לסלסל ולפלפל בזה והיוצא מזה יסודי ההיתר",
+     "why": "Precedent and his own analysis are interleaved before the grounds are summed up."
+    },
+    "Q15": {
+     "v": 3,
+     "he": "עכ\"פ אם לא הוחזק הקול בב\"ד מתחלה",
+     "why": "The permit is for these testimonies as taken, and only if no rumor was established."
+    }
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "posek": "auerbach",
+   "n": 25,
+   "vol": "חלק א",
+   "siman": "נ",
+   "reason": "Printed exchange with R. Aharonson and R. Kalman Kahana on sefichin in sugya terms; on the main question the author closes by saying nothing he wrote is for practice. No ruling to code."
+  },
+  {
+   "posek": "grodzenski",
+   "n": 33,
+   "vol": "חלק ב - יורה דעה",
+   "siman": "כו",
+   "reason": "Sugya study on piggul, notar and me'ilah in sacrificial law; no practical ruling."
+  },
+  {
+   "posek": "grodzenski",
+   "n": 38,
+   "vol": "חלק ב - יורה דעה",
+   "siman": "לה",
+   "reason": "Sugya study of passing and permanent blemishes in firstlings and consecrated animals; no practical ruling."
+  },
+  {
+   "posek": "grodzenski",
+   "n": 39,
+   "vol": "חלק ב - יורה דעה",
+   "siman": "מח",
+   "reason": "Headed as the responsum of his father-in-law R. Eliyahu Eliezer on printers' proof sheets; not written by the author."
+  },
+  {
+   "posek": "grodzenski",
+   "n": 40,
+   "vol": "חלק ג",
+   "siman": "סח",
+   "reason": "Answers to a correspondent's theoretical difficulties (kiddushin, the Riaz on unspoken intent, gifts of the dying); no practical ruling."
+  },
+  {
+   "posek": "grodzenski",
+   "n": 41,
+   "vol": "חלק ב - יורה דעה",
+   "siman": "כ",
+   "reason": "Sugya study of a father vowing his son as a nazirite; no practical ruling."
+  },
+  {
+   "posek": "grodzenski",
+   "n": 42,
+   "vol": "חלק ג",
+   "siman": "פ",
+   "reason": "Sugya study (conspiring witnesses and lashes, Sabbath and shofar, melikah); no practical ruling."
+  },
+  {
+   "posek": "grodzenski",
+   "n": 43,
+   "vol": "חלק ג",
+   "siman": "מא",
+   "reason": "Youthful exchange with his brother on consecrating a goring ox; pure sugya study."
+  },
+  {
+   "posek": "grodzenski",
+   "n": 45,
+   "vol": "חלק ב - יורה דעה",
+   "siman": "ה",
+   "reason": "Sugya study on an apostate's slaughter, damages and Sabbath labors in answer to a correspondent; no practical ruling."
+  },
+  {
+   "posek": "grodzenski",
+   "n": 47,
+   "vol": "חלק ג",
+   "siman": "נב",
+   "reason": "Reply to published criticisms of his earlier siman on unintended action in sacrificial service; pure sugya study, no practical ruling."
+  }
+ ]
+}

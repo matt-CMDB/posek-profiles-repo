@@ -1,0 +1,24 @@
+key | sample no. | book | volume | siman | length
+MAIN
+igros | 9 | אגרות משה | חושן משפט חלק ג | יד | 12598 chars
+shalom_messas | 9 | תבואות שמ"ש | אבן העזר | קי | 7320 chars
+ovadia | 9 | יביע אומר | חלק ט - יורה דעה | כד | 7306 chars
+tzitz | 9 | ציץ אליעזר | חלק ז | יד | 4025 chars
+shternbuch | 37 | תשובות והנהגות | כרך ד | רכד | 4022 chars
+melamed | 9 | מלמד להועיל | חלק ב (יורה דעה) | לח | 4083 chars
+seridei | 9 | שרידי אש | חלק א | כט | 1657 chars
+seridei | 21 | שרידי אש | חלק א | קיג | 17671 chars
+melamed | 21 | מלמד להועיל | חלק ג (אבן העזר וחושן משפט) | פד | 1367 chars
+shternbuch | 21 | תשובות והנהגות | כרך ב | ס | 1379 chars
+tzitz | 21 | ציץ אליעזר | חלק יא | עג | 2672 chars
+ovadia | 21 | יביע אומר | חלק ח - אורח חיים | ג | 24485 chars
+shalom_messas | 21 | תבואות שמ"ש | אבן העזר | קלה | 7591 chars
+igros | 21 | אגרות משה | חושן משפט חלק א | לד | 5029 chars
+RESERVE (use only to replace a screened-out siman of the same posek)
+igros | 33 | אגרות משה | אבן העזר חלק ד | ד | 6595 chars
+shalom_messas | 33 | תבואות שמ"ש | אורח חיים | ב | 5848 chars
+ovadia | 33 | יביע אומר | חלק ז - אבן העזר | יא | 18668 chars
+tzitz | 33 | ציץ אליעזר | חלק יג | קה | 13035 chars
+shternbuch | 33 | תשובות והנהגות | כרך ד | רפד | 3161 chars
+melamed | 33 | מלמד להועיל | חלק ב (יורה דעה) | לז | 1699 chars
+seridei | 33 | שרידי אש | חלק ב | יח | 4541 chars

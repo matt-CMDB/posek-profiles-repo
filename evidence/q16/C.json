@@ -1,0 +1,365 @@
+{
+ "reader": "C",
+ "items": [
+  {
+   "id": 89,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ובאספת גדולי הרבנים דקהלתנו הוחלט לבטל את המנהג הרע",
+   "why": "He says rubbing came to be used even on certain nicks (against Brit Avraham, Chatam Sofer), so his city's rabbis abolished it, keeping only a Shevut Yaakov leniency for doubtful nicks in pressing need."
+  },
+  {
+   "id": 86,
+   "fit": "weak",
+   "fit_why": "Nearly all rishonim and acharonim support the practice; only Rambam's text opposes.",
+   "v": 3,
+   "same_without": true,
+   "dir": "other",
+   "he": "שכל הפוסקים ראשונים ואחרונים סוברים ומקיימים מנהגנו",
+   "why": "He shows that Avudraham, Ran, Beit Yosef, Rema and others support 'et musaf' and that Rambam's reading needs emendation, so the custom stands on the sources."
+  },
+  {
+   "id": 80,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "אנשי עירו דמסתפרין לאחר ל' יש להם סעד בדברי ח\"ס",
+   "why": "He finds the townspeople supported by Chatam Sofer and Noda BiYehudah (rebuke is reached at thirty days for those who shave), requiring only that thirty days actually pass."
+  },
+  {
+   "id": 97,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 1,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ולא מחיתי בידם בחושבי שודאי מנהג זה קדום בידם מרבותיהם",
+   "why": "He did not protest in Salonica, assuming the custom old, but rules with Radbaz that the Talmud's silent prayer and repetition should be restored and so instructed."
+  },
+  {
+   "id": 84,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "כיון שלא שמענו על שום מקום שבא\"י שינהגו בו שני ימים, פשוט הוא",
+   "why": "Against Rambam (and Kaftor VaFerach's report on Ramleh) he rules one day because nowhere in the Land is seen keeping two, and reads the custom as following Ritva."
+  },
+  {
+   "id": 104,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "strict",
+   "he": "וכן ראיתי נוהגים בכל בתי כנסת שבירושלים, וכן ראוי להורות",
+   "why": "After concluding that by law (Rambam, Rav Hai) a minor may take any aliyah, he rules in practice for the restriction on the Ari/Chida and the custom of Jerusalem synagogues."
+  },
+  {
+   "id": 88,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ולכתחילה בכולם צריך להתחיל סמוך לפני הנץ החמה",
+   "why": "He wonders at the custom, defends it through Mordechai and Rema on recognising a friend from dawn and donning later in the service, but says one should ideally start near sunrise."
+  },
+  {
+   "id": 91,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "strict",
+   "he": "כשמניח ביום קבורה משום ספק בצינעא על תנאי בלא ברכה תבוא עליו הברכה",
+   "why": "Despite the Gemara's 'forbidden', he endorses private conditional donning without blessing on Maharitatz's view, supported by Chayei Adam and Beer Yitzchak."
+  },
+  {
+   "id": 76,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "וגם יש מקום ללמד זכות כי כן יוצאים אפ\"ה ידי זימון",
+   "why": "Against SA 183:7 and Mishnah Berurah he builds a limmud zechut from the Mechaber's limit of zimun, Sdei Chemed, Kaf HaChaim and Binyamin Ze'ev, concluding one need not abstain."
+  },
+  {
+   "id": 101,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 1,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ולכן חושבני דיש להקפיד ולהזהר בזה ממגע נכרי",
+   "why": "He sets out why pasteurised juice is not the Talmud's cooked wine (Rashba, Meiri), weighs the leniencies (decree not extended) and rejects them: one should guard it."
+  },
+  {
+   "id": 96,
+   "fit": "weak",
+   "fit_why": "Historic local custom asked about for newcomers, not a living community practice.",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "והלכך גם עתה שהתחדש בה הישוב הישראלי אין להם לעשות אלא יום אחד",
+   "why": "Despite Rambam's rule for doubtful or new places, the recorded old custom of one day (Radbaz, Tevuot HaAretz) is taken as proof, via Rambam's responsum, and binds the new settlers."
+  },
+  {
+   "id": 99,
+   "fit": "weak",
+   "fit_why": "One newspaper's house style of long standing, not a community practice.",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ועל כן אם כי הי' נכון לכתחלה לשנות ולהביא מלה אחרת",
+   "why": "No erasure or vain-mention problem in a vernacular name, but against disgrace (RH 18, Tumim) it would be better to change; if hard, it may continue with a notice to readers."
+  },
+  {
+   "id": 103,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "אולם לדברינו מצאנו טעם וסברא למנהג זה שיש לו על מה לסמוך",
+   "why": "Against Mabit and later acharonim he shows from his analysis that the non-Jew's finishing exempts such fruit (Rambam), so the custom has a basis to rely on."
+  },
+  {
+   "id": 85,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "other",
+   "he": "ויותר נכון הוא שהש\"ץ יקרא כהנים וכפסק רבותינו הקדמונים",
+   "why": "He reconciles the attendant's call with Rambam and SA (it is no interruption; only a stringency for Rabbeinu Chananel) and lets the custom stand, but says the chazan calling is preferable."
+  },
+  {
+   "id": 78,
+   "fit": "no",
+   "fit_why": "Objection is only a testimony about the Gra's study hall.",
+   "v": 1,
+   "same_without": null,
+   "dir": "other",
+   "he": "ולדעתי בחו\"ל שהשקיעה מתאחרת זה מוקדם מדי",
+   "why": "He cites the Vilna testimony (and Gra contradictions, Chazon Ish), asks why people abroad light from sunset's start, and says that is too early there."
+  },
+  {
+   "id": 79,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "אין למחות לכבות הנרות אחר תפלת ערבית ולהדליקן שוב בבוקר",
+   "why": "Against Magen Avraham 670:2 as read by Pri Megadim he builds a rationale for the morning relighting and even rereads 'chatzot' as noon, so as not to disturb Berlin's custom."
+  },
+  {
+   "id": 87,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "שבדורות האחרונים הנהיגו כזאת, משום עת לעשות לה' לחבב מצות תפילין",
+   "why": "He grants there is no source in earlier or later poskim (SA OC 131:4) but upholds it as a later institution for love of tefillin, limited to the boy's synagogue at Shacharit."
+  },
+  {
+   "id": 106,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "מצוה וחובה על כל איש מישראל להזהיר את אשתו שתקצוף את צפורניה",
+   "why": "He finds grounds to permit (nail need not be cut by Ra'avan's reasoning, careful check) for women who insist, but says husbands must tell wives to cut per the accepted custom."
+  },
+  {
+   "id": 102,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "משא\"כ בזמננו שאין סדר כזה חזר הדבר לדינו דמי שהוא בחזקת כשרות נאמן",
+   "why": "Explains that the Gemara's demai rules depend on the old formal chaver system (and most amei haaretz tithing), so today presumptive observance suffices; cites Chazon Ish's different route."
+  },
+  {
+   "id": 107,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "והופכין פניהם אל הצבור ואחוריהם אל ארון הקודש, וזהו כדין וכהלכה",
+   "why": "On Maharshal, Rambam's responsum, Tosefta and Taz (a separate domain: ten handbreadths or a closed ark) he holds the old Sephardi practice fully lawful and rebukes its critic."
+  },
+  {
+   "id": 100,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "רק מעשר עני ולא מעשר שני לענ\"ד ודאי תמוה וכמו שנתבאר",
+   "why": "Against the Rema and Gra-based practice he shows from Mishnah Yadayim, Rambam and Tosafot Rid that second tithe is due (else the produce stays tevel), and backs separating both conditionally."
+  },
+  {
+   "id": 81,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 1,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "צריך שפיר גם בזה להניח תפלין בברכה",
+   "why": "For the burial day before burial he rules tefillin with a blessing (one day only, Maharitatz); if the custom is otherwise he offers a forced defence and says it is implausible."
+  },
+  {
+   "id": 82,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "שמנהג יפה הוא במה שנהגו שלא לעשות שום תיקון בעקמימות",
+   "why": "He concedes it runs against SA 364:3 and its commentators, then builds a defence (Maharit, Ri, Rambam, Rashba, Ritva) and calls the Jerusalem practice a fine one."
+  },
+  {
+   "id": 92,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 5,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "מ\"מ כך המנהג ואין לפקפק בזה",
+   "why": "Though Rambam, Tur and SA omit it and Ritva and Rosh limit it (which he leaves as needing study, his explanations forced), he holds the custom is not to be questioned, citing the Gemara and rejecting Mishpat Kohen."
+  },
+  {
+   "id": 108,
+   "fit": "weak",
+   "fit_why": "A side point in a dispute between two burial societies.",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ראוי לתקן אשר הקברנים יטלו שכרם מקופת החברה ולא מהאבלים",
+   "why": "Allows pay as compensation for lost work (Tashbetz, Tosafot Ketubot 105) against the no-pay rule, but wants it from the society's funds, not taken from mourners."
+  },
+  {
+   "id": 110,
+   "fit": "weak",
+   "fit_why": "The custom gets a few lines; the responsum is about chalitzah.",
+   "v": 1,
+   "same_without": null,
+   "dir": "strict",
+   "he": "אם אפשר הדבר ביבום אין שום ספק בדבר שאפשר שתתיבם ותתגרש",
+   "why": "Against the spread custom of not allowing yibbum he follows Shvut Yaakov, Beit Meir and the Rishonim: where possible the widow may have yibbum and then a get."
+  },
+  {
+   "id": 75,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "יש לפנינו שפיר מקורות נאמנים למנהג שנהגו להתיר",
+   "why": "Faced with Rav Pealim and Vayomer Yitzchak, he builds a defence of the cheder practice from R. Hai Gaon (reading only part of it as intended) and a synagogue/study-hall distinction."
+  },
+  {
+   "id": 94,
+   "fit": "weak",
+   "fit_why": "Shulchan Aruch itself codifies the synagogue blessing.",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "וכאילו הרחיבו את פרסום הנס מהבית גם לבהכנ\"ס, בכה\"ג לכו\"ע מברכין עליו",
+   "why": "Answers Chakham Tzvi's challenge to Shulchan Aruch 671: a custom that extends an existing mitzvah may get a blessing by all views, unlike Rosh Chodesh Hallel."
+  },
+  {
+   "id": 77,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "לכן נראה לקיים המנהג שלא לכתוב שם המשפחה ואין לשנות",
+   "why": "Puzzled at first by Chatam Sofer and the need for identification from the get, he upholds the custom via R. Elazar's rule and fear of impugning earlier gittin."
+  },
+  {
+   "id": 93,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "אך לענין התבשיל צ\"ע אם יש להקל אף בהפסד מרובה",
+   "why": "Since permitting had spread he tries to justify it (Taz, Shakh, Rashba), ending that the pot may be allowed after a day, theoretically only, while the food remains doubtful."
+  },
+  {
+   "id": 95,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "חלוקי מנהגים בתפלות, מעשי המצות והוראות חלוקות בענינים צבוריים שנעשים בפומבי בבית הכנסת אחד",
+   "why": "He rules that differing public customs in one synagogue violate lo titgodedu (Magen Avraham, Maharashdam, Pe'at HaShulchan), rejecting the questioner's defence."
+  },
+  {
+   "id": 105,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "אבל אם מאריכין בתפלתם יותר מכל הצבור מפני שמדקדקים לכוין מה שאומרים בשפתם, מצוה להמתין",
+   "why": "Rema's rule covers only those who add supplications; Hagahot Maimoniyot, Beit Yosef and Magen Avraham support waiting for careful worshippers, so the custom stands."
+  },
+  {
+   "id": 98,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "את זאת אני אומר להמליץ בעד מנהג שבעיה\"ק צפת. אבל האמת צריכה להאמר",
+   "why": "He defends Safed's single bench (Tur and SA's \"chair\" means a place of honour), yet says the old two-chair practice should be kept, asking others to add a raised separate place."
+  },
+  {
+   "id": 83,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "וכל מה שאמרתי הוא רק ללמד זכות על רבים הנוהגים בזה להקל",
+   "why": "He builds a defence from reasoning (with Chakham Tzvi as a partner) for the many who are lenient, answering the author's objections, while declining to decide against it."
+  },
+  {
+   "id": 109,
+   "fit": "weak",
+   "fit_why": "The custom gets a passing paragraph; main question is a torn letter.",
+   "v": 1,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "תמהתי על הסופרים שהמנהג בידיהם לעשות שין דבוקה נגד הכרעת האחרונים",
+   "why": "He is astonished that scribes follow the attached shin against the later authorities (Yeshuot Yaakov, Beit Yitzchak), noting only that R. Akiva Eiger's concern would not apply."
+  },
+  {
+   "id": 90,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "יסוד הדבר הוא מהלאומים הפורצים אשר אצלם עבודה עברית דוחה שבת, ואחריהם נמשכו גם המון עם בלי שום יסוד להיתר",
+   "why": "He calls the Shabbat milking appalling and baseless (Mishkenot Yaakov), says he wrote to Rav Kook, and will ask the rabbis there to protest; only via children in duress elsewhere."
+  }
+ ]
+}

@@ -1,0 +1,429 @@
+{
+ "posek": "tzitz",
+ "intros": [
+  {
+   "vol": "חלק א",
+   "label": "הקדמה",
+   "chars": 29792,
+   "read": "parts",
+   "found": 2
+  },
+  {
+   "vol": "חלק ב",
+   "label": "הקדמה",
+   "chars": 79185,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק ג",
+   "label": "הקדמה",
+   "chars": 14124,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק ד",
+   "label": "הקדמה",
+   "chars": 22605,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק ה",
+   "label": "הקדמה",
+   "chars": 19539,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק ה - רמת רחל",
+   "label": "הקדמה",
+   "chars": 26888,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק ו",
+   "label": "הקדמה",
+   "chars": 18657,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק ז",
+   "label": "הקדמה",
+   "chars": 7832,
+   "read": "all",
+   "found": 0
+  },
+  {
+   "vol": "חלק ח",
+   "label": "הקדמה",
+   "chars": 17883,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק ט",
+   "label": "הקדמה",
+   "chars": 6544,
+   "read": "all",
+   "found": 0
+  },
+  {
+   "vol": "חלק י",
+   "label": "הקדמה",
+   "chars": 15368,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק יא",
+   "label": "הקדמה",
+   "chars": 15715,
+   "read": "parts",
+   "found": 1
+  },
+  {
+   "vol": "חלק יב",
+   "label": "הקדמה",
+   "chars": 19428,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק יג",
+   "label": "הקדמה",
+   "chars": 14127,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק יד",
+   "label": "הקדמה",
+   "chars": 18037,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק טו",
+   "label": "הקדמה",
+   "chars": 14459,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק טז",
+   "label": "הקדמה",
+   "chars": 41452,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק יז",
+   "label": "הקדמה",
+   "chars": 18498,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "חלק יח",
+   "label": "הקדמה",
+   "chars": 4015,
+   "read": "all",
+   "found": 0
+  },
+  {
+   "vol": "חלק יט",
+   "label": "הקדמה",
+   "chars": 5465,
+   "read": "all",
+   "found": 0
+  },
+  {
+   "vol": "חלק כ",
+   "label": "הקדמה",
+   "chars": 7569,
+   "read": "all",
+   "found": 0
+  },
+  {
+   "vol": "חלק כא",
+   "label": "הקדמה",
+   "chars": 5341,
+   "read": "all",
+   "found": 0
+  },
+  {
+   "vol": "חלק כב",
+   "label": "הקדמה",
+   "chars": 6276,
+   "read": "all",
+   "found": 0
+  },
+  {
+   "vol": "חלק ה",
+   "label": "פתיחה (8 chapters; polemic against Reform, keyword passages only)",
+   "chars": 56897,
+   "read": "parts",
+   "found": 0
+  }
+ ],
+ "searched": [
+  "דרכי תמיד",
+  "וכדרכי",
+  "ומדרכי",
+  "אין דרכי",
+  "שיטתי תמיד",
+  "מנהגי",
+  "מעולם לא הוריתי",
+  "כבר כתבתי כמה פעמים",
+  "כלל גדול בהוראה",
+  "ללמד זכות על המנהג",
+  "ליישב המנהג",
+  "מנהג ישראל תורה",
+  "הנח להם לישראל",
+  "אין לנו אלא דברי",
+  "כח דהיתרא",
+  "יפתח בדורו",
+  "רשות לחלוק",
+  "הלכה למעשה איני",
+  "להקל בשעת הדחק",
+  "מפי ספרים",
+  "ספרי הקיצורים",
+  "קבלנו הוראות",
+  "לקיים המנהג",
+  "דרכי בהוראה",
+  "חלילה לנו",
+  "מחובתנו",
+  "כל ימי נזהרתי",
+  "להצדיק המנהג",
+  "ליישב מנהג העולם",
+  "פוק חזי מאי עמא דבר",
+  "אין לדיין אלא",
+  "לחלוק על הפוסקים",
+  "מורה הוראה צריך",
+  "יראת ההוראה",
+  "תקנת עגונות",
+  "לסמוך על",
+  "בתראי",
+  "מפי סופרים",
+  "דרכי בתשובותי",
+  "כפי דרכי",
+  "דרכי לא",
+  "לא אמנע",
+  "כלל גדול בידינו",
+  "נקטינן להקל",
+  "אין כחנו",
+  "לחדש חומרות",
+  "כחא דהיתרא",
+  "הלכה כבתראי",
+  "אין לנו לדחות מנהג",
+  "מקובלני",
+  "אין בכחנו לחלוק",
+  "אנן יתמי",
+  "להלכה ולא למעשה",
+  "אם יסכימו עמי",
+  "ידוע דרכי",
+  "דרכי בקודש",
+  "כלל נקוט בידי",
+  "וכלל גדול",
+  "על המורה הוראה",
+  "הפוסק צריך",
+  "כחא דהתירא עדיף",
+  "לבדות מלבנו",
+  "ספרי קיצורים",
+  "שלא להוציא לעז",
+  "נהרא נהרא ופשטיה",
+  "אין בידינו לחדש",
+  "מדעת עצמנו",
+  "מנהג טעות הוא",
+  "יש לבטל המנהג",
+  "לבטל את המנהג",
+  "מצוה לחזר אחר",
+  "תקנת עגונא",
+  "חובה עלינו לעשות",
+  "אין משגיחין",
+  "תורתנו הקדושה נצחית",
+  "אין לשנות ממנהג",
+  "קבלנו הוראות מרן",
+  "הרמ\"א אשר קבלנו",
+  "כל המורה",
+  "להקל בעגונות",
+  "משום עיגונא",
+  "אין להוסיף חומרות",
+  "להחמיר מדעתנו",
+  "חומרות יתירות",
+  "להקל מדעתנו",
+  "איני רואה להחמיר",
+  "לולי דמסתפינא",
+  "ואין אנו אחראים",
+  "נשתנו הטבעים",
+  "כבתראי",
+  "תורה היא וללמוד אני צריך",
+  "אמת אגיד ולא אכחד",
+  "כדאי לחלוק",
+  "אבל אין משוא פנים",
+  "חובתנו לחפש",
+  "צדדי היתר לעגונה",
+  "מדת חסידות ולא מדינא",
+  "כל מה שאפשר להקל"
+ ],
+ "items": [
+  {
+   "topic": "Q5",
+   "where": "intro",
+   "vol": "חלק א",
+   "siman": "הקדמה",
+   "he": "שכל הדברים הנאמרים בדבר הנוגע למעשה אינם אלא רק הצעה של משא ומתן בהלכה בלבד",
+   "en": "that all the things said on a matter touching practice are nothing but only a proposal of give-and-take in halakhah alone",
+   "note": "A disclaimer he sets at the head of his first volume of responsa, \"as a condition preceding practice\"; it covers everything practical in the book.",
+   "scope": "self",
+   "against": false
+  },
+  {
+   "topic": "Q11",
+   "where": "intro",
+   "vol": "חלק א",
+   "siman": "הקדמה",
+   "he": "ללכת בדרך - המלך. בדרכי החידוש וההוראה הסלולים ומקובלים מגדולי חכמי דור דור מבלי לנטות ימין ושמאל",
+   "en": "to walk on the king's highway, in the paths of novellae and ruling paved and accepted from the great sages of every generation, without turning right or left",
+   "note": "Said of how anyone who comes to clarify a law should proceed; just before it he warns against uprooting fixed and accepted laws.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q4",
+   "where": "intro",
+   "vol": "חלק יא",
+   "siman": "הקדמה",
+   "he": "כשהמה בנוים ומיוסדים על יסודות איתנים של רבותינו הפוסקים ז\"ל שבכל הדורות, כי כל תורה שאין לה בית - אב אינה תורה",
+   "en": "when they are built and founded on the firm foundations of our masters the poskim of all the generations, for any Torah that has no father's house is not Torah",
+   "note": "In thanking God for letting him produce novellae aimed at practical law; the closing clause is a Yerushalmi maxim he adopts. Vol. 21 repeats it of his books.",
+   "scope": "self",
+   "against": false
+  },
+  {
+   "topic": "other",
+   "where": "siman",
+   "vol": "חלק ה - רמת רחל",
+   "siman": "ה",
+   "he": "ואמרתי כמה גדולים דברי רבותינו ז\"ל שהזהירו לנו לא להורות עפ\"י ספרי הקיצורים",
+   "en": "and I said, how great are the words of our rabbis who warned us not to rule from books of digests",
+   "note": "Subject: ruling from digests. He had seen a lenient ruling reported in another work, then found the original responsum gave quite a different picture.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q11",
+   "where": "siman",
+   "vol": "חלק י",
+   "siman": "א",
+   "he": "אי אפשר לבוא בזמנינו לחלוק על הפוסקים שקדמונו אפילו בראיות הכי חזקות שיראו לנגד עינינו",
+   "en": "it is impossible in our time to come and disagree with the poskim who preceded us, even with the strongest proofs that may appear before our eyes",
+   "note": "In the long treatment of entry to the Temple Mount; he says it and then answers the permitting arguments anyway.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q2",
+   "where": "siman",
+   "vol": "חלק יז",
+   "siman": "כו",
+   "he": "דיכול המורה לפסוק בזה כהקדמון אם נראה הדבר בעיניו, אולם אם בכל זאת נראה לו לפסוק כפוסקים האחרונים",
+   "en": "that the authority may rule in this like the earlier one if it seems right to him; but if nevertheless it seems right to him to rule like the later poskim",
+   "note": "On a newly found early responsum: the rule that the law follows the later authority does not bind here, and the posek may go either way (the later side are \"the well-known poskim\").",
+   "scope": "all poskim",
+   "against": true
+  },
+  {
+   "topic": "Q16",
+   "where": "siman",
+   "vol": "חלק יז",
+   "siman": "כו",
+   "he": "כל שיש כבר מנהג שנשתרש בזה, אזי שפיר אין לבטל המנהג משום כך כאשר יש לו להמנהג שרשים וטעמים בהלכה",
+   "en": "wherever there is already a custom rooted in the matter, the custom is not to be abolished on that account, when the custom has roots and reasons in halakhah",
+   "note": "Limits the previous statement: a newly found Rambam responsum does not overturn an established synagogue practice that has support in the sources.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q16",
+   "where": "siman",
+   "vol": "חלק ה",
+   "siman": "יז",
+   "he": "כי חוששני מאד משום מנהג ישראל תורה וקול המון שהוא כקול שדי",
+   "en": "for I am very concerned because of 'the custom of Israel is Torah' and the voice of the multitude, which is like the voice of the Almighty",
+   "note": "On settling in Spain: he had argued no binding ban is known, then withholds a free permit because people widely believe the exiles banned it. About this practice, on general grounds.",
+   "scope": "self",
+   "against": false
+  },
+  {
+   "topic": "other",
+   "where": "siman",
+   "vol": "חלק ו",
+   "siman": "מב - קונ' אורחות המשפטים פרק ח",
+   "he": "ללכת בעינים סגורות אחרי כל משפט וחק שנזכר בגמ' ונפסק לנהוג כמותו, ואפילו אם מבוסס הנהו על יסוד מנהגי בני אדם",
+   "en": "to walk with closed eyes after every law and statute mentioned in the Gemara and ruled to be followed, even if it is based on the foundation of human customs",
+   "note": "Subject: the authority of Talmudic law. He concludes from Rambam that all Israel are so obliged and no power in the world can change these laws.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q16",
+   "where": "siman",
+   "vol": "חלק ה - רמת רחל",
+   "siman": "מח",
+   "he": "צריך כ\"א לחוש על כך בהיות וקבלנו עלינו להורות בכ\"מ כפי הכרעת בעלי השו\"ע ונושאי כליהם המפורסמים",
+   "en": "everyone must be concerned about this, since we have accepted upon ourselves to rule everywhere according to the decision of the authors of the Shulchan Arukh and its well-known commentators",
+   "note": "Many people sat on chairs before burial (aninut); he finds this does not justify the practice against the Shulchan Arukh, although another author declined to protest.",
+   "scope": "all poskim",
+   "against": true
+  },
+  {
+   "topic": "Q10",
+   "where": "siman",
+   "vol": "חלק יז",
+   "siman": "כ",
+   "he": "לעקור הלכות גדולות בזה וקבועות לחיוב תענית בש\"ס רמב\"ם ושו\"ע באין חולק, ולקבוע גלל כן מדעת עצמנו כי נשתנו הטבעיים בזה",
+   "en": "to uproot great and fixed laws obliging the fast, in the Talmud, Rambam and Shulchan Arukh without dissent, and to determine on that account of our own accord that nature has changed in this",
+   "note": "Rejecting, as a question (\"how can we\"), a blanket permit for pregnant women to eat on Yom Kippur because the generations have weakened; individual cases should ask a sage.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q10",
+   "where": "siman",
+   "vol": "חלק י",
+   "siman": "כה (פרק ד)",
+   "he": "הקביעה העקרונית בזה אין לנו אלא דברי התורה ולקבלת אבותינו וכל המהרהר מהרהר אחר השכינה",
+   "en": "the determination of principle in this: we have only the words of the Torah and the tradition of our fathers, and whoever questions it questions the Shekhinah",
+   "note": "On the signs of death: doctors may and must try further tests, but the criterion itself is not theirs to change; he follows Chatam Sofer.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q10",
+   "where": "siman",
+   "vol": "חלק ו",
+   "siman": "מב - קונ' אורחות המשפטים פרק א",
+   "he": "ברור הדבר כי עלינו לקבוע את עמדתנו עפ\"י דעת רובא דרובא של הרופאים",
+   "en": "the matter is clear that we must determine our position according to the opinion of the great majority of the doctors",
+   "note": "Divorce case turning on a husband's mental illness; he calls the point obvious everywhere, but it concerns diagnosis of fact, not the law itself.",
+   "scope": "all poskim",
+   "against": true
+  },
+  {
+   "topic": "Q8",
+   "where": "siman",
+   "vol": "חלק ה",
+   "siman": "כד",
+   "he": "ובאשר שכידוע מצוה גדולה לחפש בצדדא דהיתרא למען הצל בת ישראל מכבלי עיגון, ובפרט צעירה לימים",
+   "en": "and since, as is known, it is a great mitzvah to search for grounds of permission in order to save a daughter of Israel from the chains of iggun, especially one young in years",
+   "note": "Opening an agunah ruling; a conventional duty that he states as his reason for setting out to find a permit.",
+   "scope": "all poskim",
+   "against": false
+  }
+ ]
+}

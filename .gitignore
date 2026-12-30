@@ -1,0 +1,10 @@
+RUN-NOTES.md
+scripts/reader.js
+scripts/search.js
+scripts/intro.js
+scripts/save_counts.py
+scripts/save_counts_new.py
+__pycache__/
+*.pyc
+local/
+scripts/instructions-reader.md

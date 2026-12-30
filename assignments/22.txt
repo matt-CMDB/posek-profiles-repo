@@ -1,0 +1,16 @@
+key | sample no. | book | volume | siman | length
+MAIN
+auerbach | 16 | מנחת שלמה | תניינא (ב - ג) | יז | -
+auerbach | 18 | מנחת שלמה | תניינא (ב - ג) | א | -
+auerbach | 35 | מנחת שלמה | תניינא (ב - ג) | יד | -
+grodzenski | 36 | אחיעזר | חלק ב - יורה דעה | כג | -
+uziel | 6 | משפטי עוזיאל | כרך ג - אורח חיים | נד | -
+uziel | 27 | משפטי עוזיאל | כרך ב - יורה דעה | לג | -
+uziel | 18 | משפטי עוזיאל | כרך ב - יורה דעה | ד | -
+grodzenski | 21 | אחיעזר | חלק ב - יורה דעה | לז | -
+uziel | 25 | משפטי עוזיאל | כרך א - יורה דעה | יב | -
+auerbach | 1 | מנחת שלמה | חלק א | כז | -
+grodzenski | 3 | אחיעזר | חלק א - אבן העזר | לו | -
+grodzenski | 27 | אחיעזר | חלק ג | י | -
+RESERVE
+none: every siman here has a practical ruling; code them all

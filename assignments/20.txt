@@ -1,0 +1,24 @@
+key | sample no. | book | volume | siman | length
+MAIN
+grodzenski | 5 | אחיעזר | חלק ג | טז | 8304 chars
+auerbach | 5 | מנחת שלמה | תניינא (ב - ג) | נו | 8369 chars
+uziel | 5 | משפטי עוזיאל | כרך ד - חושן משפט | י | 8761 chars
+tzitz | 3 | ציץ אליעזר | חלק יג | עג | 10280 chars
+uziel | 11 | משפטי עוזיאל | כרך ג - אורח חיים | מט | 6150 chars
+auerbach | 11 | מנחת שלמה | חלק א | פב | 30158 chars
+grodzenski | 11 | אחיעזר | חלק ב - יורה דעה | מז | 19235 chars
+tzitz | 11 | ציץ אליעזר | חלק יח | סט | 12517 chars
+grodzenski | 17 | אחיעזר | חלק א - אבן העזר | כט | 35044 chars
+auerbach | 17 | מנחת שלמה | חלק א | פג | 14878 chars
+uziel | 17 | משפטי עוזיאל | כרך א - אורח חיים | ח | 3984 chars
+seridei | 34 | שרידי אש | חלק א | סה | 7224 chars
+uziel | 23 | משפטי עוזיאל | כרך ב - יורה דעה | כח | 13915 chars
+auerbach | 23 | מנחת שלמה | חלק א | עה | 9416 chars
+grodzenski | 23 | אחיעזר | חלק ג | עב | 6585 chars
+RESERVE (use only to replace a screened-out siman of the same posek, in this order)
+grodzenski | 29 | אחיעזר | חלק ב - יורה דעה | מט | 34235 chars
+auerbach | 29 | מנחת שלמה | תניינא (ב - ג) | צג | 13139 chars
+uziel | 29 | משפטי עוזיאל | כרך ד - עניינים כלליים | יח | 35630 chars
+grodzenski | 35 | אחיעזר | חלק ג | נח | 7585 chars
+auerbach | 35 | מנחת שלמה | תניינא (ב - ג) | יד | 4086 chars
+uziel | 35 | משפטי עוזיאל | כרך ד - חושן משפט | לג | 29499 chars

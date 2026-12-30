@@ -1,0 +1,326 @@
+[
+{
+"id": 89,
+"posek": "grodzenski",
+"book": "אחיעזר",
+"vol": "חלק ב - יורה דעה",
+"siman": "ב",
+"practice": "Rubbing a nicked shechitah knife smooth to permit the animal",
+"against": "Rule that a nicked knife disqualifies; Chatam Sofer"
+},
+{
+"id": 86,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ג - אורח חיים",
+"siman": "עה",
+"practice": "Saying 'et musaf' on Yom Kippur, not 'et musefei'",
+"against": "Rambam text reading et musefei"
+},
+{
+"id": 80,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק ב (יורה דעה)",
+"siman": "קמז",
+"practice": "Shaving after thirty days even when mourning a parent",
+"against": "Parents: wait until friends rebuke (ge'arah)"
+},
+{
+"id": 97,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ג - אורח חיים",
+"siman": "ו",
+"practice": "Saying Shabbat Musaf aloud once, without silent prayer and repetition",
+"against": "Talmud's requirement of silent prayer and repetition (Radbaz)"
+},
+{
+"id": 84,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "תניינא (ב - ג)",
+"siman": "מו",
+"practice": "One day of Yom Tov even in places messengers never reached",
+"against": "Rambam, Kiddush HaChodesh ch. 5"
+},
+{
+"id": 104,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ג - אורח חיים",
+"siman": "יד",
+"practice": "Not calling a minor for aliyot other than seventh or maftir",
+"against": "Mishnah and Rambam: a minor counts among the seven"
+},
+{
+"id": 88,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ג - אורח חיים",
+"siman": "ד",
+"practice": "Praying in tallit and tefillin from dawn on Selichot and Shavuot",
+"against": "Time of tzitzit/tefillin: when one can recognise a friend"
+},
+{
+"id": 91,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "תניינא (ב - ג)",
+"siman": "צט",
+"practice": "Putting on tefillin privately, without blessing, on a non-death-day burial",
+"against": "Gemara's wording forbidding a mourner tefillin the first day"
+},
+{
+"id": 76,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק טז",
+"siman": "א",
+"practice": "After the zimun invitation, each diner says Grace aloud on his own",
+"against": "SA OC 183:7 and Mishnah Berurah: say along quietly"
+},
+{
+"id": 101,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "חלק א",
+"siman": "כה",
+"practice": "Not guarding pasteurised grape juice from a non-Jew's touch",
+"against": "Talmudic 'cooked wine' as Rishonim describe it"
+},
+{
+"id": 96,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ג - אורח חיים",
+"siman": "סו",
+"practice": "Keeping only one festival day in Gaza, including new settlers",
+"against": "Rambam: unproven or newly settled places keep two days"
+},
+{
+"id": 99,
+"posek": "grodzenski",
+"book": "אחיעזר",
+"vol": "חלק ג",
+"siman": "לב",
+"practice": "Orthodox newspaper spelling God's name in the vernacular",
+"against": "Shach, Tumim; Rosh Hashanah 18 concern about disgrace"
+},
+{
+"id": 103,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "חלק א",
+"siman": "נו",
+"practice": "Not tithing grapes bought to eat from non-Jews, then pressed",
+"against": "Mabit's objection (and later acharonim)"
+},
+{
+"id": 85,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ג - אורח חיים",
+"siman": "ט",
+"practice": "A congregant, not the chazan, calls 'Kohanim'",
+"against": "Rambam and SA OC 128: chazan calls"
+},
+{
+"id": 78,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ב",
+"siman": "שלד",
+"practice": "Lighting Chanukah candles abroad from the start of sunset",
+"against": "Testimony that the Gra's study hall lit much later"
+},
+{
+"id": 79,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק א (אורח חיים)",
+"siman": "קכא",
+"practice": "Putting out synagogue Chanukah lights after Maariv, relighting at Shacharit",
+"against": "Magen Avraham 670:2: they burn until midnight"
+},
+{
+"id": 87,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ג - אורח חיים",
+"siman": "יא",
+"practice": "Omitting tachanun where a bar mitzvah boy prays",
+"against": "SA OC 131:4 exceptions do not include it"
+},
+{
+"id": 106,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ב - יורה דעה",
+"siman": "לב",
+"practice": "Women growing manicured nails and immersing without cutting them",
+"against": "Rema: the accepted custom of cutting nails"
+},
+{
+"id": 102,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "חלק א",
+"siman": "סב",
+"practice": "Observant Jews trust each other on tithes without formal chaver acceptance",
+"against": "Gemara's demai rules on non-chaverim"
+},
+{
+"id": 107,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ג - אורח חיים",
+"siman": "כ",
+"practice": "Jerusalem Sephardim sit by the ark with their backs to it",
+"against": "Rule against turning one's back on the Torah"
+},
+{
+"id": 100,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "חלק א",
+"siman": "לז",
+"practice": "Heter-mechira growers separate poor tithe, not second tithe, in Shemitah",
+"against": "Tosafot Rid, Mishnah Yadayim, Rambam"
+},
+{
+"id": 81,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "תניינא (ב - ג)",
+"siman": "צה",
+"practice": "Not laying tefillin on burial day after death the day before",
+"against": "Gemara MK 21a, Rambam: one day only"
+},
+{
+"id": 82,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "תניינא (ב - ג)",
+"siman": "לט",
+"practice": "Jerusalem eruv makes no correction at bends in alleys",
+"against": "SA OC 364:3 and its commentators"
+},
+{
+"id": 92,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "חלק א",
+"siman": "סז",
+"practice": "Redeeming sub-perutah second tithe onto previously used coins",
+"against": "Rambam, Tur, Shulchan Aruch omit it; Ritva, Rosh limit it"
+},
+{
+"id": 108,
+"posek": "grodzenski",
+"book": "אחיעזר",
+"vol": "חלק ב - יורה דעה",
+"siman": "יט",
+"practice": "Burial society members taking burial fees",
+"against": "No pay for a mitzvah; no profit from the dead"
+},
+{
+"id": 110,
+"posek": "grodzenski",
+"book": "אחיעזר",
+"vol": "חלק ג",
+"siman": "כ",
+"practice": "Levirate marriage no longer allowed; only chalitzah",
+"against": "Gemara and Rishonim permitting yibbum"
+},
+{
+"id": 75,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק ט",
+"siman": "טו",
+"practice": "Teaching writing and arithmetic in cheder rooms used for Torah study",
+"against": "Rav Pealim and Vayomer Yitzchak forbid; study-hall sanctity"
+},
+{
+"id": 94,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "תניינא (ב - ג)",
+"siman": "נח",
+"practice": "Lighting Chanukah candles in synagogue with a blessing",
+"against": "No blessing on a mere custom (Rambam, Shulchan Aruch 422)"
+},
+{
+"id": 77,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך א",
+"siman": "תשפב",
+"practice": "Writing a get without the family name",
+"against": "Chatam Sofer; identification must be clear from the get"
+},
+{
+"id": 93,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "תניינא (ב - ג)",
+"siman": "סב",
+"practice": "Permitting pot and food when eggs cooked together include a blood spot",
+"against": "Rule requiring sixty-fold nullification for the pot and liquid"
+},
+{
+"id": 95,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ד - עניינים כלליים",
+"siman": "א",
+"practice": "Different communities keeping different prayer customs in one synagogue",
+"against": "Lo titgodedu (Yevamot, Rambam)"
+},
+{
+"id": 105,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ג - אורח חיים",
+"siman": "ז",
+"practice": "Chazzan delays the repetition for a slow worshipper or the rabbi",
+"against": "Rema: do not wait, even for notables"
+},
+{
+"id": 98,
+"posek": "uziel",
+"book": "משפטי עוזיאל",
+"vol": "כרך ב - יורה דעה",
+"siman": "נ",
+"practice": "Safed: one bench serves both Elijah's chair and the sandek",
+"against": "Tur and Shulchan Aruch: make a chair for Elijah"
+},
+{
+"id": 83,
+"posek": "auerbach",
+"book": "מנחת שלמה",
+"vol": "חלק א",
+"siman": "יט",
+"practice": "Guests from abroad have Israelis do melachah on second Yom Tov",
+"against": "Guest keeps second day, including telling others"
+},
+{
+"id": 109,
+"posek": "grodzenski",
+"book": "אחיעזר",
+"vol": "חלק ג",
+"siman": "נח",
+"practice": "Scribes make the tefillin shin attached to the leather",
+"against": "Ruling of the acharonim against an attached shin"
+},
+{
+"id": 90,
+"posek": "grodzenski",
+"book": "אחיעזר",
+"vol": "חלק ג",
+"siman": "לד",
+"practice": "Observant farmers in the moshavot milk on Shabbat themselves",
+"against": "Milking forbidden on Shabbat; Mishkenot Yaakov"
+}
+]

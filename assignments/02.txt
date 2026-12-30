@@ -1,0 +1,24 @@
+key | sample no. | book | volume | siman | length
+MAIN
+igros | 2 | אגרות משה | יורה דעה חלק ד | כד | 2230 chars
+shalom_messas | 2 | תבואות שמ"ש | אורח חיים | מט | 5239 chars
+ovadia | 2 | יביע אומר | חלק ב - אבן העזר | טו | 7866 chars
+tzitz | 2 | ציץ אליעזר | חלק כב | מא | 2605 chars
+shternbuch | 2 | תשובות והנהגות | כרך ה | שעו | 1624 chars
+melamed | 2 | מלמד להועיל | חלק ג (אבן העזר וחושן משפט) | סב | 2743 chars
+seridei | 2 | שרידי אש | חלק א | יג | 4202 chars
+seridei | 14 | שרידי אש | חלק ב | לה | 9252 chars
+melamed | 14 | מלמד להועיל | חלק א (אורח חיים) | סו | 2071 chars
+shternbuch | 14 | תשובות והנהגות | כרך א | דש | 2091 chars
+tzitz | 14 | ציץ אליעזר | חלק טו | לז | 18243 chars
+ovadia | 14 | יביע אומר | חלק א - יורה דעה | יא | 68849 chars
+shalom_messas | 14 | תבואות שמ"ש | אבן העזר | קלו | 9207 chars
+igros | 14 | אגרות משה | אורח חיים חלק ג | מד | 15347 chars
+RESERVE (use only to replace a screened-out siman of the same posek)
+igros | 26 | אגרות משה | יורה דעה חלק א | קנ | 46293 chars
+shalom_messas | 26 | תבואות שמ"ש | אורח חיים | יד | 11959 chars
+ovadia | 26 | יביע אומר | חלק ח - אורח חיים | לז | 84737 chars
+tzitz | 26 | ציץ אליעזר | חלק יא | עב | 3208 chars
+shternbuch | 26 | תשובות והנהגות | כרך ב | פג | 1114 chars
+melamed | 26 | מלמד להועיל | חלק א (אורח חיים) | יג | 1786 chars
+seridei | 26 | שרידי אש | חלק ב | יא | 33802 chars

@@ -1,0 +1,335 @@
+[
+{
+"id": 1,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "יורה דעה",
+"siman": "ע",
+"practice": "Gentile oven baking permitted when a Jew adds a chip to the fire",
+"against": "Shulchan Aruch 113: stoking does not help for cooked foods"
+},
+{
+"id": 3,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אבן העזר",
+"siman": "פו",
+"practice": "Moroccan courts require a get in doubtful kiddushin Maran would dismiss",
+"against": "Shulchan Aruch (Maran): one witness, no kiddushin"
+},
+{
+"id": 5,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק א",
+"siman": "עז",
+"practice": "Youth movement boys and girls singing Shabbat songs together",
+"against": "Shulchan Aruch OC 75:3 and EH 21:1 on women's singing"
+},
+{
+"id": 7,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ג - אורח חיים",
+"siman": "לד",
+"practice": "Reciting vidui quietly between the sets of shofar blasts",
+"against": "Shulchan Aruch (Maran) forbids interruption between sets"
+},
+{
+"id": 9,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אורח חיים",
+"siman": "עד",
+"practice": "Standing for Kedushah DeSidra on Saturday night",
+"against": "Sefer HaKaneh (in Magen Avraham): that kind of Kedushah is said sitting"
+},
+{
+"id": 11,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ב",
+"siman": "קכב",
+"practice": "Many guests omit the Talmudic blessing for the host in Birkat HaMazon",
+"against": "Gemara, Rambam and Shulchan Aruch: guest adds the host blessing"
+},
+{
+"id": 13,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "אורח חיים חלק ה",
+"siman": "ט",
+"practice": "Using another's swapped coat or overshoes taken by mistake from shul",
+"against": "Bava Batra 46a; Shulchan Aruch CM 136:2"
+},
+{
+"id": 15,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אורח חיים",
+"siman": "ה",
+"practice": "In Meknes, all, including the pious, carry watches on Shabbat",
+"against": "Shulchan Aruch 308:51 leaves carrying a timepiece in doubt"
+},
+{
+"id": 17,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ח - חושן משפט",
+"siman": "ד",
+"practice": "Taking books out of Eretz Yisrael to the diaspora",
+"against": "Yerushalmi Sanhedrin 3:9 forbids removing books"
+},
+{
+"id": 19,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק י",
+"siman": "ח",
+"practice": "Women refraining from prayer and blessings while menstruating",
+"against": "Gemara, SA OC 88: a niddah is obligated"
+},
+{
+"id": 21,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ב",
+"siman": "תקלה",
+"practice": "Rounded-top Tablets of the Covenant displayed above the synagogue ark",
+"against": "Bava Batra 14a square tablets; minim concern"
+},
+{
+"id": 23,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ג",
+"siman": "רצג",
+"practice": "Fathers give the honour of sandek to a scholar instead of holding the baby",
+"against": "Principle that one performs one's own mitzvah (mitzvah bo)"
+},
+{
+"id": 25,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק א - אורח חיים",
+"siman": "כד",
+"practice": "In Egypt, non-Jews knead and bake matzot, including mitzvah matzah, under Jewish supervision",
+"against": "Shulchan Aruch and Rishonim requiring Jewish lishmah preparation"
+},
+{
+"id": 27,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ח - יורה דעה",
+"siman": "ב",
+"practice": "Moshav farmers puncture bloated cows' rumen and keep using the milk",
+"against": "Shulchan Aruch/Rema: a punctured rumen makes treifah"
+},
+{
+"id": 29,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ב",
+"siman": "תרמה",
+"practice": "Saying sheva berachot with any new guest, not an important one",
+"against": "Tosafot Ketubot 7b, Mordechai, Yam shel Shlomo, Chazon Ish"
+},
+{
+"id": 31,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק א",
+"siman": "כב",
+"practice": "Shochetim taking meat portions from kosher animals as wages",
+"against": "Bechorot 29a suspicion rule; Rambam's commentary there"
+},
+{
+"id": 33,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק ב (יורה דעה)",
+"siman": "קלח",
+"practice": "Mourners put on tefillin after a burial held the day after death",
+"against": "Nearly all acharonim: no tefillin on the first day of mourning"
+},
+{
+"id": 35,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק ה - רמת רחל",
+"siman": "לב",
+"practice": "Saying Tzidduk HaDin at the cemetery rather than at the moment of death",
+"against": "Shulchan Aruch: said at the departure of the soul"
+},
+{
+"id": 37,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק ב (יורה דעה)",
+"siman": "ח",
+"practice": "Polish slaughterers pass an animal with embedded needle after straw probe",
+"against": "Chullin 51 and nearly all poskim: treifah"
+},
+{
+"id": 39,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק ב",
+"siman": "צו",
+"practice": "Burying without keeping six handbreadths between graves where space is short",
+"against": "Shulchan Aruch YD 362: partition or spacing between dead"
+},
+{
+"id": 41,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק ב (יורה דעה)",
+"siman": "ו",
+"practice": "Berlin slaughterers inflate only the cut-off lobe with the defect",
+"against": "Custom and rabbis' view: inflate the whole lung"
+},
+{
+"id": 43,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ט - אורח חיים",
+"siman": "טו",
+"practice": "Carrying a Torah scroll to a mourner's house for readings",
+"against": "Yerushalmi/SA 135:14: scroll is not brought to people"
+},
+{
+"id": 45,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק א (אורח חיים)",
+"siman": "פה",
+"practice": "Soaking butter three days before Pesach and then eating it on Pesach",
+"against": "No posek knows it; salted butter and pagum-on-Pesach concerns"
+},
+{
+"id": 47,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך א",
+"siman": "תריז",
+"practice": "Not shaving female converts' hair before immersion",
+"against": "Rema YD 268, Rif, Gra: converts are shaved"
+},
+{
+"id": 49,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק ב",
+"siman": "ט",
+"practice": "Selling animals and meat to Jews who will violate dietary law",
+"against": "Lifnei iver / mesayea (Rema, Shakh, Gra YD 151)"
+},
+{
+"id": 51,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק א (אורח חיים)",
+"siman": "סג",
+"practice": "Chazanim sounding a tuning fork on Shabbat to find the note",
+"against": "Rabbinic ban on musical instruments on Shabbat"
+},
+{
+"id": 53,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ט - אורח חיים",
+"siman": "ח",
+"practice": "Saying she'asah li kol tzorki on Tisha B'Av and Yom Kippur",
+"against": "Rambam and Arizal: omit it when shoes forbidden"
+},
+{
+"id": 55,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ז - אורח חיים",
+"siman": "מא",
+"practice": "Ending the day at Geonim's sunset, so circumcising on Shabbat",
+"against": "Shulchan Aruch OC 261 follows Rabbeinu Tam"
+},
+{
+"id": 57,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ט - אורח חיים",
+"siman": "כב",
+"practice": "Opening Yom Tov weekday psalms of praise with Mizmor Shir LeYom HaShabbat",
+"against": "Beit Yosef (Orchot Chaim): begin from Tov Lehodot"
+},
+{
+"id": 59,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ט - אורח חיים",
+"siman": "כה",
+"practice": "Lighting Shabbat lamps with cottonseed oil in Jerusalem",
+"against": "Shabbat 21a and Shulchan Aruch 264 forbidding cottonseed oil"
+},
+{
+"id": 61,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק א",
+"siman": "כח",
+"practice": "Kiddush in synagogue even when no guests eat there",
+"against": "SA OC 269: better not to; Rosh"
+},
+{
+"id": 63,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "יורה דעה",
+"siman": "יא",
+"practice": "Beit din permits when a knife hits something hard after slaughter and is found nicked",
+"against": "Shulchan Aruch YD 18: doubt is treated stringently"
+},
+{
+"id": 65,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך א",
+"siman": "שכג",
+"practice": "In Israel, saying shehecheyanu over the four megillot read from parchment",
+"against": "Soferim and poskim mention only al mikra megillah"
+},
+{
+"id": 67,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק א (אורח חיים)",
+"siman": "ג",
+"practice": "Calling barchu and Shema aloud though the ten have already prayed individually",
+"against": "Radbaz (Magen Avraham), followed by Chatam Sofer, Chayei Adam"
+},
+{
+"id": 69,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "אורח חיים חלק ה",
+"siman": "כ",
+"practice": "Saying Havdalah standing",
+"against": "Tosafot and Shulchan Aruch: Havdalah is said sitting"
+},
+{
+"id": 71,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק יז",
+"siman": "יח",
+"practice": "Chazan reciting the priestly blessing without kohanim does not turn side to side",
+"against": "Magen Avraham 127:3 from Zohar Chadash; Mishnah Berurah"
+},
+{
+"id": 73,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "יורה דעה",
+"siman": "פא",
+"practice": "Slaughterer is paid only for animals found kosher",
+"against": "SA YD 18:18: take pay for treif too"
+}
+]

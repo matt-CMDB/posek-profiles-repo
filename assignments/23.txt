@@ -1,0 +1,27 @@
+key | sample no. | book | volume | siman | length
+MAIN (see the note at the top of your instructions: stop each posek when its target is met)
+auerbach | 25 | מנחת שלמה | חלק א | נ | 23710 chars
+auerbach | 26 | מנחת שלמה | תניינא (ב - ג) | צה | 9913 chars
+auerbach | 27 | מנחת שלמה | חלק א | נט | 12646 chars
+auerbach | 28 | מנחת שלמה | תניינא (ב - ג) | כא | 4215 chars
+grodzenski | 33 | אחיעזר | חלק ב - יורה דעה | כו | 36116 chars
+grodzenski | 37 | אחיעזר | חלק א - אבן העזר | כז | 18182 chars
+grodzenski | 38 | אחיעזר | חלק ב - יורה דעה | לה | 20129 chars
+grodzenski | 39 | אחיעזר | חלק ב - יורה דעה | מח | length unknown
+grodzenski | 40 | אחיעזר | חלק ג | סח | length unknown
+grodzenski | 41 | אחיעזר | חלק ב - יורה דעה | כ | length unknown
+grodzenski | 42 | אחיעזר | חלק ג | פ | length unknown
+grodzenski | 43 | אחיעזר | חלק ג | מא | length unknown
+grodzenski | 44 | אחיעזר | חלק ב - יורה דעה | לד | length unknown
+grodzenski | 45 | אחיעזר | חלק ב - יורה דעה | ה | length unknown
+grodzenski | 46 | אחיעזר | חלק א - אבן העזר | טו | length unknown
+grodzenski | 47 | אחיעזר | חלק ג | נב | length unknown
+grodzenski | 48 | אחיעזר | חלק א - אבן העזר | יב | length unknown
+grodzenski | 49 | אחיעזר | חלק א - אבן העזר | כה | length unknown
+grodzenski | 50 | אחיעזר | חלק א - אבן העזר | י | length unknown
+grodzenski | 51 | אחיעזר | חלק ג | ס | length unknown
+grodzenski | 52 | אחיעזר | חלק ג | נ | length unknown
+grodzenski | 53 | אחיעזר | חלק ב - יורה דעה | יד | length unknown
+grodzenski | 54 | אחיעזר | חלק ג | פא | length unknown
+RESERVE
+none

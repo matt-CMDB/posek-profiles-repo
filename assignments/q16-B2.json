@@ -1,0 +1,326 @@
+[
+{
+"id": 3,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אבן העזר",
+"siman": "פו",
+"practice": "Moroccan courts require a get in doubtful kiddushin Maran would dismiss",
+"against": "Shulchan Aruch (Maran): one witness, no kiddushin"
+},
+{
+"id": 4,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק יא",
+"siman": "נז",
+"practice": "Chassidim immersing in a mikveh daily during the Nine Days",
+"against": "Custom/Shulchan Aruch ban on washing before Tisha BeAv"
+},
+{
+"id": 7,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ג - אורח חיים",
+"siman": "לד",
+"practice": "Reciting vidui quietly between the sets of shofar blasts",
+"against": "Shulchan Aruch (Maran) forbids interruption between sets"
+},
+{
+"id": 8,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אבן העזר",
+"siman": "צט",
+"practice": "Courts ruling stringently in marriage matters against Maran",
+"against": "Accepted authority of Shulchan Aruch (Maran) in Morocco"
+},
+{
+"id": 11,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ב",
+"siman": "קכב",
+"practice": "Many guests omit the Talmudic blessing for the host in Birkat HaMazon",
+"against": "Gemara, Rambam and Shulchan Aruch: guest adds the host blessing"
+},
+{
+"id": 12,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ה",
+"siman": "קפא",
+"practice": "Individuals omitting Ochila la-Kel in the silent musaf of Rosh Hashanah",
+"against": "Rambam's order of prayer (R. Chaim Brisker)"
+},
+{
+"id": 15,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אורח חיים",
+"siman": "ה",
+"practice": "In Meknes, all, including the pious, carry watches on Shabbat",
+"against": "Shulchan Aruch 308:51 leaves carrying a timepiece in doubt"
+},
+{
+"id": 16,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "יורה דעה",
+"siman": "פ",
+"practice": "Redeeming firstborn on the 31st night even before 29 days 12 793 pass",
+"against": "Bach, Shach, Noda Biyehuda, Chatam Sofer require the full month"
+},
+{
+"id": 19,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק י",
+"siman": "ח",
+"practice": "Women refraining from prayer and blessings while menstruating",
+"against": "Gemara, SA OC 88: a niddah is obligated"
+},
+{
+"id": 20,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק ב",
+"siman": "עח",
+"practice": "Scribes replace only the damaged sheet of a sefer Torah, not three",
+"against": "Masechet Sofrim; Shulchan Aruch YD 280; Chatam Sofer"
+},
+{
+"id": 23,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ג",
+"siman": "רצג",
+"practice": "Fathers give the honour of sandek to a scholar instead of holding the baby",
+"against": "Principle that one performs one's own mitzvah (mitzvah bo)"
+},
+{
+"id": 24,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק א (אורח חיים)",
+"siman": "כד",
+"practice": "Each person at the Shabbat table says his own hamotzi",
+"against": "Shulchan Aruch 167: one blesses for all"
+},
+{
+"id": 27,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ח - יורה דעה",
+"siman": "ב",
+"practice": "Moshav farmers puncture bloated cows' rumen and keep using the milk",
+"against": "Shulchan Aruch/Rema: a punctured rumen makes treifah"
+},
+{
+"id": 28,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "יורה דעה חלק ג",
+"siman": "נב",
+"practice": "Wearing and putting on children a tallit katan below minimum size",
+"against": "Required size for tzitzit obligation (Peri Megadim, Mishnah Berurah)"
+},
+{
+"id": 31,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק א",
+"siman": "כב",
+"practice": "Shochetim taking meat portions from kosher animals as wages",
+"against": "Bechorot 29a suspicion rule; Rambam's commentary there"
+},
+{
+"id": 32,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "יורה דעה חלק ב",
+"siman": "יז",
+"practice": "Declaring treif any broken hip bone even with skin and flesh intact",
+"against": "Talmud and Rishonim would permit it"
+},
+{
+"id": 35,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק ה - רמת רחל",
+"siman": "לב",
+"practice": "Saying Tzidduk HaDin at the cemetery rather than at the moment of death",
+"against": "Shulchan Aruch: said at the departure of the soul"
+},
+{
+"id": 36,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ו",
+"siman": "לג",
+"practice": "Praying shacharit before sunrise in winter to get to work",
+"against": "SA OC 89: before netz only bedieved"
+},
+{
+"id": 39,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק ב",
+"siman": "צו",
+"practice": "Burying without keeping six handbreadths between graves where space is short",
+"against": "Shulchan Aruch YD 362: partition or spacing between dead"
+},
+{
+"id": 40,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק ב",
+"siman": "מב",
+"practice": "Women wait five days before counting seven clean days",
+"against": "Stringency beyond Talmud that delays onah in its time"
+},
+{
+"id": 43,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ט - אורח חיים",
+"siman": "טו",
+"practice": "Carrying a Torah scroll to a mourner's house for readings",
+"against": "Yerushalmi/SA 135:14: scroll is not brought to people"
+},
+{
+"id": 44,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק כ",
+"siman": "מ",
+"practice": "Eating new grain (chadash) from gentile fields outside Israel",
+"against": "SA YD 293 and Gra: chadash forbidden everywhere"
+},
+{
+"id": 47,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך א",
+"siman": "תריז",
+"practice": "Not shaving female converts' hair before immersion",
+"against": "Rema YD 268, Rif, Gra: converts are shaved"
+},
+{
+"id": 48,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אורח חיים",
+"siman": "נו",
+"practice": "Shaving the beard on chol hamoed",
+"against": "Mishnah Moed Katan ban on shaving on chol hamoed"
+},
+{
+"id": 51,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק א (אורח חיים)",
+"siman": "סג",
+"practice": "Chazanim sounding a tuning fork on Shabbat to find the note",
+"against": "Rabbinic ban on musical instruments on Shabbat"
+},
+{
+"id": 52,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ג - יורה דעה",
+"siman": "ו",
+"practice": "Returning to a vacated home within seven years, having left a peg",
+"against": "Arizal's warning; Nehar Mitzrayim rejects the peg"
+},
+{
+"id": 55,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ז - אורח חיים",
+"siman": "מא",
+"practice": "Ending the day at Geonim's sunset, so circumcising on Shabbat",
+"against": "Shulchan Aruch OC 261 follows Rabbeinu Tam"
+},
+{
+"id": 56,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "יורה דעה חלק א",
+"siman": "קלו",
+"practice": "Davening both mincha and maariv after plag hamincha",
+"against": "Berakhot: the two times contradict each other (Tosafot)"
+},
+{
+"id": 59,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ט - אורח חיים",
+"siman": "כה",
+"practice": "Lighting Shabbat lamps with cottonseed oil in Jerusalem",
+"against": "Shabbat 21a and Shulchan Aruch 264 forbidding cottonseed oil"
+},
+{
+"id": 60,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ב - יורה דעה",
+"siman": "יג",
+"practice": "Women immersing with long, manicured nails instead of cutting them",
+"against": "Rema: custom to cut nails before immersion"
+},
+{
+"id": 63,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "יורה דעה",
+"siman": "יא",
+"practice": "Beit din permits when a knife hits something hard after slaughter and is found nicked",
+"against": "Shulchan Aruch YD 18: doubt is treated stringently"
+},
+{
+"id": 64,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "יורה דעה חלק ג",
+"siman": "קנד",
+"practice": "Cutting the grass in Jewish cemeteries",
+"against": "Megillah 29a: one does not gather grass in a cemetery"
+},
+{
+"id": 67,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק א (אורח חיים)",
+"siman": "ג",
+"practice": "Calling barchu and Shema aloud though the ten have already prayed individually",
+"against": "Radbaz (Magen Avraham), followed by Chatam Sofer, Chayei Adam"
+},
+{
+"id": 68,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אורח חיים",
+"siman": "כו",
+"practice": "Women adding pot-warmed cold water to the Sabbath stew",
+"against": "SA OC 253, 318: cooking on Shabbat"
+},
+{
+"id": 71,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק יז",
+"siman": "יח",
+"practice": "Chazan reciting the priestly blessing without kohanim does not turn side to side",
+"against": "Magen Avraham 127:3 from Zohar Chadash; Mishnah Berurah"
+},
+{
+"id": 72,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אבן העזר",
+"siman": "ג",
+"practice": "Court declares a rebellious wife's ketubah forfeit although not yet divorced",
+"against": "A colleague's reading of SA: only upon divorce"
+}
+]

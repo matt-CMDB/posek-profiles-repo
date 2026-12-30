@@ -1,0 +1,365 @@
+{
+ "reader": "B2",
+ "items": [
+  {
+   "id": 3,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 5,
+   "same_without": false,
+   "dir": "strict",
+   "he": "כולם סוברים ללכת אחר המחמיר בזה אפי' נגד מר\"ן ז\"ל ופסקוה הלמ\"ע",
+   "why": "Against a colleague citing Maran (one witness is no kiddushin), he holds that the entrenched practice of Moroccan courts, following later authorities, is to be stringent in ervah even against the Shulchan Aruch, and adds that here Maran might agree."
+  },
+  {
+   "id": 4,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ומעניין הדבר שגם הערוה\"ש בסי' תקנ\"א",
+   "why": "On immersing during the Nine Days he assembles permissions (immersion for purity or prayer is not washing for pleasure: Arukh HaShulchan, Eshel Avraham, Rav Pealim, R. Greenwald) and leaves them standing; the ban on its own terms does not cover it."
+  },
+  {
+   "id": 7,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ולכן יש להודיע זאת באמרי נועם להנוהגים להקל להתודות בין סדר לסדר",
+   "why": "He holds the vidui between sets, rooted in the Ari, contradicts Maran and the Gemara's view of the sets; he rejects 'do not protest' and wants it stopped, gently, as other such customs were abolished."
+  },
+  {
+   "id": 8,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 5,
+   "same_without": false,
+   "dir": "strict",
+   "he": "אדרבא המנהג פשוט בכל בתי דינים לפסוק להחמיר בדבר ערוה היפך מר\"ן ז\"ל",
+   "why": "Against an earlier Moroccan court ruling that they always follow Maran, he insists the settled practice of all courts is to be stringent in ervah and get matters even against Maran (though he finds this particular get kasher)."
+  },
+  {
+   "id": 11,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ולכן רבים לא נהגו היום לברך בעה\"ב בנוסח יהי רצון הנ\"ל, ולא עברו דינא דגמרא",
+   "why": "Though Rambam and Shulchan Aruch require the guest's blessing, he says the Harachaman for the host already discharges the Talmudic duty (cf. Mishnah Berurah 201, Shaar HaTziyun)."
+  },
+  {
+   "id": 12,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ומ\"מ לע\"ד אין להורות לרבים לשנות המנהג ולאומרו ביחיד",
+   "why": "Against Rambam and R. Chaim he argues the wording shows Ochila is the chazan's, yet grants an individual arguably should pray as the chazan does; he would not instruct the public to change."
+  },
+  {
+   "id": 15,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "המנהג פשוט לטלטל כל שעון אף אצל חסידים ואנשי מעשה, וצריכים אנו לדעת על מה אדני המנהג הטבעו",
+   "why": "Since all in Meknes carry watches though Maran (308) left it in doubt, he seeks the custom's basis and finds it in Peri Megadim's ornament distinction (and need of the object), reading Maran as speaking only of sand or shadow clocks; winding he forbids."
+  },
+  {
+   "id": 16,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "עלה בידינו להלכה דאין לפדות בליל ל\"א עד שידקדקו החשבון",
+   "why": "With Bach, Shach, Noda BiYehuda, Chatam Sofer and against R. Ovadia's reading of Maran, he holds one must wait for 29 days 12 793; the local habit of redeeming at night crept in through a misreading and must be corrected."
+  },
+  {
+   "id": 19,
+   "fit": "weak",
+   "fit_why": "Arises as a side argument in a girls' Torah-study debate",
+   "v": 0,
+   "same_without": null,
+   "dir": "strict",
+   "he": "אין איפוא אפילו כמעט מקום של התחסדות בזה",
+   "why": "Against a correspondent's stringency and the Rema's reported custom he insists a niddah must pray and bless (SA, Magen Avraham, Gra, Mishnah Berurah, Peri Chadash); refraining is not proper."
+  },
+  {
+   "id": 20,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ומכיון שהסופרים נהגו כן, מנהג ישראל תורה היא",
+   "why": "R. Weinberg upholds the scribes' practice of not discarding three sheets on our white parchment, against Shulchan Aruch YD 280 and Chatam Sofer, leaning on testimony (Chinukh Beit Yehudah) and on the custom itself."
+  },
+  {
+   "id": 23,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ולפי זה כשמכבד ת\"ח וצדיק והאב שותף במצוה להעמיד מזבח קדוש כזה מעלתו מרובה ועדיף",
+   "why": "The father may be sandek, but honouring a scholar is sound: the Rema says to seek the worthiest sandek, the honoree acts as the father's agent and the father still shares the mitzvah."
+  },
+  {
+   "id": 24,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "other",
+   "he": "מי שיכול להנהיג את בני ביתו שיזהרו שלא להשיח בין ברכה לטעימה, טוב שיהי' מן המהדרין",
+   "why": "The widespread habit of each saying hamotzi gets the Shulchan Arukh HaRav's defence (people do not avoid talking, so custom is as if they intend not to combine), but whoever can should follow Shulchan Aruch 167."
+  },
+  {
+   "id": 27,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ולכן יש לערב את החלב של הבהמה שנדקרה בכרס שבין הצלעות ברוב חלב של היתר",
+   "why": "Though SA treats a punctured rumen as treif (R. Yosi bar Chanina), R. Ovadia finds most rishonim lenient, the doubt rabbinic for mixed milk, and follows R. Z. P. Frank in allowing it in a majority of kosher milk."
+  },
+  {
+   "id": 28,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "עכ\"פ איכא טעם נכון למה שלוקחין בעד הקטנים אף לאלו שהגיעו לחינוך",
+   "why": "R. Feinstein gives a sound reason for undersized tzitzit on children (chinukh met per acharonim cited by the MB, against Peri Megadim; custom obligation for adults per Rema) yet says it is better to buy full-size ones, and wears such himself."
+  },
+  {
+   "id": 31,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ומשו\"ז טרחו כ\"כ כל גדולי הפוסקים הנ\"ל ליישב מנהג קבלת המנות בכל אופן שנהוג",
+   "why": "Against Bekhorot and Rambam's suspicion rule R. Waldenberg distinguishes a fixed salary and leans on Tur, Shulchan Gavoah and the force of custom, noting the poskim strove to justify the practice."
+  },
+  {
+   "id": 32,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "strict",
+   "he": "כיון שהוא ספק במנהג חומרא יתירא שאין לה שום מקור בדינא שודאי יש לדון בספק להקל",
+   "why": "R. Feinstein explains the Rema's odd stringency (YD 55, with Shach) as a safeguard, calls it a baseless excess in doubtful points and lets this slaughterhouse be lenient under need, without abolishing it elsewhere."
+  },
+  {
+   "id": 35,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "other",
+   "he": "אבל כפי הנראה באה הלכה זאת למעוטי בעיקר שלא להגיד כל עוד לא היתה יציאת נשמה",
+   "why": "To fit the cemetery custom R. Waldenberg reads SA's 'at the departure of the soul' (with Ramban, Rema) as mainly excluding earlier recitation, and cites Rokeach, Kol Bo and local customs."
+  },
+  {
+   "id": 36,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ואם יקדים להתפלל קודם הנץ יהיה מיושב בדעתו ויוכל לכוון, אז רשאי להקדים להתפלל קודם הנץ",
+   "why": "SA 89 treats pre-sunrise prayer as after-the-fact; he lets those pressed for work do it when waiting would spoil kavanah (MB 89:39), but says others who join should be urged not to."
+  },
+  {
+   "id": 39,
+   "fit": "weak",
+   "fit_why": "Brief reply, mainly about burying stillborns in a wall or cellar",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ומכש\"כ במרתף שמפסיק קרקע קשה כסלע, כמש\"כ בחידושי רע\"א שם",
+   "why": "R. Weinberg cites Shevut Yaakov (in Pitchei Teshuva 362) that where graveyard space is short people rightly omit the six handbreadths, and finds SA's wording allows any partition, such as solid ground."
+  },
+  {
+   "id": 40,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "strict",
+   "he": "ובע\"כ צ\"ל, כיון שהחמירו מצד חשש טהרה אין בזה משום ביטול מצוות עונה בשעתה",
+   "why": "R. Weinberg will not let the five-day wait (Rema YD 196) be dropped for a mikveh open twice weekly, reasoning that since women accepted it and sages agreed, it cannot count as delaying onah; lenient only in an individual's need."
+  },
+  {
+   "id": 43,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ומעתה כל שמייחדים ארון לכבוד הס\"ת שפיר דמי",
+   "why": "R. Ovadia permits on existing authority: the Rema (135:14) after Maharam Padua allows it when an ark is prepared, with Eliyah Rabbah and Mishnah Berurah on a congregation; Yaavetz and the Zohar are answered."
+  },
+  {
+   "id": 44,
+   "fit": "weak",
+   "fit_why": "Brief notes on a colleague's discussion; little ruling of his own",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ובמקום ענותנותו, אנו נוכחים לדעת תוקף גדולתו שתקע בזה יתד חזק להיתרא",
+   "why": "He traces the chassidic leniency to the Bach and endorses R. A. L. Tzintz's substantive case for permitting gentile chadash abroad against the Gra, while citing R. S. Salant's strictness for grain brought to Israel."
+  },
+  {
+   "id": 47,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ובזה בודאי לא נהגו, ונראה שאינו אלא אסמכתא ועיקר הטעם להקל הוא משום שאינם עובדי ע\"ז ממש",
+   "why": "Though Rif and Gra derive shaving of converts and Rema cites it, R. Sternbuch accounts for the practice of not shaving women (dayo derivation, gentiles today not true idolaters, only chatzitzah essential), while saying a man should be strict."
+  },
+  {
+   "id": 48,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ואנכי הרואה בס\"ד, שאין למנהג זה יסוד כלל ועיקר, ואין לו על מה לסמוך",
+   "why": "Against a colleague's defence via Rabbeinu Tam and Noda BiYehuda, R. Messas holds shaving on chol hamoed is flatly forbidden, the habit is no custom at all and the ruling should be publicized."
+  },
+  {
+   "id": 51,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 1,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "אם א\"א לחזן לנגן היטב בלא זה א\"צ למחות ומוטב שיהי' שוגג ולא יהי' מזיד",
+   "why": "R. Hoffmann says one should be strict about instruments (the Mishnah Berurah 338 forbids the tuning fork), but since some permit, a cantor who cannot manage without it need not be stopped."
+  },
+  {
+   "id": 52,
+   "fit": "no",
+   "fit_why": "The objection is the Ari's kabbalistic warning, not halakhic authority",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ולפע\"ד ודאי שיש לסמוך ע\"ז, ולא שייך לומר בזה דחמירא סכנתא",
+   "why": "R. Ovadia upholds the peg practice on Chida, R. Chaim Palagi and Divrei Yechezkel, against Nehar Mitzrayim: the matter is a segulah, not natural danger, and a rented home is lighter still."
+  },
+  {
+   "id": 55,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 5,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ונמצא שהמנהג ברור בא\"י כדעת הגאונים אף להקל",
+   "why": "Though SA (261) follows Rabbeinu Tam, R. Ovadia holds the Eretz Yisrael custom of the Geonim's sunset (Alashkar, Chida, Gra) governs even leniently, so a child born twenty minutes after sunset is circumcised on Shabbat."
+  },
+  {
+   "id": 56,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 5,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "אך אף אם לא נמצא שום תירוץ לא נבטל המנהג",
+   "why": "R. Feinstein holds that the Tosafot problem of praying both mincha and maariv after plag must be answered if possible, but even with no answer the custom is not abolished (so the Rosh)."
+  },
+  {
+   "id": 59,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "אלא מחוורתא ליישב המנהג ע\"פ דברי הרא\"ש בתשובה הנ\"ל",
+   "why": "R. Ovadia sets out to reconcile Jerusalem's use of cottonseed oil with Shabbat 21a and SA 264: refined oil draws well, and per the Rosh a decree with a known reason lapses with it."
+  },
+  {
+   "id": 60,
+   "fit": "weak",
+   "fit_why": "Only some modern women, departing from the universal custom to cut",
+   "v": 1,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "נלע\"ד להורות לאשה המשגחת על בית הטבילה להעלים עין מהן, אם אינם רוצות להשמע לה",
+   "why": "Nail and polish are no chatzitzah by law, but the custom (Rema) is to cut; R. Ovadia only has the mikveh attendant look away if a woman refuses, after Keren LeDavid and Achiezer."
+  },
+  {
+   "id": 63,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "וכך היתה סברת אבותינו ורבותינו ב\"ן שנהגו כן, וגם אנחנו בעקבותיהם נלך",
+   "why": "R. Messas concedes SA YD 18 gives no permission, yet upholds the Moroccan beit din custom (R. Raphael Berdugo), grounding it in Bach and Pri Chadash's view of the contradictory se'ifim."
+  },
+  {
+   "id": 64,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "יש להתיר דשוב לא שייך להחשיב זה לבזיון ולקלות ראש כיון שהנהיגו זה לכבוד",
+   "why": "Megillah 29a forbids gathering cemetery grass for the dead's honor; R. Feinstein permits because here mowing counts as honor, adding the Chavot Daat's reason that the living waive it."
+  },
+  {
+   "id": 67,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "וכיון דכבר נהגו כן במקומו א\"צ לבטל המנהג",
+   "why": "R. Hoffmann advises arranging for a latecomer to wait, to satisfy all views (Radbaz, Chatam Sofer, Chayei Adam), but holds that relying on SA loses nothing and the local custom need not be abolished."
+  },
+  {
+   "id": 68,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "נ\"ל דהירא את דבר ה', ופחד אלקים לנגד עיניו, ירחיק מדבר זה",
+   "why": "R. Messas calls it a grave violation if the water was not yet scalding-warm; if it was, he finds support in Rashba and Rosh (against SA 318) yet says the God-fearing should avoid it."
+  },
+  {
+   "id": 71,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "other",
+   "he": "היות שהדבר הוא לא מעיקרא דדינא ורק ע\"פ הסוד, והדיעות ע\"פ הסוד מחולקים בזה",
+   "why": "The Magen Avraham (Zohar Chadash) and Mishnah Berurah have the chazan turn; R. Waldenberg justifies not doing so because it is only kabbalistic, the kabbalists disagree, and a wrong turn is warned against."
+  },
+  {
+   "id": 72,
+   "fit": "no",
+   "fit_why": "A court procedure; the opposing text is only a colleague's reading",
+   "v": 3,
+   "same_without": true,
+   "dir": "other",
+   "he": "הן מדינא, שהוא היפך המנהג הפשוט ומעשים בכ\"י, והוא מיוסד יסוד חזק ואמיץ",
+   "why": "R. Messas shows from R. Meir, Beit Yosef, Rema and Moroccan authorities that forfeiture does not wait for a get; the standing custom is presented as agreeing with the sources."
+  }
+ ]
+}

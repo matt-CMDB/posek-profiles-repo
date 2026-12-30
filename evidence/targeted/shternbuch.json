@@ -1,0 +1,341 @@
+{
+ "posek": "shternbuch",
+ "searched": [
+  "להוציא לעז",
+  "אין לשנות המנהג",
+  "לשנות המנהג",
+  "לבטל המנהג",
+  "מנהג ישראל תורה",
+  "מנהג אבותינו",
+  "מנהג טעות (0)",
+  "לא למעשה (0)",
+  "ולא למעשה",
+  "להלכה ולא למעשה",
+  "ולולא דמסתפינא",
+  "אם יסכימו",
+  "המשנה ברורה",
+  "מרן הגרי\"ז",
+  "חילול השם (count only)",
+  "ודבריו תמוהים",
+  "לא זכיתי להבין",
+  "נעלם ממנו",
+  "חומרא דאתי לידי קולא",
+  "שנדפס מחדש",
+  "רבינו הגר\"א זצ\"ל החמיר",
+  "המנהג אינו כן",
+  "בשעת הדחק יש לסמוך",
+  "כבתראי (0)",
+  "לא ראה דברי (0)",
+  "אילו ראה (0)",
+  "להקל בשעת הדחק (0)",
+  "להקל לעגונה (0)",
+  "משום עגונה (0)",
+  "איני כדאי לחלוק (0)",
+  "לחלוק על המשנה ברורה (0)",
+  "נגד המשנה ברורה (0)",
+  "החזון איש פסק (0)",
+  "קיבלנו הוראות (0)"
+ ],
+ "items": [
+  {
+   "q": "Q2",
+   "v": 3,
+   "vol": "כרך ד",
+   "siman": "פא",
+   "he": "ודבריו תמוהים דלהדיא מפורש בראשונים דטעמא דמחללין שבת הוא כדי שישמור שבתות הרבה",
+   "why": "On breaking Shabbat for a fetus under forty days, he rejects R. Hayyim of Brisk's novel explanation because the Rishonim state the reason expressly.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q2",
+   "v": 3,
+   "vol": "כרך ג",
+   "siman": "רה",
+   "he": "הוא תימה וכנראה נעלם ממנו לפי שעה דברי הרמב\"ם הנ\"ל",
+   "why": "On stolen sekhakh, he says the Netivot's leaning can only come from overlooking an explicit Rambam.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q2",
+   "v": 3,
+   "vol": "כרך ה",
+   "siman": "שמד",
+   "he": "ועלינו לקיים את עיקר הדין, וכפסק הרמ\"א והגר\"א זצ\"ל",
+   "why": "On social sanctions against a get-refuser, he follows Rema and the Gra over the Chazon Ish's later reservation (which itself leans on the Rashba).",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q2",
+   "v": 1,
+   "vol": "כרך ז",
+   "siman": "יח",
+   "he": "והסכים לזה רבינו הרמ\"א והאחרונים שהם פוסקים לנו ההלכה בכל דיני חלקי התורה",
+   "why": "Explaining why the diaspora custom on the priestly blessing stays fixed, he says Rema and the acharonim are our decisors in every area of Torah.",
+   "kind": "statement",
+   "against": true
+  },
+  {
+   "q": "Q2",
+   "v": 1,
+   "vol": "כרך ג",
+   "siman": "טז",
+   "he": "למעשה ראוי ליזהר מדין לשמה גם בכח שני וכדעת כמה מגדולי האחרונים, ובפרט שכן פוסק רבינו בעל המשנה ברורה",
+   "why": "On machine-squaring tefillin, he has argued from the Rambam against the Biur Halacha's extension, yet advises care in practice because later authorities and the Mishnah Berurah require it.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q5",
+   "v": 0,
+   "vol": "כרך ג",
+   "siman": "שי",
+   "he": "כי להעיר לבד באתי, ואין נ\"מ להלכה",
+   "why": "After a long novel analysis of a convert circumcised but not immersed, he says it is only to raise the point and has no practical bearing.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q5",
+   "v": 1,
+   "vol": "כרך ה",
+   "siman": "מ",
+   "he": "ולולא דמסתפינא לחדש דבר שלא נזכר בפוסקים, נראה לי שאין לומר תחנון בבוקר לפני הנץ",
+   "why": "He hedges a kabbalistically grounded new ruling on tahanun before sunrise because no posek mentions it, and then softens it.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q5",
+   "v": 1,
+   "vol": "כרך ה",
+   "siman": "שמד",
+   "he": "אבל אין אני אומר קבלו דעתי, וההכרעה מסורה לגדולי הוראה דוקא",
+   "why": "After working out a detailed scheme to pressure get-refusers, he offers it only as a proposal for leading decisors to decide.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q5",
+   "v": 1,
+   "vol": "כרך ה",
+   "siman": "שלח",
+   "he": "אין לשנות נוסח כתובה בלי הסכמת גדולי ההוראה",
+   "why": "He thinks replacing the unclear zekukim in the ketubah with a fixed currency sum would be a great improvement, but not without the leading decisors' consent.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q5",
+   "v": 3,
+   "vol": "כרך ג",
+   "siman": "רה",
+   "he": "דעתי שאין לחשוש לפסול הסוכה",
+   "why": "On sekhakh cut without the gentile owner's permission, he rules on his own distinction between damage and theft, despite a concern raised by the Mishnah Berurah.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q9",
+   "v": 3,
+   "vol": "כרך א",
+   "siman": "שה",
+   "he": "והעיקר שאין לנו להוציא לעז ולפקפק על מנהג אבותינו",
+   "why": "He refuses to publicize a way around the problem of the after-blessing on the first Seder cup, and defends the usual practice against that difficulty.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 4,
+   "vol": "כרך ז",
+   "siman": "קעא",
+   "he": "ולדעתי המנהג הזה טובה היא לנו שלא יתחלל ש\"ש וכמו שיתבאר להלן ואין לנו לשנות המנהג",
+   "why": "Rabbinical courts do not force a debtor to sell his home although basic law would; he upholds the court custom.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 4,
+   "vol": "כרך ד",
+   "siman": "קעב",
+   "he": "אבל למעשה פוק חזי מאי עמא דבר, והרי המנהג נתפשט ולא לנו ח\"ו לבטל איזה מנהג קל בישראל",
+   "why": "He argues the usual half-shekel coins do not fulfil the practice and abolishing it would be good, yet will not abolish even a light custom (he advises adding one's own coins).",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 4,
+   "vol": "כרך ב",
+   "siman": "קיא",
+   "he": "כיון שהמנהג הזה מימי הראשונים וזהו גופא תורה",
+   "why": "He calls the grounds for omitting the daily priestly blessing abroad very weak against an explicit Mishnah, but the custom stands since it dates from the Rishonim; even the Gra could not abolish it.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 3,
+   "vol": "כרך א",
+   "siman": "תיח",
+   "he": "לדעתי אסור להרים המחיצה שנעשה כאן לטובת דור זה ודורות הבאים",
+   "why": "He forbids introducing expert porging of hindquarters into a place that never did it, although it would lower meat prices.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q9",
+   "v": 0,
+   "vol": "כרך א",
+   "siman": "תרנה",
+   "he": "אין לילך בעקבות אבותינו שהיו בדחק גדול ולגודל הדחק נהגו מהם להקל",
+   "why": "On chadash in South Africa, he tells the community to drop the widespread leniency, which arose from want that no longer exists.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q9",
+   "v": 0,
+   "vol": "כרך ז",
+   "siman": "צד",
+   "he": "מיהו ראוי לשנות המנהג ולהתפלל מנחה עם חזרת הש\"ץ בשלימות",
+   "why": "Following the Chazon Ish's displeasure, he says the yeshiva custom of the shortened Minhah should be changed.",
+   "kind": "statement",
+   "against": true
+  },
+  {
+   "q": "Q9",
+   "v": 1,
+   "vol": "כרך ז",
+   "siman": "יח",
+   "he": "ההולכים בדרך הגר\"א ותלמידיו אם באים לדור בגליל וקובעים להם ביהכ\"נ לעצמם לנהוג כמנהגיהם, שפיר רשאים לשנות המנהג",
+   "why": "Against the Minhat Yitzhak, he lets a new Gra-following congregation in the Galilee depart from the local custom on the priestly blessing.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q11",
+   "v": 3,
+   "vol": "כרך א",
+   "siman": "שיט",
+   "he": "ועיקר דברי המשנה ברורה לאסור לבשל למחלל שבת כמו לעכו\"ם צ\"ע טובא",
+   "why": "A penitent asks about hosting non-observant parents on Yom Tov; he strongly questions the Mishnah Berurah's rule and leans lenient.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 3,
+   "vol": "כרך א",
+   "siman": "קט",
+   "he": "ויש לתמוה על המשנה ברורה",
+   "why": "On immersion at the cost of communal prayer, he disputes the Mishnah Berurah from the Rishonim who make immersion a condition of prayer.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 3,
+   "vol": "כרך ד",
+   "siman": "פא",
+   "he": "בחידושי רבנו חיים הלוי להלכות רוצח יצא לחדש",
+   "why": "He names R. Hayyim of Brisk's novelty and calls it astonishing against the Rishonim, then works out what follows even if it is right.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 2,
+   "vol": "כרך ה",
+   "siman": "שמד",
+   "he": "ולא כמו שמביא החזו\"א בשמו ש\"לא יבזה\"",
+   "why": "He corrects, through another scholar's find, the Chazon Ish's quotation of the Rashba and so sets aside the Chazon Ish's stringency.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 1,
+   "vol": "כרך ג",
+   "siman": "טז",
+   "he": "והדברים תמוהין דכשמרבע הבתים לבד, כשאין עדיין שין או דאין פרשיות בפנים לא שייך לכתיבה כלל ומנלן לפסול",
+   "why": "He finds the Biur Halacha's extension astonishing but still advises the careful to follow it.",
+   "kind": "practice",
+   "against": false
+  },
+  {
+   "q": "Q11",
+   "v": 0,
+   "vol": "כרך ג",
+   "siman": "טז",
+   "he": "שמרן הגריז\"ס זצ\"ל (הגאב\"ד דבריסק) דעתו שחיוב ריבוע לעיכובא הוא כפי שאפשר לנו לרבע, ע\"כ אסור לפרסם בזה איסור",
+   "why": "In the same responsum the Brisker Rav's view governs what may be publicly forbidden.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q8",
+   "v": 4,
+   "vol": "כרך ז",
+   "siman": "קעא",
+   "he": "היו לועגים ומוציאים לעז על תוה\"ק ורואים את היהודים כאכזרים ויתחלל שם שמים",
+   "why": "Fear of hillul Hashem under modern notions of rights is his stated reason for not evicting debtors.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q8",
+   "v": 4,
+   "vol": "כרך ז",
+   "siman": "קלט",
+   "he": "כיון דהחלב הוא מזון חיוני לציבור אין לנו לחטט אחר חומרות בזה",
+   "why": "He permits milk from cows fed sheviit growth, adding that where a staple food is at stake one should not dig for stringencies (citing the Brisker Rav).",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q8",
+   "v": 4,
+   "vol": "כרך ה",
+   "siman": "שמד",
+   "he": "אבל האי חומרא סופה קולא גדולה בזמנינו, ועלולה לקעקע את דיני האישות",
+   "why": "On get-refusal, he argues that doing nothing is a stringency that ends up undermining marriage law.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q7",
+   "v": 3,
+   "vol": "כרך א",
+   "siman": "תקטז",
+   "he": "לדעתי אסור לה לברך שהחומרא קולא",
+   "why": "A woman who declared herself impure out of doubt without asking a rabbi may not bless on immersion; self-imposed stringency is really leniency.",
+   "kind": "statement",
+   "against": false
+  },
+  {
+   "q": "Q7",
+   "v": 0,
+   "vol": "כרך א",
+   "siman": "תרנה",
+   "he": "אבל עכשיו כשזיכה אותנו הקב\"ה, פשוט הוא שאין ליכנס לחשש מאכלות אסורות כחדש",
+   "why": "Once old grain is easily available, even doubtful chadash is to be treated strictly.",
+   "kind": "practice",
+   "against": true
+  },
+  {
+   "q": "Q8",
+   "v": 0,
+   "vol": "כרך ו",
+   "siman": "רכו",
+   "he": "ולא התרתי לפנות מחמת הפסד מרובה וכדו' רק לדעתי אפילו לכתחילה אין צריך לחשוש שזהו קברי ישראל",
+   "why": "On clearing burial caves at Beit Shemesh, he insists financial loss played no part in his permission.",
+   "kind": "statement",
+   "against": true
+  }
+ ]
+}

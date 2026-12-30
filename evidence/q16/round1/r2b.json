@@ -1,0 +1,229 @@
+{
+ "reader": 2,
+ "items": [
+  {
+   "posek": "tzitz",
+   "vol": "חלק ט",
+   "siman": "טו",
+   "read": "all",
+   "practice": "Teaching writing and arithmetic in cheder rooms used for Torah study",
+   "against": "Rav Pealim and Vayomer Yitzchak forbid; study-hall sanctity",
+   "dir": "lenient",
+   "v": 3,
+   "he": "לכן יש לפנינו שפיר מקורות נאמנים למנהג שנהגו להתיר",
+   "end": "",
+   "why": "Ben Ish Chai (Rav Pealim) and Vayomer Yitzchak forbid mundane study in Torah-school rooms. He argues a study hall is more lenient than a synagogue, relying on Rav Hai Gaon, and finds reliable sources for the custom."
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק טז",
+   "siman": "א",
+   "read": "all",
+   "practice": "After the zimun invitation, each diner says Grace aloud on his own",
+   "against": "SA OC 183:7 and Mishnah Berurah: say along quietly",
+   "dir": "lenient",
+   "v": 3,
+   "he": "יצא לנו איפוא לימוד זכות על המנהג, ושאין צורך להשמט",
+   "end": "כי יש לו שורש וענף",
+   "why": "The Mishnah Berurah says this practice loses the zimun. He defends it from the dispute over how far zimun extends, Sdei Chemed, Kaf HaChaim and Binyamin Zev, and says no one need withdraw."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך א",
+   "siman": "תשפב",
+   "read": "all",
+   "practice": "Writing a get without the family name",
+   "against": "Chatam Sofer; identification must be clear from the get",
+   "dir": "other",
+   "v": 3,
+   "he": "לכן נראה לקיים המנהג שלא לכתוב שם המשפחה ואין לשנות",
+   "end": "כיון שבגיטין הראשונים לא נהגו כן גם אנו לא משנים בזה",
+   "why": "Chatam Sofer adds surnames where two share a name, and identification should be clear from the get. He justifies omission through Rabbi Elazar's rule and concern for earlier gittin, and says not to change."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ב",
+   "siman": "שלד",
+   "read": "all",
+   "practice": "Lighting Chanukah candles abroad from the start of sunset",
+   "against": "Testimony that the Gra's study hall lit much later",
+   "dir": "other",
+   "v": 1,
+   "he": "ולדעתי בחו\"ל שהשקיעה מתאחרת זה מוקדם מדי",
+   "end": "",
+   "why": "A manuscript testimony reports the Vilna Gaon's study hall lighting up to an hour after sunset. He says he does not know why people abroad light at the start of sunset and judges it too early."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "קכא",
+   "read": "all",
+   "practice": "Putting out synagogue Chanukah lights after Maariv, relighting at Shacharit",
+   "against": "Magen Avraham 670:2: they burn until midnight",
+   "dir": "lenient",
+   "v": 3,
+   "he": "והשתא מיושב ג\"כ המנהג שאין ממתינין בערב בביהכ\"נ עד שדלקו חצי שעה",
+   "end": "",
+   "why": "Magen Avraham and Peri Megadim imply the lights burn on into the night. He explains that the half-hour measure does not apply to a synagogue, and permits extinguishing and relighting."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "קמז",
+   "read": "all",
+   "practice": "Shaving after thirty days even when mourning a parent",
+   "against": "Parents: wait until friends rebuke (ge'arah)",
+   "dir": "lenient",
+   "v": 3,
+   "he": "והנה אנשי עירו דמסתפרין לאחר ל' יש להם סעד בדברי ח\"ס",
+   "end": "ועכ\"פ צריך להמתין עד שישלמו שלשים בפועל",
+   "why": "Mourners for parents are meant to wait for rebuke. He supports the townspeople from Chatam Sofer and Noda BiYehudah, for whom shavers reach that point at thirty days, but requires the full thirty."
+  }
+ ],
+ "screened_out": [
+  {
+   "posek": "tzitz",
+   "vol": "חלק ג",
+   "siman": "טז",
+   "reason": "Shabbat radio; no common practice defended"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק טו",
+   "siman": "ס",
+   "reason": "inheritance ruling; no conflicting custom"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק טז",
+   "siman": "ג",
+   "reason": "individual's acceptance of stringencies"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק ג",
+   "siman": "כט",
+   "reason": "communal leadership rules; no conflicting practice"
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ד",
+   "siman": "ר",
+   "reason": "custom matches SA; only recent rabbis differ"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ג (אבן העזר וחושן משפט)",
+   "siman": "מה",
+   "reason": "get-agency procedure; no practice against books"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ג (אבן העזר וחושן משפט)",
+   "siman": "לט",
+   "reason": "spelling names in a get"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ג (אבן העזר וחושן משפט)",
+   "siman": "לא",
+   "reason": "get names; custom against custom"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "מא",
+   "reason": "one traveller's Shabbat journey"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "יז",
+   "reason": "synagogue sale; no practice"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "קיד",
+   "reason": "burying cremation ashes; no common practice"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ג (אבן העזר וחושן משפט)",
+   "siman": "טז",
+   "reason": "agunah identification"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "יא",
+   "reason": "stringency on moving towns; custom vs custom"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "קה",
+   "reason": "selling cemetery land"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "מ",
+   "reason": "instruments at cemetery; a reform"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "צה",
+   "reason": "taharah before cremation; custom only in passing"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "טז",
+   "reason": "lectures/concerts in synagogue; customs only in passing (doubtful)"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "סג",
+   "reason": "get by zikui; no common practice"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "צא",
+   "reason": "form of engagement release; no conflict"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "סד",
+   "reason": "get by zikui, apostate immersion"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "טו",
+   "reason": "unsalted frozen poultry; no practice"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "קכא",
+   "reason": "chalitzah with amputated leg"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "קטו",
+   "reason": "yevamah of an apostate"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "קלו",
+   "reason": "shochet/chazan contract; commercial usage"
+  }
+ ]
+}

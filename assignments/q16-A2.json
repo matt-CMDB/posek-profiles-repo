@@ -1,0 +1,335 @@
+[
+{
+"id": 2,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק א",
+"siman": "קלח",
+"practice": "A Dutch community levies its communal tax on its rabbis too",
+"against": "Bava Batra, Rambam, Shulchan Aruch: Torah scholars are tax-exempt"
+},
+{
+"id": 4,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק יא",
+"siman": "נז",
+"practice": "Chassidim immersing in a mikveh daily during the Nine Days",
+"against": "Custom/Shulchan Aruch ban on washing before Tisha BeAv"
+},
+{
+"id": 6,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק כ",
+"siman": "ח",
+"practice": "Wearing a tallit katan smaller than the required size",
+"against": "Mishnah Berurah 16: minimum size needed for the mitzvah"
+},
+{
+"id": 8,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אבן העזר",
+"siman": "צט",
+"practice": "Courts ruling stringently in marriage matters against Maran",
+"against": "Accepted authority of Shulchan Aruch (Maran) in Morocco"
+},
+{
+"id": 10,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ד",
+"siman": "עה",
+"practice": "Continuing the third Shabbat meal after nightfall",
+"against": "SA OC 299: some require stopping at dark"
+},
+{
+"id": 12,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ה",
+"siman": "קפא",
+"practice": "Individuals omitting Ochila la-Kel in the silent musaf of Rosh Hashanah",
+"against": "Rambam's order of prayer (R. Chaim Brisker)"
+},
+{
+"id": 14,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק ז",
+"siman": "יח",
+"practice": "Setting coals before Shabbat in a vessel so they ignite only near morning",
+"against": "Torat Shabbat: Rambam requires most to catch; stirring concern"
+},
+{
+"id": 16,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "יורה דעה",
+"siman": "פ",
+"practice": "Redeeming firstborn on the 31st night even before 29 days 12 793 pass",
+"against": "Bach, Shach, Noda Biyehuda, Chatam Sofer require the full month"
+},
+{
+"id": 18,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק א (אורח חיים)",
+"siman": "כט",
+"practice": "Counting public Sabbath violators towards a minyan",
+"against": "Peri Megadim, Chakham Tzvi: a public violator does not count"
+},
+{
+"id": 20,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק ב",
+"siman": "עח",
+"practice": "Scribes replace only the damaged sheet of a sefer Torah, not three",
+"against": "Masechet Sofrim; Shulchan Aruch YD 280; Chatam Sofer"
+},
+{
+"id": 22,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "אורח חיים חלק ד",
+"siman": "עה",
+"practice": "Not immersing on Shabbat when immersion could have been done earlier",
+"against": "Talmud permits immersion on Shabbat"
+},
+{
+"id": 24,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק א (אורח חיים)",
+"siman": "כד",
+"practice": "Each person at the Shabbat table says his own hamotzi",
+"against": "Shulchan Aruch 167: one blesses for all"
+},
+{
+"id": 26,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אבן העזר",
+"siman": "קלח",
+"practice": "Religious married women going out in wigs",
+"against": "Rav Ovadia Yosef and stringent acharonim forbid exposed wigs"
+},
+{
+"id": 28,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "יורה דעה חלק ג",
+"siman": "נב",
+"practice": "Wearing and putting on children a tallit katan below minimum size",
+"against": "Required size for tzitzit obligation (Peri Megadim, Mishnah Berurah)"
+},
+{
+"id": 30,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "יורה דעה חלק א",
+"siman": "קפ",
+"practice": "Scribes' fixed mezuzah line layout, whose gap is not setumah by all views",
+"against": "Menachot 32a and Rosh preferring setumot"
+},
+{
+"id": 32,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "יורה דעה חלק ב",
+"siman": "יז",
+"practice": "Declaring treif any broken hip bone even with skin and flesh intact",
+"against": "Talmud and Rishonim would permit it"
+},
+{
+"id": 34,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק ב (יורה דעה)",
+"siman": "כ",
+"practice": "Some communities forbid eating stockfish (dried cod)",
+"against": "Cod is plainly a permitted fish"
+},
+{
+"id": 36,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ו",
+"siman": "לג",
+"practice": "Praying shacharit before sunrise in winter to get to work",
+"against": "SA OC 89: before netz only bedieved"
+},
+{
+"id": 38,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ז - אורח חיים",
+"siman": "מו",
+"practice": "Relying on a thirteen-year-old's presumed maturity without physical inspection",
+"against": "Magen Avraham, Pri Megadim: presumption insufficient for Torah law"
+},
+{
+"id": 40,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק ב",
+"siman": "מב",
+"practice": "Women wait five days before counting seven clean days",
+"against": "Stringency beyond Talmud that delays onah in its time"
+},
+{
+"id": 42,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק כא",
+"siman": "י",
+"practice": "Father blesses lehakhniso before the circumcision, not between cut and peri'ah",
+"against": "SA YD 265: recite between milah and peri'ah"
+},
+{
+"id": 44,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק כ",
+"siman": "מ",
+"practice": "Eating new grain (chadash) from gentile fields outside Israel",
+"against": "SA YD 293 and Gra: chadash forbidden everywhere"
+},
+{
+"id": 46,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק יא",
+"siman": "סב",
+"practice": "Women and girls wearing trousers in place of a skirt",
+"against": "Lo yilbash: no man's garment on a woman"
+},
+{
+"id": 48,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אורח חיים",
+"siman": "נו",
+"practice": "Shaving the beard on chol hamoed",
+"against": "Mishnah Moed Katan ban on shaving on chol hamoed"
+},
+{
+"id": 50,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך א",
+"siman": "רכו",
+"practice": "Some immerse on Shabbat in a mikveh heated by timer",
+"against": "Decree against bathing in water heated on Shabbat"
+},
+{
+"id": 52,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ג - יורה דעה",
+"siman": "ו",
+"practice": "Returning to a vacated home within seven years, having left a peg",
+"against": "Arizal's warning; Nehar Mitzrayim rejects the peg"
+},
+{
+"id": 54,
+"posek": "seridei",
+"book": "שרידי אש",
+"vol": "חלק ב",
+"siman": "כט",
+"practice": "Eating from non-Jews' tin cans without immersing them",
+"against": "Obligation to immerse vessels bought from non-Jews"
+},
+{
+"id": 56,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "יורה דעה חלק א",
+"siman": "קלו",
+"practice": "Davening both mincha and maariv after plag hamincha",
+"against": "Berakhot: the two times contradict each other (Tosafot)"
+},
+{
+"id": 58,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "יורה דעה חלק ב",
+"siman": "טו",
+"practice": "American slaughterers do not inflate lungs that show no defect",
+"against": "Rema YD 39:1: custom to inflate every lung"
+},
+{
+"id": 60,
+"posek": "ovadia",
+"book": "יביע אומר",
+"vol": "חלק ב - יורה דעה",
+"siman": "יג",
+"practice": "Women immersing with long, manicured nails instead of cutting them",
+"against": "Rema: custom to cut nails before immersion"
+},
+{
+"id": 62,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "אורח חיים חלק א",
+"siman": "עא",
+"practice": "Saying Al HaMichyah over a kezayit of spiced cake lacking a kezayit of grain",
+"against": "Requirement of a kezayit of grain for Al HaMichyah"
+},
+{
+"id": 64,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "יורה דעה חלק ג",
+"siman": "קנד",
+"practice": "Cutting the grass in Jewish cemeteries",
+"against": "Megillah 29a: one does not gather grass in a cemetery"
+},
+{
+"id": 66,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "אורח חיים חלק ג",
+"siman": "סג",
+"practice": "Eating peanuts on Pesach in many places",
+"against": "Rema's kitniyot custom and its stated reasons"
+},
+{
+"id": 68,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אורח חיים",
+"siman": "כו",
+"practice": "Women adding pot-warmed cold water to the Sabbath stew",
+"against": "SA OC 253, 318: cooking on Shabbat"
+},
+{
+"id": 70,
+"posek": "igros",
+"book": "אגרות משה",
+"vol": "אורח חיים חלק ה",
+"siman": "טז",
+"practice": "Standing for Friday-night kiddush",
+"against": "Rema OC 271:10 and SA: better to sit"
+},
+{
+"id": 72,
+"posek": "shalom_messas",
+"book": "תבואות שמ\"ש",
+"vol": "אבן העזר",
+"siman": "ג",
+"practice": "Court declares a rebellious wife's ketubah forfeit although not yet divorced",
+"against": "A colleague's reading of SA: only upon divorce"
+},
+{
+"id": 74,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק ב (יורה דעה)",
+"siman": "נו",
+"practice": "Frankfurt and Hamburg Orthodox schools: pupils bareheaded during secular studies",
+"against": "Poskim forbidding bareheadedness, as chukot hagoyim"
+}
+]

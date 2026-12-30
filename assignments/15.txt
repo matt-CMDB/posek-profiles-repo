@@ -1,0 +1,19 @@
+key | sample no. | book | volume | siman | length
+MAIN
+melamed | 28 | מלמד להועיל | חלק ב (יורה דעה) | קכז | 2500 chars
+seridei | 27 | שרידי אש | חלק ב | קב | 1346 chars
+igros | 37 | אגרות משה | אורח חיים חלק א | מה | 4328 chars
+melamed | 30 | מלמד להועיל | חלק ב (יורה דעה) | ו | 21652 chars
+seridei | 36 | שרידי אש | חלק א | צט | 1487 chars
+melamed | 37 | מלמד להועיל | חלק ג (אבן העזר וחושן משפט) | טז | 17360 chars
+seridei | 37 | שרידי אש | חלק א | סא | 3208 chars
+shternbuch | 27 | תשובות והנהגות | כרך א | מד | 1954 chars
+melamed | 38 | מלמד להועיל | חלק ב (יורה דעה) | עח | 3695 chars
+seridei | 38 | שרידי אש | חלק א | צג | 3696 chars
+melamed | 39 | מלמד להועיל | חלק א (אורח חיים) | פה | 2294 chars
+seridei | 39 | שרידי אש | חלק א | ט | 2048 chars
+RESERVE
+melamed | 40 | מלמד להועיל | חלק ג (אבן העזר וחושן משפט) | ד | 10754 chars
+seridei | 40 | שרידי אש | חלק ב | סז | 22623 chars
+melamed | 32 | מלמד להועיל | חלק א (אורח חיים) | א | 7689 chars
+seridei | 28 | שרידי אש | חלק ב | נז | 1810 chars

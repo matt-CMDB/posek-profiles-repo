@@ -1,0 +1,32 @@
+key | sample no. | book | volume | siman
+MAIN (use the question given, copy it into `issue`)
+shternbuch | 18 | תשובות והנהגות | כרך ב | קצח
+    code this question: May a radio be left on from before Shabbat so a worried mother can hear news?
+shternbuch | 1 | תשובות והנהגות | כרך א | תקסז
+    code this question: Which charity takes priority: dowering a bride or supporting a yeshiva
+tzitz | 4 | ציץ אליעזר | חלק יד | נה
+    code this question: May a boy who became bar mitzvah during the omer continue counting with a blessing?
+shalom_messas | 17 | תבואות שמ"ש | אורח חיים | עד
+    code this question: May fruit be grated finely for the elderly on Shabbat with a perforated utensil?
+shalom_messas | 15 | תבואות שמ"ש | אורח חיים | נז
+    code this question: May one turn a Shabbat timer's pegs after the light goes off?
+igros | 1 | אגרות משה | יורה דעה חלק ג | ד
+    code this question: Treifot: lung adhesion to chest wall torn in two places (longest of eight cases)
+melamed | 16 | מלמד להועיל | חלק ג (אבן העזר וחושן משפט) | ז
+    code this question: May a kohen marry, with kiddushin, a woman he civilly married after their affair?
+igros | 4 | אגרות משה | יורה דעה חלק ג | קלז
+    code this question: Should ordinary dead be immersed in a mikveh after taharah, and chapels build mikvaot?
+seridei | 6 | שרידי אש | חלק א | קנו
+    code this question: Should women be allowed to vote in the Oslo Jewish community?
+ovadia | 5 | יביע אומר | חלק ב - יורה דעה | טז
+    code this question: May one praise a teaching or book as 'nice', implying others are not?
+melamed | 29 | מלמד להועיל | חלק א (אורח חיים) | מו
+    code this question: Woman forgot Shabbat candles though husband lit four gas lamps; must she add?
+seridei | 17 | שרידי אש | חלק ב | עח
+    code this question: A column of a Torah scroll was cut or burned: must three sheets be replaced?
+tzitz | 2 | ציץ אליעזר | חלק כב | מא
+    code this question: Are uncovered drinks kept in a refrigerator forbidden as exposed liquids?
+ovadia | 17 | יביע אומר | חלק ה - יורה דעה | כז
+    code this question: May one with bodily impurity, such as a niddah, approach the Western Wall?
+RESERVE
+none

@@ -1,0 +1,24 @@
+key | sample no. | book | volume | siman | length
+MAIN
+shalom_messas | 10 | תבואות שמ"ש | יורה דעה | מד | 3318 chars
+ovadia | 10 | יביע אומר | חלק ז - יורה דעה | י | 31202 chars
+tzitz | 10 | ציץ אליעזר | חלק יא | כב | 2519 chars
+shternbuch | 10 | תשובות והנהגות | כרך ה | רלא | 4067 chars
+melamed | 10 | מלמד להועיל | חלק ב (יורה דעה) | קטו | 2636 chars
+seridei | 10 | שרידי אש | חלק א | קסא | 1428 chars
+igros | 10 | אגרות משה | יורה דעה חלק א | ז | 45960 chars
+igros | 22 | אגרות משה | אבן העזר חלק ד | נט | 5929 chars
+seridei | 22 | שרידי אש | חלק ב | עג | 6480 chars
+melamed | 22 | מלמד להועיל | חלק א (אורח חיים) | פח | 1219 chars
+shternbuch | 22 | תשובות והנהגות | כרך ב | לט | 1832 chars
+tzitz | 22 | ציץ אליעזר | חלק יח | עו | 19527 chars
+ovadia | 22 | יביע אומר | חלק י - יורה דעה | כח | 9604 chars
+shalom_messas | 22 | תבואות שמ"ש | חושן משפט | כג | 8229 chars
+RESERVE (use only to replace a screened-out siman of the same posek)
+shalom_messas | 34 | תבואות שמ"ש | אבן העזר | סג | 3403 chars
+ovadia | 34 | יביע אומר | חלק ט - יורה דעה | כט | 11152 chars
+tzitz | 34 | ציץ אליעזר | חלק יא | צב | 9455 chars
+shternbuch | 34 | תשובות והנהגות | כרך א | תתה | 2278 chars
+melamed | 34 | מלמד להועיל | חלק א (אורח חיים) | מא | 2665 chars
+seridei | 34 | שרידי אש | חלק א | סה | 7224 chars
+igros | 34 | אגרות משה | אורח חיים חלק ה | כח | 41536 chars

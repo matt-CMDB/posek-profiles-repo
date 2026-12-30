@@ -1,0 +1,314 @@
+{
+ "order": [
+  "melamed",
+  "seridei",
+  "igros",
+  "shalom_messas",
+  "ovadia",
+  "tzitz",
+  "shternbuch"
+ ],
+ "note": "Counts for auerbach, uziel, grodzenski added 30 Dec 2026 for the eleven phrases shown on the page; the other phrases were not searched in those three books (null).",
+ "rows": [
+  [
+   "הלכתא כבתראי",
+   "the law follows the later authorities",
+   [
+    0,
+    0,
+    0,
+    2,
+    3,
+    2,
+    0,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "הלכה כבתראי",
+   "same, Hebrew form",
+   [
+    0,
+    0,
+    0,
+    1,
+    9,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "לחלוק על הראשונים",
+   "to disagree with Rishonim",
+   [
+    0,
+    1,
+    2,
+    0,
+    6,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "לא ראו דברי",
+   "'they did not see the words of...'",
+   [
+    0,
+    1,
+    0,
+    1,
+    11,
+    7,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "קבלנו הוראות מרן",
+   "we have accepted the rulings of Maran",
+   [
+    0,
+    0,
+    0,
+    0,
+    89,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "מנהג ישראל תורה",
+   "the custom of Israel is Torah",
+   [
+    0,
+    2,
+    0,
+    2,
+    10,
+    9,
+    2,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "מנהג טעות",
+   "a mistaken custom",
+   [
+    1,
+    0,
+    4,
+    0,
+    14,
+    0,
+    0,
+    1,
+    2,
+    0
+   ]
+  ],
+  [
+   "אין לשנות המנהג",
+   "the custom may not be changed",
+   [
+    0,
+    0,
+    0,
+    1,
+    7,
+    1,
+    3,
+    0,
+    2,
+    0
+   ]
+  ],
+  [
+   "מנהג אבותינו",
+   "the custom of our fathers",
+   [
+    1,
+    1,
+    3,
+    0,
+    20,
+    6,
+    5,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "להוציא לעז",
+   "to cast aspersion (on earlier practice)",
+   [
+    1,
+    2,
+    5,
+    1,
+    16,
+    12,
+    11,
+    0,
+    1,
+    0
+   ]
+  ],
+  [
+   "בעל נפש יחמיר",
+   "a scrupulous person will be strict",
+   [
+    1,
+    1,
+    1,
+    1,
+    3,
+    4,
+    2,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "במדינה זו",
+   "in this country",
+   [
+    0,
+    3,
+    85,
+    1,
+    1,
+    5,
+    2,
+    0,
+    1,
+    2
+   ]
+  ],
+  [
+   "בכתב יד",
+   "in manuscript",
+   [
+    0,
+    1,
+    2,
+    6,
+    56,
+    2,
+    3,
+    0,
+    2,
+    1
+   ]
+  ],
+  [
+   "החוקרים",
+   "the researchers",
+   [
+    1,
+    5,
+    0,
+    0,
+    4,
+    4,
+    5,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "חכמי הרופאים",
+   "the medical experts",
+   [
+    0,
+    1,
+    1,
+    0,
+    4,
+    4,
+    0,
+    null,
+    null,
+    null
+   ]
+  ],
+  [
+   "כבוד הבריות",
+   "human dignity",
+   [
+    1,
+    2,
+    7,
+    0,
+    44,
+    11,
+    28,
+    5,
+    3,
+    0
+   ]
+  ],
+  [
+   "לא נהירא",
+   "this is not clear (rejection)",
+   [
+    0,
+    3,
+    1,
+    5,
+    30,
+    6,
+    1,
+    1,
+    10,
+    0
+   ]
+  ],
+  [
+   "משנה ברורה",
+   "Mishnah Berurah, written out",
+   [
+    11,
+    2,
+    3,
+    7,
+    36,
+    15,
+    6,
+    null,
+    null,
+    null
+   ]
+  ]
+ ],
+ "frame": {
+  "melamed": 373,
+  "seridei": 293,
+  "igros": 1985,
+  "shalom_messas": 406,
+  "ovadia": 1209,
+  "tzitz": 1426,
+  "shternbuch": 3326,
+  "auerbach": 231,
+  "uziel": 273,
+  "grodzenski": 170
+ }
+}

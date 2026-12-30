@@ -1,0 +1,196 @@
+{
+ "reader": "n2",
+ "items": [
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "צט",
+   "read": "all",
+   "practice": "Putting on tefillin privately, without blessing, on a non-death-day burial",
+   "against": "Gemara's wording forbidding a mourner tefillin the first day",
+   "dir": "strict",
+   "v": 3,
+   "same_without": true,
+   "he": "כשמניח ביום קבורה משום ספק בצינעא על תנאי בלא ברכה תבוא עליו הברכה",
+   "why": "Against the Gemara's 'forbidden' for a mourner's first day, he follows Maharitz and Be'er Yitzchak: putting them on privately, conditionally and without blessing is commendable."
+  },
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "סז",
+   "read": "opening, section on the practice, end",
+   "practice": "Redeeming sub-perutah second tithe onto previously used coins",
+   "against": "Rambam, Tur, Shulchan Aruch omit it; Ritva, Rosh limit it",
+   "dir": "lenient",
+   "v": 4,
+   "same_without": false,
+   "he": "מ\"מ כך המנהג ואין לפקפק בזה",
+   "why": "Rambam, Semag and Shulchan Aruch give no such option and Ritva and Rosh restrict it; he relies on the Gemara, offers a strained explanation, and upholds the custom despite the difficulty."
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "סב",
+   "read": "all",
+   "practice": "Permitting pot and food when eggs cooked together include a blood spot",
+   "against": "Rule requiring sixty-fold nullification for the pot and liquid",
+   "dir": "lenient",
+   "v": 2,
+   "same_without": null,
+   "he": "את הקדירה אפשר שפיר להתיר אף לכתחלה ע\"י שהוי מעל\"ע, אך לענין התבשיל צ\"ע",
+   "why": "Since the leniency had spread, he builds a defence against the sixty-fold objection, then finds it only partly holds: the pot may be allowed after a day, the food remains doubtful, theoretically only."
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "נח",
+   "read": "opening, section on the practice, sampled rest",
+   "practice": "Lighting Chanukah candles in synagogue with a blessing",
+   "against": "No blessing on a mere custom (Rambam, Shulchan Aruch 422)",
+   "dir": "other",
+   "v": 3,
+   "same_without": true,
+   "he": "דלא נחלקו הפוסקים בברכה על המנהג אלא במקום שכל עיקר המצוה הוא רק ממנהגא",
+   "why": "Chakham Tzvi objected that blessing on a custom contradicts the Shulchan Aruch's own rule; he answers that the dispute covers only wholly customary observances, while this extends an obligatory mitzvah."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ד - עניינים כלליים",
+   "siman": "א",
+   "read": "opening, conclusions, end",
+   "practice": "Different communities keeping different prayer customs in one synagogue",
+   "against": "Lo titgodedu (Yevamot, Rambam)",
+   "dir": "other",
+   "v": 0,
+   "same_without": null,
+   "he": "שאסור לנהוג מנהגים שונים בתפלות ומעשה המצוה בביהכנ\"ס אחד",
+   "why": "Though it is a daily, peaceful practice, he rules that Yevamot's lo titgodedu, as Rambam reads it, forbids public differences within one synagogue."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "סו",
+   "read": "all",
+   "practice": "Keeping only one festival day in Gaza, including new settlers",
+   "against": "Rambam: unproven or newly settled places keep two days",
+   "dir": "lenient",
+   "v": 4,
+   "same_without": false,
+   "he": "גם עתה שהתחדש בה הישוב הישראלי אין להם לעשות אלא יום אחד",
+   "why": "Against Maharit treating Gaza as abroad and Yisa Ish requiring newcomers from abroad to keep two days, he takes the attested local custom as proof messengers reached Gaza."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "ו",
+   "read": "all",
+   "practice": "Saying Shabbat Musaf aloud once, without silent prayer and repetition",
+   "against": "Talmud's requirement of silent prayer and repetition (Radbaz)",
+   "dir": "lenient",
+   "v": 1,
+   "same_without": null,
+   "he": "להתפלל בחזרת הש\"ץ בקול רם, וכן ראוי להורות ולנהוג ומינה לא תזוז",
+   "why": "He did not protest in Salonica, assuming old rabbinic origin, but rules with Radbaz that one should return to the Talmud's repetition."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ב - יורה דעה",
+   "siman": "נ",
+   "read": "all",
+   "practice": "Safed: one bench serves both Elijah's chair and the sandek",
+   "against": "Tur and Shulchan Aruch: make a chair for Elijah",
+   "dir": "other",
+   "v": 2,
+   "same_without": null,
+   "he": "את זאת אני אומר להמליץ בעד מנהג שבעיה\"ק צפת. אבל האמת צריכה להאמר",
+   "why": "He argues the Tur and Shulchan Aruch require only an honoured place, defending Safed, yet says two separate chairs, as in old Jerusalem synagogues, is the custom to uphold."
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "לב",
+   "read": "all",
+   "practice": "Orthodox newspaper spelling God's name in the vernacular",
+   "against": "Shach, Tumim; Rosh Hashanah 18 concern about disgrace",
+   "dir": "lenient",
+   "v": 2,
+   "same_without": null,
+   "he": "אם כי הי' נכון לכתחלה לשנות ולהביא מלה אחרת",
+   "why": "Tumim objects to vernacular divine names on discarded papers (Rosh Hashanah 18's concern); he says changing is proper, but if hard, allows the practice with a printed warning."
+  }
+ ],
+ "screened_out": [
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "צ",
+   "reason": "theoretical: benefit from items of the dead"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "עב",
+   "reason": "niddah study; no practice set against texts"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "ק",
+   "reason": "short notes; practices only mentioned in passing"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "קכג",
+   "reason": "sheviit notes; no practice against texts"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ב - יורה דעה",
+   "siman": "א",
+   "reason": "shochet credentials; no practice against texts"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "סב",
+   "reason": "theoretical debate on annulling enactments"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "נח",
+   "reason": "two parashah-division customs; no text against"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק א - אבן העזר",
+   "siman": "י",
+   "reason": "custom of 100 rabbis noted only in passing"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ב - יורה דעה",
+   "siman": "ז",
+   "reason": "theoretical sacrificial law"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "לו",
+   "reason": "no established practice; he says custom unknown"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "עח",
+   "reason": "theoretical Talmudic notes"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "ל",
+   "reason": "shechitah decree; no practice defended against texts"
+  }
+ ]
+}

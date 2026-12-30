@@ -1,0 +1,248 @@
+{
+ "posek": "shalom_messas",
+ "intros": [
+  {
+   "vol": "אורח חיים",
+   "label": "הקדמה",
+   "chars": 20409,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "אורח חיים",
+   "label": "תשובת המחבר על הערות הרבנים הראשיים לישראל",
+   "chars": 14861,
+   "read": "all",
+   "found": 3
+  },
+  {
+   "vol": "יורה דעה",
+   "label": "הקדמה",
+   "chars": 18977,
+   "read": "parts",
+   "found": 0
+  },
+  {
+   "vol": "אבן העזר",
+   "label": "הקדמה",
+   "chars": 8925,
+   "read": "all",
+   "found": 3
+  },
+  {
+   "vol": "חושן משפט",
+   "label": "הקדמה",
+   "chars": 12310,
+   "read": "parts",
+   "found": 0
+  }
+ ],
+ "searched": [
+  "דרכי",
+  "אין דרכי",
+  "מדרכי",
+  "שיטתי",
+  "מנהגי",
+  "כל ימי",
+  "מעולם לא",
+  "כבר כתבתי",
+  "כבר כתבתי כמה פעמים",
+  "כמה פעמים כתבתי",
+  "כלל גדול",
+  "חלילה לנו",
+  "אין לנו אלא",
+  "חובה עלינו",
+  "ללמד זכות",
+  "ליישב המנהג",
+  "לקיים המנהג",
+  "מנהג ישראל תורה",
+  "הנח להם לישראל",
+  "פוק חזי",
+  "כח דהיתרא",
+  "אין לדיין אלא",
+  "יפתח בדורו",
+  "רשות לחלוק",
+  "לחלוק על",
+  "מורה הוראה",
+  "יראת ההוראה",
+  "בשעת הדחק",
+  "עגונות",
+  "מפי ספרים",
+  "קיצורים",
+  "בתראי",
+  "קבלנו הוראות",
+  "אני נוהג",
+  "להחמיר על עצמו",
+  "כחו של היתר",
+  "חומרות יתירות",
+  "האמת יורה דרכו",
+  "קבלנו דעת מרן"
+ ],
+ "items": [
+  {
+   "topic": "other",
+   "where": "intro",
+   "vol": "אבן העזר",
+   "siman": "הקדמה",
+   "he": "התנהגתי בדרך זו להיות מיראי הוראה והעמקתי הרבה בהלכה כדת מה לעשות ובפלפול חברים מקשיבים עד שיצא הספק מלבי",
+   "en": "I conducted myself in this way, to be of those who fear ruling, and I delved much into the halakhah as to what should be done, and in the debate of attentive colleagues, until the doubt left my heart",
+   "note": "Method (care before ruling, Q13): of everything he wrote in Meknes and in thirty years as a judge in Casablanca.",
+   "scope": "self",
+   "against": false
+  },
+  {
+   "topic": "other",
+   "where": "intro",
+   "vol": "אבן העזר",
+   "siman": "הקדמה",
+   "he": "תמיד אחזתי דרכי להיות תקיף בדין אף נגד הממשלה",
+   "en": "I always held to my way of being firm in judgment, even against the government",
+   "note": "Judicial conduct: his years on the bench in Morocco.",
+   "scope": "self",
+   "against": false
+  },
+  {
+   "topic": "Q1",
+   "where": "intro",
+   "vol": "אבן העזר",
+   "siman": "הקדמה",
+   "he": "שהמשפט העברי, הוא ע\"פ סופרים וספרים בציוני הסימנים והסעיפים, וא\"א לנטות ימין ושמאל",
+   "en": "that Hebrew law goes according to scholars and books, by their cited sections and paragraphs, and one cannot turn right or left",
+   "note": "His answer to a government official who hinted on behalf of a litigant; general about the rabbinical court being bound by the books.",
+   "scope": "his community",
+   "against": false
+  },
+  {
+   "topic": "Q9",
+   "where": "intro",
+   "vol": "אורח חיים",
+   "siman": "תשובת המחבר על הערות הרבנים הראשיים לישראל",
+   "he": "ואדרבא מנהג ישראל תורה, ודבר גדול הוא לסמוך עליו, ואפי' נגד ספק ברכות להקל, קי\"ל לברך כמנהג",
+   "en": "On the contrary, the custom of Israel is Torah, and it is a great thing to rely on it; even against the rule of leniency in doubtful blessings, we hold that one blesses according to the custom",
+   "note": "Replying to R. Ovadia Yosef on winding a clock on Shabbat; stated as a general weight of custom.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q16",
+   "where": "intro",
+   "vol": "אורח חיים",
+   "siman": "תשובת המחבר על הערות הרבנים הראשיים לישראל",
+   "he": "ודוקא אם לא מצינו שום סמך, אז יש לתלות שנהגו בטעות",
+   "en": "Only if we find no support at all is there room to attribute the practice to error",
+   "note": "Same reply, rejecting the claim that the custom arose from a mistake; general test for calling a custom mistaken.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q1",
+   "where": "intro",
+   "vol": "אורח חיים",
+   "siman": "תשובת המחבר על הערות הרבנים הראשיים לישראל",
+   "he": "ובפרט דכלל זה לעשות כזוהר או האר\"י נגד מר\"ן אינו ברור, והארכתי בזה במ\"א",
+   "en": "especially since this rule, to act according to the Zohar or the Ari against Maran, is not clear, and I have written of it at length elsewhere",
+   "note": "Same reply, on answering amen in pesukei dezimrah; a general reservation about kabbalah over the Shulchan Aruch, followed by 'from Maran's words we will not move'.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q1",
+   "where": "siman",
+   "vol": "אורח חיים",
+   "siman": "נה",
+   "he": "אנו אין לנו אלא דברי מר\"ן ז\"ל שסברתו מיוסדת ע\"פ ב' עמודי הוראה",
+   "en": "we have nothing but the words of Maran of blessed memory, whose view rests on two of the pillars of instruction",
+   "note": "Against the Rema's view on suspicion (chashada); the formula 'we have only Maran' recurs across all four volumes.",
+   "scope": "his community",
+   "against": false
+  },
+  {
+   "topic": "Q1",
+   "where": "siman",
+   "vol": "אבן העזר",
+   "siman": "כט",
+   "he": "ואנן בדידן כלל גדול בידינו לפסוק תמיד כמור\"ם ז\"ל במקום שלא עמדנו ע\"ד מר\"ן ז\"ל",
+   "en": "and as for us, we hold a great rule always to rule like the Rema where we have not ascertained the view of Maran",
+   "note": "States the Moroccan order of authority when Maran's view is unclear.",
+   "scope": "his community",
+   "against": false
+  },
+  {
+   "topic": "Q11",
+   "where": "siman",
+   "vol": "אורח חיים",
+   "siman": "נה",
+   "he": "וכ\"ש שלא להכריע אותם בדבר שכולם פה אחד הסכימו לדעת אחת בפירוש דברי הש\"ס",
+   "en": "all the more not to decide against them in a matter where all of them with one voice agreed on a single view in explaining the Talmud",
+   "note": "Refusing a correspondent's lenient ruling for Rabbeinu Tam on shaving on chol hamoed; said of 'us' against the great early and later authorities, especially to permit a Torah prohibition.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q9",
+   "where": "siman",
+   "vol": "יורה דעה",
+   "siman": "כב",
+   "he": "דכך הוא תמיד שיטת הפוס', דהיכא שמוצאים ליישב המנהג או דבריהם אליבא דכל הפוס', מיישבים אליבא דכ\"ע, אף אליבא דמאן דפליג אהלכתא",
+   "en": "for this is always the way of the poskim: where they can reconcile the custom or their words according to all the poskim, they reconcile it according to all, even according to one who disputes the halakhah",
+   "note": "Explaining why an earlier authority gave a second defence of a custom; stated of all poskim.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q16",
+   "where": "siman",
+   "vol": "חושן משפט",
+   "siman": "לד",
+   "he": "הרי דאפילו במנהג תמוה וזר צריכים אנו לטרוח לקיימו, דמנהג יש' תורה הוא",
+   "en": "so even with a puzzling and strange custom we must labor to uphold it, for the custom of Israel is Torah",
+   "note": "His own conclusion from the sources he cites, in a case on deeds drawn up before a notary; general.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q16",
+   "where": "siman",
+   "vol": "אורח חיים",
+   "siman": "כו",
+   "he": "זהו הנ\"ל ליישב המנהג. ועכ\"ז נ\"ל דהירא את דבר ה', ופחד אלקים לנגד עיניו, ירחיק מדבר זה",
+   "en": "this is what seems to me to reconcile the custom. Nevertheless it seems to me that one who fears the word of the Lord, with the fear of God before his eyes, should keep away from this",
+   "note": "Limit on defending custom: here, not explicit in the poskim, he justifies it and still advises the God-fearing to avoid it; case-bound.",
+   "scope": "his community",
+   "against": true
+  },
+  {
+   "topic": "Q11",
+   "where": "siman",
+   "vol": "יורה דעה",
+   "siman": "ל",
+   "he": "והוא האמת שצותה תורה לעמוד עליו, הוא לפי מה שיראה האדם לפי קט שכלו ליישב המנהג ודברי רבותינו נ\"ן שלא יהיו סותרים",
+   "en": "and that is the truth the Torah commanded us to arrive at: as far as one's small understanding can see, to reconcile the custom and the words of our masters so that they do not contradict",
+   "note": "Rebuking a young correspondent who attacked earlier Moroccan rabbis; a statement of what the search for truth is for.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "Q6",
+   "where": "siman",
+   "vol": "יורה דעה",
+   "siman": "מח",
+   "he": "ואם באנו לחוש לזה ליישב דעתו של כל א', מעולם לא נעמוד על האמת",
+   "en": "and if we were to be concerned with this, to satisfy the view of every individual, we would never arrive at the truth",
+   "note": "Defending his right to dispute an earlier local rabbi; general. Also bears on Q11.",
+   "scope": "all poskim",
+   "against": false
+  },
+  {
+   "topic": "other",
+   "where": "siman",
+   "vol": "יורה דעה",
+   "siman": "מח",
+   "he": "והרבה פעמים שנר' לי ברור שלא כיוונתי, וחזרתי וכתבתי אצלי באורך איך הדרי בי, ולא אבוש בזה ולא אכלם",
+   "en": "many times when it seemed clear to me that I had not hit the mark, I went back and wrote down for myself at length how I retracted, and I am not ashamed or abashed at this",
+   "note": "Readiness to retract, told to a correspondent.",
+   "scope": "self",
+   "against": false
+  }
+ ]
+}

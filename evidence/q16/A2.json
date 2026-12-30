@@ -1,0 +1,375 @@
+{
+ "reader": "A2",
+ "items": [
+  {
+   "id": 2,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "שגובים ראשי העדה לצרכי העדה ומוסדותי', הם מעשי צדקה ממש",
+   "why": "Weinberg holds the Dutch levy is tzedakah, outside the Bava Batra/SA YD 243 tax exemption, so the community may collect it; custom (Mordechai, Terumat HaDeshen 342) and the rabbi's acceptance are added supports to an argument that stands without them."
+  },
+  {
+   "id": 4,
+   "fit": "weak",
+   "fit_why": "Mostly reports others' defences; little in his own voice.",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ומעניין הדבר שגם הערוה\"ש בסי' תקנ\"א סעי' ל\"ה פוסק נמי דההולך בבקר קודם התפלה למקוה מותר",
+   "why": "Waldenberg assembles permitting authorities (Arukh HaShulchan 551, R. Greenwald, R. Rubinstein): immersion for prayer is not washing for pleasure, so the Nine Days ban does not cover it."
+  },
+  {
+   "id": 6,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "הרי לנו דעת תורה ברורה מהגאון בעל ערוה\"ש דס\"ל דבט\"ק אין צריך שיעור כלל",
+   "why": "Against the Mishnah Berurah's minimum, Waldenberg relies on Arukh HaShulchan OC 16 (from Ritva/Nimmukei Yosef) that an undergarment tallit needs no size, adding testimony of Jerusalem practice and R. Frank."
+  },
+  {
+   "id": 8,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 5,
+   "same_without": false,
+   "dir": "strict",
+   "he": "דהלא אדרבא המנהג פשוט בכל בתי דינים לפסוק להחמיר בדבר ערוה היפך מר\"ן ז\"ל",
+   "why": "Messas rejects a 1945 Moroccan court ruling and affirms that the courts' settled custom is to be stringent in marriage law against Maran, whose acceptance did not extend there; the custom stands over the codified ruling (in this case he still permits the get on other grounds)."
+  },
+  {
+   "id": 10,
+   "fit": "weak",
+   "fit_why": "Rema OC 299 already endorses continuing; little real conflict.",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ולפי מה שנתבאר ההיתר להמשיך הוא מפני שאכילתו מצות עונג שבת",
+   "why": "Sternbuch follows the Rema against the SA's 'some say stop', explaining the continued meal as oneg Shabbat and tosefet Shabbat."
+  },
+  {
+   "id": 12,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "other",
+   "he": "ומ\"מ לע\"ד אין להורות לרבים לשנות המנהג ולאומרו ביחיד",
+   "why": "Against R. Chaim's reading of the Rambam that individuals say Ochila, Sternbuch notes the wording suits only the leader, concedes an individual arguably ought to say it, and will not tell the public to change."
+  },
+  {
+   "id": 14,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "דאפשר שי\"ל דהוה כקטום כיון שמכוסה מכל צד, ולכן אין מקום ללמד להחמיר",
+   "why": "Waldenberg rejects Torat Shabbat's protest: SA 254-255 follows the Tur on coals, the delayed-kindling setup is itself a reminder against stoking and the covered vessel is like banked coals; he dismisses the Chatam Sofer-based defence and gives his own."
+  },
+  {
+   "id": 16,
+   "fit": "no",
+   "fit_why": "He rebuts a colleague's ruling; says custom is the opposite.",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ולכן אם חסר א' מאלה ופדה, צריך לחזור ולפדות בלא ברכה",
+   "why": "Messas requires both the 31st night and 29d 12h 793p (Bach, Shach, Noda BiYehudah, Chatam Sofer), rejecting R. Ovadia Yosef's permission; one who redeemed without both must redo it."
+  },
+  {
+   "id": 18,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "מי שיכול לילך לבהכ\"נ אחר בלי להכלים איש, פשיטא דמהיות טוב שלא יסמוך על היתר זה",
+   "why": "Hoffmann finds grounds for the lenient custom against Peri Megadim and Chakham Tzvi (Binyan Tziyon's tinok shenishbah), but says whoever can pray elsewhere without giving offence should."
+  },
+  {
+   "id": 20,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "ומכיון שהסופרים נהגו כן, מנהג ישראל תורה היא",
+   "why": "Weinberg upholds scribes not replacing three sheets despite Masekhet Soferim, SA YD 280 and Chatam Sofer, relying on Chinukh Beit Yehudah's testimony and white-parchment rationale and on 'custom of Israel is Torah'."
+  },
+  {
+   "id": 22,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "strict",
+   "he": "שלכן כשהיה אפשר לה לטבול קודם השבת ואיחרה בשביל שקל לה למצוא רחיצה וכדומה אין להקל",
+   "why": "Feinstein grounds the codified custom (Terumat HaDeshen, Maharil, as against the Talmud's permission) in the Tosafot-Ritva dispute on Shabbat immersion and applies it."
+  },
+  {
+   "id": 24,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "מי שיכול להנהיג את בני ביתו שיזהרו שלא להשיח בין ברכה לטעימה, טוב שיהי' מן המהדרין שאחד מברך לכולם",
+   "why": "Hoffmann defends each diner blessing for himself via Shulchan Arukh HaRav 167, but says whoever can get the household not to talk should follow SA 167 and have one bless for all."
+  },
+  {
+   "id": 26,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "אבל פאה נכרית מותרת בשופי ואין בה שום חשש",
+   "why": "Messas permits wigs outright on Shiltei HaGibborim/Rema and many acharonim against R. Ovadia Yosef, answering the stringent sources; present-day reality is an added argument."
+  },
+  {
+   "id": 28,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "אבל יותר נכון לקנות להחייבין בחינוך",
+   "why": "Feinstein finds reasons (Rema's Darkhei Moshe, MB/Ravan on chinukh) for undersized tallit katan against Peri Megadim/MB, but says it is better to buy full-size ones for children of chinukh age and wears a full wool one himself."
+  },
+  {
+   "id": 30,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "other",
+   "he": "אלמא דצורך סדור זה הכריע להו לעשות לכתחלה כהבדיעבד אין אנחנו יכולין למיפלג עלייהו ולשנות",
+   "why": "Feinstein will not let the scribal line layout be changed for a gap setumah to all (Menachot 32, Rosh): the early authorities must have preferred the layout, and he builds precedents (dawn tamid, vatikin) for doing the bedieved ab initio."
+  },
+  {
+   "id": 32,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "strict",
+   "he": "כיון שהוא ספק במנהג חומרא יתירא שאין לה שום מקור בדינא שודאי יש לדון בספק להקל",
+   "why": "Feinstein calls the Rema YD 55 stringency puzzling and sourceless in law, explains it as a limited instruction rather than a fixed decree, and permits it in this slaughterhouse for need."
+  },
+  {
+   "id": 34,
+   "fit": "weak",
+   "fit_why": "Extra local stringency; no authoritative text really opposes it.",
+   "v": 4,
+   "same_without": false,
+   "dir": "strict",
+   "he": "ובמקום דנהוג נהוג. אמנם באתרא דליכא מנהג",
+   "why": "Hoffmann sees no reason to forbid cod where there is no custom, yet supplies a possible rationale (confusion with non-kosher dried fish) and keeps the ban where Frankfurt and others practise it."
+  },
+  {
+   "id": 36,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "אז רשאי להקדים להתפלל קודם הנץ כדי להתפלל בכוונה, שהכוונה היא עיקר החפצא בתפילה",
+   "why": "Sternbuch allows workers to pray before sunrise only if waiting would leave them rushed and without kavanah (SA OC 89 makes it bedieved), and says those not pressed should be urged to stop."
+  },
+  {
+   "id": 38,
+   "fit": "weak",
+   "fit_why": "A legal question; no established custom of this is shown.",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ורשאי הנער שהוא בן י\"ג שנים ללוש ולאפות מצת מצוה אע\"פ שאין ידוע אם הביא סימנים או לא",
+   "why": "R. Ovadia holds chazakah derava is strong enough (Maharik, acharonim) against Magen Avraham/Peri Megadim, combined with sfek sfeka on who may knead shemurah matzah."
+  },
+  {
+   "id": 40,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "strict",
+   "he": "עלינו לומר שמכיון שכבר קבלו עליהם חומרא זו אין לשנות",
+   "why": "Weinberg will not drop the five-day wait (Rema YD 196) despite its delaying onah beyond Talmudic law, because women accepted it and Chatam Sofer avoided waiving it; only real pressing need justifies an exception."
+  },
+  {
+   "id": 42,
+   "fit": "weak",
+   "fit_why": "He mainly disputes what the local custom is; defends nothing.",
+   "v": 1,
+   "same_without": null,
+   "dir": "other",
+   "he": "וסייעתא מזה איפוא לדעתו של כת\"ר שליט\"א בקונטרסו החשוב",
+   "why": "Waldenberg reports that Jerusalem Ashkenazim follow SA YD 265 (between milah and peri'ah) and finds support for Messas's view against the before-milah custom."
+  },
+  {
+   "id": 44,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "לדעתי נראה כמעט ברור שנהגו כך עפ\"י הוראתו להיתר של הב\"ח",
+   "why": "Waldenberg grounds lenient chadash practice outside Israel in the Bach (YD 293) and R. Aryeh Leib Zinz's full heter against the Gra, while noting strictness for such wheat brought to Israel."
+  },
+  {
+   "id": 46,
+   "fit": "no",
+   "fit_why": "Condemns a new breach, not an observant community's accepted practice.",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "למעשה האיסור בחומרתו הוא על כל סוגי מכנסים שלובשים במקום שמלה",
+   "why": "Waldenberg forbids all trousers worn instead of a skirt (lo yilbash, Divrei Chaim, Minchat Yitzchak), rejecting attempts to permit from Avnei Tzedek."
+  },
+  {
+   "id": 48,
+   "fit": "weak",
+   "fit_why": "He calls it a mass lapse, not a custom of the observant.",
+   "v": 0,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ואנכי הרואה בס\"ד, שאין למנהג זה יסוד כלל ועיקר",
+   "why": "Messas rejects a colleague's defence based on Rabbenu Tam and Noda BiYehudah: shaving on chol hamoed has no basis, is no custom, and the prohibition should be publicized."
+  },
+  {
+   "id": 50,
+   "fit": "weak",
+   "fit_why": "Only some are lenient; a new timer case.",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ודי לנו אם נתיר כשמתחמם מעצמו בשבת אף כשלא מגיע לחום יד סולדת בו",
+   "why": "Sternbuch allows at most lukewarm water that heated by itself (against R. Akiva Eiger-based leniency going further), and protests immersion where a gentile added water on Shabbat."
+  },
+  {
+   "id": 52,
+   "fit": "weak",
+   "fit_why": "Opposing text is an Arizal warning, not halakhic authority.",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ולפע\"ד ודאי שיש לסמוך ע\"ז, ולא שייך לומר בזה דחמירא סכנתא",
+   "why": "R. Ovadia relies on Chida, R. Chaim Palagi and Divrei Yechezkel that leaving a peg works, against Nehar Mitzrayim, since the Arizal's concern is only segulah with no Talmudic root."
+  },
+  {
+   "id": 54,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ובכן צריך למצוא טעם ויסוד לקולא זו שאחזו בה מבלי שמחו נגד זה הרבנים היראים",
+   "why": "Weinberg defends the universal practice via Peri HaSadeh and Beit Meir-type reasoning, but says it is better to intend not to acquire the can."
+  },
+  {
+   "id": 56,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 5,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "אך אף אם לא נמצא שום תירוץ לא נבטל המנהג",
+   "why": "Feinstein says one must seek answers to the Tosafot contradiction, but even if none is found the practice stands, as the Rosh shows."
+  },
+  {
+   "id": 58,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "וגם מאחר שאנן כבר מצאנו שנוהגין שלא לנפוח בלא ריעותא יש לנו לתלות",
+   "why": "Against Rema YD 39 he leans on Chochmat Adam and Simlah Chadashah's ambiguity and presumes the early American rabbis approved the existing practice, provided the outer lung is checked."
+  },
+  {
+   "id": 60,
+   "fit": "weak",
+   "fit_why": "Women who refuse to cut, not a community's accepted custom.",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "ואשר על כן נלע\"ד להורות לאשה המשגחת על בית הטבילה להעלים עין מהן",
+   "why": "R. Ovadia shows the nail itself is no barrier (SA, most poskim) but keeps cutting preferable; with Achiezer he has the attendant overlook refusers lest they stop immersing."
+  },
+  {
+   "id": 62,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 1,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "תמוה לי מלתא ויש להחמיר לאכול כשעור שיהיה שם כזית דגן",
+   "why": "Feinstein finds the practice reported by Mishnah Berurah baffling and requires a kezayit of grain, only barring borei nefashot instead."
+  },
+  {
+   "id": 64,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "כיון שבמדינה זו ידוע שקוצרין העשבים שהחשיבו זה אדרבה לנוי ולכבוד המתים",
+   "why": "Feinstein permits despite Megillah 29a and Rema because the American habit of mowing has itself made cut grass a mark of honour to the dead."
+  },
+  {
+   "id": 66,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ולכן אין לנו בדבר אלא מה שמפורש שנהגו לאסור וכן מה שידוע ומפורסם",
+   "why": "Feinstein argues kitniyot is a custom limited to species actually forbidden, so Tur's and others' reasons do not extend it to peanuts where no custom exists."
+  },
+  {
+   "id": 68,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 2,
+   "same_without": null,
+   "dir": "lenient",
+   "he": "דהירא את דבר ה', ופחד אלקים לנגד עיניו, ירחיק מדבר זה",
+   "why": "Messas condemns adding cold or lukewarm water, finds support in Rashba and Rosh when it reached yad soledet, yet says the God-fearing should still avoid it."
+  },
+  {
+   "id": 70,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 1,
+   "same_without": null,
+   "dir": "other",
+   "he": "הנה מנהג זה לקדש גם בבית מעומד, אינו מנהג ע\"פ ההלכה",
+   "why": "Feinstein says standing is no halakhic custom since Rema OC 271:10 prefers sitting, so everyone should sit for kiddush."
+  },
+  {
+   "id": 72,
+   "fit": "no",
+   "fit_why": "Only a colleague's reading opposes; sources favour the practice.",
+   "v": 3,
+   "same_without": true,
+   "dir": "other",
+   "he": "שהוא היפך המנהג הפשוט ומעשים בכ\"י, והוא מיוסד יסוד חזק ואמיץ",
+   "why": "Messas rests forfeiture before divorce on Maharam, Rosh, Beit Yosef and Rema, and on the courts' settled practice."
+  },
+  {
+   "id": 74,
+   "fit": "weak",
+   "fit_why": "Passing remark while answering about oaths; opposing responsum minor.",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "ובזה וכיוצא בזה אין בו משום בחוקותיהם",
+   "why": "Hoffmann cites the Gra that bareheadedness is no prohibition, and Hirsch's enactment for the school, to deny chukot hagoyim against Nachalat Binyamin."
+  }
+ ]
+}

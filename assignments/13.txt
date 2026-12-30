@@ -1,0 +1,32 @@
+key | sample no. | book | volume | siman
+MAIN (use the question given, copy it into `issue`)
+igros | 14 | אגרות משה | אורח חיים חלק ג | מד
+    code this question: May an acquisition performed on Friday take effect on Shabbat?
+igros | 2 | אגרות משה | יורה דעה חלק ד | כד
+    code this question: May an Israeli in a sparsely Jewish diaspora town work on the second festival day?
+tzitz | 27 | ציץ אליעזר | חלק ט | לב
+    code this question: Is an etrog spotted or peeled from handling during Sukkot still valid?
+ovadia | 2 | יביע אומר | חלק ב - אבן העזר | טו
+    code this question: Scribe omitted a word before the names and rewrote the get without a new command; usable?
+melamed | 6 | מלמד להועיל | חלק ב (יורה דעה) | לט
+    code this question: May a Jew act as agent selling margarine and non-kosher meat for a non-Jewish firm?
+shternbuch | 26 | תשובות והנהגות | כרך ב | פג
+    code this question: May a deaf man who hears through a hearing aid be called up to the Torah?
+shalom_messas | 3 | תבואות שמ"ש | אבן העזר | קכו
+    code this question: May a husband who strayed force divorce on his first wife?
+seridei | 1 | שרידי אש | חלק ב | מג
+    code this question: Whether to keep custom of immersing Friday before nightfall on seventh day
+tzitz | 1 | ציץ אליעזר | חלק כ | ע
+    code this question: Is a jeweller liable for a customer's bracelet stolen from his shop by armed robbers
+seridei | 2 | שרידי אש | חלק א | יג
+    code this question: May the Torah be read again after listeners intended not to fulfil the duty?
+melamed | 15 | מלמד להועיל | חלק א (אורח חיים) | יב
+    code this question: May reformers have the Amidah said aloud at once instead of silently first?
+shalom_messas | 2 | תבואות שמ"ש | אורח חיים | מט
+    code this question: May a cantor recite havdalah for the synagogue while intending to repeat it at home?
+shternbuch | 40 | תשובות והנהגות | כרך ד | ע
+    code this question: Must listeners stay silent until the one reciting Kiddush or Havdalah drinks a cheekful?
+ovadia | 3 | יביע אומר | חלק י - אבן העזר | טז
+    code this question: May a divorcee whose ten-month-old is weaned remarry within twenty-four months?
+RESERVE
+none

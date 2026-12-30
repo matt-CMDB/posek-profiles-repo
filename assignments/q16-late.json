@@ -1,0 +1,56 @@
+[
+{
+"id": 75,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק ט",
+"siman": "טו",
+"practice": "Teaching writing and arithmetic in cheder rooms used for Torah study",
+"against": "Rav Pealim and Vayomer Yitzchak forbid; study-hall sanctity"
+},
+{
+"id": 76,
+"posek": "tzitz",
+"book": "ציץ אליעזר",
+"vol": "חלק טז",
+"siman": "א",
+"practice": "After the zimun invitation, each diner says Grace aloud on his own",
+"against": "SA OC 183:7 and Mishnah Berurah: say along quietly"
+},
+{
+"id": 77,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך א",
+"siman": "תשפב",
+"practice": "Writing a get without the family name",
+"against": "Chatam Sofer; identification must be clear from the get"
+},
+{
+"id": 78,
+"posek": "shternbuch",
+"book": "תשובות והנהגות",
+"vol": "כרך ב",
+"siman": "שלד",
+"practice": "Lighting Chanukah candles abroad from the start of sunset",
+"against": "Testimony that the Gra's study hall lit much later"
+},
+{
+"id": 79,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק א (אורח חיים)",
+"siman": "קכא",
+"practice": "Putting out synagogue Chanukah lights after Maariv, relighting at Shacharit",
+"against": "Magen Avraham 670:2: they burn until midnight"
+},
+{
+"id": 80,
+"posek": "melamed",
+"book": "מלמד להועיל",
+"vol": "חלק ב (יורה דעה)",
+"siman": "קמז",
+"practice": "Shaving after thirty days even when mourning a parent",
+"against": "Parents: wait until friends rebuke (ge'arah)"
+}
+]

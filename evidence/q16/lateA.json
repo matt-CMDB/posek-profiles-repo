@@ -1,0 +1,65 @@
+{
+ "reader": "lateA",
+ "items": [
+  {
+   "id": 75,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "יש לפנינו שפיר מקורות נאמנים למנהג שנהגו להתיר",
+   "why": "Against Rav Pealim and Vayomer Yitzchak, he searches for support for the cheder practice, rereading Rav Hai Gaon to separate study rooms from synagogues."
+  },
+  {
+   "id": 76,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "יצא לנו איפוא לימוד זכות על המנהג, ושאין צורך להשמט מלזמן",
+   "why": "Against SA 183:7 and Mishnah Berurah, he defends the habit by leaning on the Mechaber's shorter zimun even for Ashkenazim, plus Sdei Chemed's testimony and Binyamin Ze'ev."
+  },
+  {
+   "id": 77,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "לכן נראה לקיים המנהג שלא לכתוב שם המשפחה ואין לשנות",
+   "why": "He doubts the practice from Chatam Sofer and Beit Shmuel, then upholds it via R. Eliezer's requirement and fear of casting doubt on earlier gittin, only suggesting that witnesses be told the surname."
+  },
+  {
+   "id": 78,
+   "fit": "weak",
+   "fit_why": "Opposing text is testimony about a custom, not a ruling",
+   "v": 1,
+   "same_without": null,
+   "dir": "other",
+   "he": "ולדעתי בחו\"ל שהשקיעה מתאחרת זה מוקדם מדי",
+   "why": "On testimony that the Gra's study hall lit an hour after sunset, he holds lighting at sunset's start too early abroad, but leaves the Jerusalem custom alone."
+  },
+  {
+   "id": 79,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 4,
+   "same_without": false,
+   "dir": "lenient",
+   "he": "אין למחות לכבות הנרות אחר תפלת ערבית ולהדליקן שוב בבוקר",
+   "why": "Faced with Magen Avraham 670:2 and Pri Megadim, he gives reasons for the Berlin practice and tentatively rereads Magen Avraham's 'midnight' as midday to fit relighting."
+  },
+  {
+   "id": 80,
+   "fit": "yes",
+   "fit_why": "",
+   "v": 3,
+   "same_without": true,
+   "dir": "lenient",
+   "he": "והנה אנשי עירו דמסתפרין לאחר ל' יש להם סעד בדברי ח\"ס",
+   "why": "Against waiting for reproof, he says Chatam Sofer and Noda BiYehuda (reproof comes by thirty days for habitual shavers) support it; only after a festival cancellation must a full thirty days pass."
+  }
+ ]
+}

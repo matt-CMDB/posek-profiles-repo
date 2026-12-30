@@ -1,0 +1,293 @@
+{
+ "reader": "n1",
+ "items": [
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "צה",
+   "read": "all",
+   "practice": "Not laying tefillin on burial day after death the day before",
+   "against": "Gemara MK 21a, Rambam: one day only",
+   "dir": "lenient",
+   "v": 2,
+   "same_without": null,
+   "he": "אך אם יתברר שהמנהג הוא שלא להניח כלל, נ\"ל לתרץ בדוחק את המנהג",
+   "why": "The one-day exemption (MK 21a, Rambam) and reliance on Maharitatz require tefillin; he offers only a forced defence of not laying, rejects it, and rules to lay."
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "לט",
+   "read": "opening, main section, end",
+   "practice": "Jerusalem eruv makes no correction at bends in alleys",
+   "against": "SA OC 364:3 and its commentators",
+   "dir": "lenient",
+   "v": 4,
+   "same_without": false,
+   "he": "נלענ\"ד שמנהג יפה הוא במה שנהגו שלא לעשות שום תיקון בעקמימות",
+   "why": "SA, following Rashi, requires a correction; he searches out a rationale, argues that even for Rashi it is only a stringency, leans on Ri, Rambam, Rashba and Ritva, and calls the custom a fine one."
+  },
+  {
+   "posek": "auerbach",
+   "vol": "חלק א",
+   "siman": "יט",
+   "read": "opening, this section, its end",
+   "practice": "Guests from abroad have Israelis do melachah on second Yom Tov",
+   "against": "Guest keeps second day, including telling others",
+   "dir": "lenient",
+   "v": 2,
+   "same_without": null,
+   "he": "וכל מה שאמרתי הוא רק ללמד זכות על רבים הנוהגים בזה להקל",
+   "why": "Against the guest's duty to keep the second day he builds arguments (Chacham Tzvi, own reasoning) but says they are only a defence of the many, not a ruling."
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "מו",
+   "read": "all",
+   "practice": "One day of Yom Tov even in places messengers never reached",
+   "against": "Rambam, Kiddush HaChodesh ch. 5",
+   "dir": "lenient",
+   "v": 3,
+   "same_without": true,
+   "he": "ויותר נראה לומר שהמנהג הוא לא כהרמב\"ם אלא כהריטב\"א",
+   "why": "Rambam would require two days; he holds that practice follows Ritva, whose view he argues for, and so doubts Eilat must keep two."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "ט",
+   "read": "all",
+   "practice": "A congregant, not the chazan, calls 'Kohanim'",
+   "against": "Rambam and SA OC 128: chazan calls",
+   "dir": "other",
+   "v": 2,
+   "same_without": null,
+   "he": "ומכל מקום לדעתי מוטב שהש\"ץ יקרא כהנים",
+   "why": "He explains the custom as covering Rabbenu Chananel's view and says not to change it, but holds that by Rambam and SA it is better for the chazan to call."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "עה",
+   "read": "all",
+   "practice": "Saying 'et musaf' on Yom Kippur, not 'et musefei'",
+   "against": "Rambam text reading et musefei",
+   "dir": "other",
+   "v": 3,
+   "same_without": true,
+   "he": "מכל האמור מתברר שכל הפוסקים ראשונים ואחרונים סוברים ומקיימים מנהגנו",
+   "why": "The received Rambam text says otherwise; he shows from Rambam's own order of prayers, geonim, rishonim and SA that the text is faulty and the custom right."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "יא",
+   "read": "all",
+   "practice": "Omitting tachanun where a bar mitzvah boy prays",
+   "against": "SA OC 131:4 exceptions do not include it",
+   "dir": "lenient",
+   "v": 4,
+   "same_without": false,
+   "he": "וכל כי האי שכונתם לשם שמים, מצוה לשמוע דברי חכמים",
+   "why": "He says it has no basis in rishonim or acharonim, yet upholds it for that synagogue's Shacharit because recent sages introduced it to endear tefillin; he refuses any extension."
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "ד",
+   "read": "opening, this section, end",
+   "practice": "Praying in tallit and tefillin from dawn on Selichot and Shavuot",
+   "against": "Time of tzitzit/tefillin: when one can recognise a friend",
+   "dir": "lenient",
+   "v": 2,
+   "same_without": null,
+   "he": "שכל זה נקרא כדיעבד, ולכתחילה בכולם צריך להתחיל סמוך לפני הנץ החמה",
+   "why": "He wonders at the custom against the Gemara's measure, defends it from Mordechai/Rema and late donning, but calls it after-the-fact; ideally one begins near sunrise."
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ב - יורה דעה",
+   "siman": "ב",
+   "read": "opening, the section on this practice, end",
+   "practice": "Rubbing a nicked shechitah knife smooth to permit the animal",
+   "against": "Rule that a nicked knife disqualifies; Chatam Sofer",
+   "dir": "lenient",
+   "v": 0,
+   "same_without": null,
+   "he": "הוחלט לבטל את המנהג הרע",
+   "why": "He recounts its possible origin, but since it came to excuse certain nicks his community's rabbis abolished the 'bad custom', allowing Shevut Yaakov's leniency instead."
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "לד",
+   "read": "opening and the whole section",
+   "practice": "Observant farmers in the moshavot milk on Shabbat themselves",
+   "against": "Milking forbidden on Shabbat; Mishkenot Yaakov",
+   "dir": "lenient",
+   "v": 0,
+   "same_without": null,
+   "he": "ואחריהם נמשכו גם המון עם בלי שום יסוד להיתר",
+   "why": "He calls it appalling and baseless and wants the rabbis in Eretz Yisrael to protest; only for dire need elsewhere would he consider milking by minors into food."
+  }
+ ],
+ "screened_out": [
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "קיד",
+   "reason": "short halakhic notes; no developed practice conflict"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "צח",
+   "reason": "kohanim walking over Safed graves only in passing"
+  },
+  {
+   "posek": "auerbach",
+   "vol": "תניינא (ב - ג)",
+   "siman": "ס",
+   "reason": "collected notes; practice conflicts only in passing"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ד - חושן משפט",
+   "siman": "לא",
+   "reason": "commercial usage setting contract terms"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ד - חושן משפט",
+   "siman": "ו",
+   "reason": "new public question, no inherited practice"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ד - חושן משפט",
+   "siman": "יג",
+   "reason": "court practice does not conflict with any text"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ב - יורה דעה",
+   "siman": "מ",
+   "reason": "custom in dispute agrees with the books"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך א - יורה דעה",
+   "siman": "כא",
+   "reason": "theoretical orlah dispute, no practice"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ד - חושן משפט",
+   "siman": "א",
+   "reason": "new appeals court, no common practice"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך א - אורח חיים",
+   "siman": "טו",
+   "reason": "letter by Rabbi Elyashar, not Uziel's voice"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך א - יורה דעה",
+   "siman": "א",
+   "reason": "proposed stunning method, no practice"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ד - חושן משפט",
+   "siman": "לח",
+   "reason": "merchant usage in a will"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ב - יורה דעה",
+   "siman": "נו",
+   "reason": "marriage case, no practice"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ב - יורה דעה",
+   "siman": "יד",
+   "reason": "milk and cheese law; no custom defended"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך א - אורח חיים",
+   "siman": "ד",
+   "reason": "synagogue sale, no practice"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך א - יורה דעה",
+   "siman": "ז",
+   "reason": "cream law question, no practice claimed"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ב - יורה דעה",
+   "siman": "לט",
+   "reason": "practice argued from agrees with the books"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ד - חושן משפט",
+   "siman": "מ",
+   "reason": "responsum by Uziel's father, not his voice"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ג - אורח חיים",
+   "siman": "כב",
+   "reason": "chuppah use of parochet only a side remark"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך א - אורח חיים",
+   "siman": "א",
+   "reason": "pronunciation: change of custom, not this question"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך א - אורח חיים",
+   "siman": "כ",
+   "reason": "mourning law question, no current practice"
+  },
+  {
+   "posek": "uziel",
+   "vol": "כרך ד - עניינים כלליים",
+   "siman": "ט",
+   "reason": "school budget vote, no practice"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "פד",
+   "reason": "abandoning a stringency; books not opposed"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ג",
+   "siman": "לג",
+   "reason": "two women seek exception; not common practice"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ב - יורה דעה",
+   "siman": "יא",
+   "reason": "no practice at issue"
+  },
+  {
+   "posek": "grodzenski",
+   "vol": "חלק ב - יורה דעה",
+   "siman": "ט",
+   "reason": "no common practice at issue"
+  }
+ ]
+}

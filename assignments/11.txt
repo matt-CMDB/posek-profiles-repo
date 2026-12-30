@@ -1,0 +1,24 @@
+key | sample no. | book | volume | siman | length
+MAIN
+ovadia | 11 | יביע אומר | חלק ה - אורח חיים | לח | 25616 chars
+tzitz | 11 | ציץ אליעזר | חלק יח | סט | 12517 chars
+shternbuch | 11 | תשובות והנהגות | כרך ה | כו | 3434 chars
+melamed | 11 | מלמד להועיל | חלק ג (אבן העזר וחושן משפט) | מג | 8358 chars
+seridei | 11 | שרידי אש | חלק ב | פט | 5273 chars
+igros | 11 | אגרות משה | אורח חיים חלק א | ז | 1835 chars
+shalom_messas | 11 | תבואות שמ"ש | יורה דעה | כ | 4632 chars
+shalom_messas | 23 | תבואות שמ"ש | יורה דעה | נח | 17047 chars
+igros | 23 | אגרות משה | אורח חיים חלק ד | יט | 2970 chars
+seridei | 23 | שרידי אש | חלק א | קמד | 29579 chars
+melamed | 23 | מלמד להועיל | חלק א (אורח חיים) | לז | 3296 chars
+shternbuch | 39 | תשובות והנהגות | כרך ה | שסז | 2440 chars
+tzitz | 23 | ציץ אליעזר | חלק יט | יח | 6163 chars
+ovadia | 23 | יביע אומר | חלק ז - אבן העזר | כד | 14695 chars
+RESERVE (use only to replace a screened-out siman of the same posek)
+ovadia | 35 | יביע אומר | חלק ב - יורה דעה | יג | 37512 chars
+tzitz | 35 | ציץ אליעזר | חלק יג | פד | 8283 chars
+shternbuch | 35 | תשובות והנהגות | כרך ה | רס | 10797 chars
+melamed | 35 | מלמד להועיל | חלק ב (יורה דעה) | סו | 4257 chars
+seridei | 35 | שרידי אש | חלק ב | צו | 2978 chars
+igros | 35 | אגרות משה | אורח חיים חלק ב | כב | 5107 chars
+shalom_messas | 35 | תבואות שמ"ש | אבן העזר | סז | 5015 chars

@@ -1,0 +1,24 @@
+key | sample no. | book | volume | siman | length
+MAIN
+shternbuch | 6 | תשובות והנהגות | כרך ב | תפד | 1451 chars
+melamed | 6 | מלמד להועיל | חלק ב (יורה דעה) | לט | 1941 chars
+seridei | 6 | שרידי אש | חלק א | קנו | 1927 chars
+igros | 6 | אגרות משה | יורה דעה חלק א | קה | 1364 chars
+shalom_messas | 6 | תבואות שמ"ש | חושן משפט | כז | 2960 chars
+ovadia | 6 | יביע אומר | חלק ג - אבן העזר | כ | 30242 chars
+tzitz | 6 | ציץ אליעזר | חלק יז | א | 15578 chars
+tzitz | 18 | ציץ אליעזר | חלק כב | עה | 2841 chars
+ovadia | 18 | יביע אומר | חלק ח - אורח חיים | נ | 21758 chars
+shalom_messas | 18 | תבואות שמ"ש | יורה דעה | צה | 10074 chars
+igros | 18 | אגרות משה | אורח חיים חלק ד | קטו | 5243 chars
+seridei | 18 | שרידי אש | חלק ב | קו | 1386 chars
+melamed | 18 | מלמד להועיל | חלק א (אורח חיים) | צט | 1442 chars
+shternbuch | 18 | תשובות והנהגות | כרך ב | קצח | 2496 chars
+RESERVE (use only to replace a screened-out siman of the same posek)
+shternbuch | 30 | תשובות והנהגות | כרך ג | קלא | 2907 chars
+melamed | 30 | מלמד להועיל | חלק ב (יורה דעה) | ו | 21652 chars
+seridei | 30 | שרידי אש | חלק א | קפג | 11501 chars
+igros | 30 | אגרות משה | אורח חיים חלק ו | לז | 2131 chars
+shalom_messas | 30 | תבואות שמ"ש | יורה דעה | מו | 2140 chars
+ovadia | 30 | יביע אומר | חלק ד - יורה דעה | לא | 31584 chars
+tzitz | 30 | ציץ אליעזר | חלק כב | צד | 4407 chars

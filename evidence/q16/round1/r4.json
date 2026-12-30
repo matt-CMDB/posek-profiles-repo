@@ -1,0 +1,321 @@
+{
+ "reader": 4,
+ "items": [
+  {
+   "posek": "shternbuch",
+   "vol": "כרך א",
+   "siman": "שכג",
+   "read": "all",
+   "practice": "In Israel, saying shehecheyanu over the four megillot read from parchment",
+   "against": "Soferim and poskim mention only al mikra megillah",
+   "dir": "strict",
+   "v": 1,
+   "he": "אך מעולם אני תמה על המנהג בא\"י",
+   "end": "מסופקני טובא אם כדאי",
+   "why": "Masechet Soferim and the poskim to OC 490 give no shehecheyanu. He wonders at the custom and leaves it in doubt; outside Israel he advises a new fruit."
+  },
+  {
+   "posek": "shternbuch",
+   "vol": "כרך ב",
+   "siman": "תקלה",
+   "read": "all",
+   "practice": "Rounded-top Tablets of the Covenant displayed above the synagogue ark",
+   "against": "Bava Batra 14a square tablets; minim concern",
+   "dir": "lenient",
+   "v": 2,
+   "he": "וע\"כ אף שאין לעשות לכתחילה בעיגול",
+   "end": "ולדעתי נניח להם כמנהגם בעיגול",
+   "why": "Bava Batra 14a implies square tablets and Shulchan Aruch limits public display of the Decalogue. He says these are only a likeness and may stay, but square is preferable from the outset."
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק ז",
+   "siman": "יח",
+   "read": "all",
+   "practice": "Setting coals before Shabbat in a vessel so they ignite only near morning",
+   "against": "Torat Shabbat: Rambam requires most to catch; stirring concern",
+   "dir": "lenient",
+   "v": 3,
+   "he": "לפי הנ\"ל מתיישב שפיר גם המנהג הזה",
+   "end": "ולכן אין מקום ללמד להחמיר",
+   "why": "Torat Shabbat attacked the old custom on the strength of Rambam. He says the special arrangement is itself a reminder against stoking and that Shulchan Aruch follows the Tur."
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק יז",
+   "siman": "יח",
+   "read": "all",
+   "practice": "Chazan reciting the priestly blessing without kohanim does not turn side to side",
+   "against": "Magen Avraham 127:3 from Zohar Chadash; Mishnah Berurah",
+   "dir": "other",
+   "v": 3,
+   "he": "הדבר הוא לא מעיקרא דדינא ורק ע\"פ הסוד",
+   "end": "להיות בזה יותר טוב בשב ואל תעשה",
+   "why": "Magen Avraham and Mishnah Berurah prescribe turning. He explains omission: it is only kabbalistic, the kabbalists disagree, and an error is severe, so not acting is better, though some individuals do turn."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק א - אורח חיים",
+   "siman": "כד",
+   "read": "opening, later sections through end",
+   "practice": "In Egypt, non-Jews knead and bake matzot, including mitzvah matzah, under Jewish supervision",
+   "against": "Shulchan Aruch and Rishonim requiring Jewish lishmah preparation",
+   "dir": "lenient",
+   "v": 3,
+   "he": "ומעתה אין לבטל המנהג שנהגו פה מצרים זה שנים רבות להקל",
+   "end": "הדבר ברור שיש מצוה רבה לכל אשר נגע אלהים בלבו",
+   "why": "Ritva, Rashba and others require Jewish preparation. He builds a double doubt and relies on the lenient geonim and Rishonim so the custom stays, while calling it a great mitzvah for the God-fearing to bake themselves."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ט - אורח חיים",
+   "siman": "ח",
+   "read": "all",
+   "practice": "Saying she'asah li kol tzorki on Tisha B'Av and Yom Kippur",
+   "against": "Rambam and Arizal: omit it when shoes forbidden",
+   "dir": "lenient",
+   "v": 3,
+   "he": "אולם לעיני כל ישראל הדת נתונה לברך",
+   "end": "ועכ\"פ אני נוהג לברך ברכה זו בשם ומלכות אף בט\"ב וביוהכ\"פ",
+   "why": "Rambam and the Arizal (followed by Chida and Ben Ish Chai) omit it. He sides with Ittur, Rosh and Tur, says kabbalah does not override poskim, and that custom removes the doubt about blessings."
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אורח חיים",
+   "siman": "ה",
+   "read": "opening, main sections and end",
+   "practice": "In Meknes, all, including the pious, carry watches on Shabbat",
+   "against": "Shulchan Aruch 308:51 leaves carrying a timepiece in doubt",
+   "dir": "lenient",
+   "v": 3,
+   "he": "דלענין טלטול בשעונות שלנו יש להתיר לטלטלם בשבת",
+   "end": "וכן הוא המנהג פשוט בינינו מימי עולם ומשנים קדמוניות להתיר בטלטול",
+   "why": "Maran was in doubt about moving a timepiece. He explains, from Pri Megadim, that present watches count as ornaments, which Maran never discussed, so the universal custom stands (winding stays forbidden)."
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "יורה דעה",
+   "siman": "יא",
+   "read": "all",
+   "practice": "Beit din permits when a knife hits something hard after slaughter and is found nicked",
+   "against": "Shulchan Aruch YD 18: doubt is treated stringently",
+   "dir": "lenient",
+   "v": 3,
+   "he": "וכך היתה סברת אבותינו ורבותינו ב\"ן שנהגו כן",
+   "end": "וגם אנחנו בעקבותיהם נלך",
+   "why": "He concedes that by Maran there is no heter. He grounds the Meknes practice, reported by R. Berdugo, in Bach and Peri Chadash and follows it."
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ד",
+   "siman": "עה",
+   "read": "opening and section on immersion custom",
+   "practice": "Not immersing on Shabbat when immersion could have been done earlier",
+   "against": "Talmud permits immersion on Shabbat",
+   "dir": "strict",
+   "v": 3,
+   "he": "אבל כיון שלא נאסר מדינא אלא שנהגו לאסור הקלו לטבול למצוה",
+   "end": "בשביל שקל לה למצוא רחיצה וכדומה אין להקל",
+   "why": "Though the Talmud allows immersion on Shabbat, Maharil and Terumat HaDeshen report a custom to refrain. He explains both sources so that the custom holds, with immersion on its proper night still permitted."
+  },
+  {
+   "posek": "igros",
+   "vol": "יורה דעה חלק א",
+   "siman": "קלו",
+   "read": "all",
+   "practice": "Davening both mincha and maariv after plag hamincha",
+   "against": "Berakhot: the two times contradict each other (Tosafot)",
+   "dir": "lenient",
+   "v": 4,
+   "he": "אך אף אם לא נמצא שום תירוץ לא נבטל המנהג",
+   "end": "אבל מפני שא\"א לבטל המנהג אף שנשאר הקושיא",
+   "why": "The practice follows two contradictory leniencies, which Tosafot and Rosh question. He says we must seek an answer, but even if none is found the custom is not abolished."
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "מב",
+   "read": "all",
+   "practice": "Women wait five days before counting seven clean days",
+   "against": "Stringency beyond Talmud that delays onah in its time",
+   "dir": "strict",
+   "v": 3,
+   "he": "אבל לבטל בדרך כלל את מנהג המתנת ה' ימים",
+   "end": "בשעת הדחק, כגון שבעלה בעיר ויוצא לדרך או כה\"ג אפשר להקל",
+   "why": "The custom postpones the mitzvah of onah, which the questioner would override where the mikveh opens twice a week. He upholds it from Rema and Chatam Sofer, allowing leniency only in pressing cases."
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "צו",
+   "read": "all",
+   "practice": "Burying without keeping six handbreadths between graves where space is short",
+   "against": "Shulchan Aruch YD 362: partition or spacing between dead",
+   "dir": "lenient",
+   "v": 3,
+   "he": "אבל מסי' שס\"ז ושע\"א יוצא דבאיכא מחיצה לא בעי הרחקה כולי האי",
+   "end": "",
+   "why": "Against the spacing rule he cites the custom reported by Shevut Yaakov, argues a partition suffices, and adds that for stillborns burial is mostly not even a mitzvah."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "כד",
+   "read": "all",
+   "practice": "Each person at the Shabbat table says his own hamotzi",
+   "against": "Shulchan Aruch 167: one blesses for all",
+   "dir": "other",
+   "v": 2,
+   "he": "טוב שיהי' מן המהדרין שאחד מברך לכולם ובפסק הש\"ע",
+   "end": "",
+   "why": "Shulchan Aruch has the host bless for all. He cites the Shulchan Aruch HaRav's defence of the widespread custom, but says whoever can keep the household from talking should follow Shulchan Aruch."
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "נו",
+   "read": "all",
+   "practice": "Frankfurt and Hamburg Orthodox schools: pupils bareheaded during secular studies",
+   "against": "Poskim forbidding bareheadedness, as chukot hagoyim",
+   "dir": "lenient",
+   "v": 3,
+   "he": "העלה שאין איסור אפילו להוציא אזכרה בג\"ר אלא מידת חסידות",
+   "end": "וזה נעשה שם עפ\"י תקנת הרה\"ג",
+   "why": "Nachalat Binyamin calls it a full prohibition. He answers with the Gra (only pious conduct), R. S. R. Hirsch's enactment and local manners; for an oath in court one should still ask to cover."
+  }
+ ],
+ "screened_out": [
+  {
+   "posek": "tzitz",
+   "vol": "חלק ב",
+   "siman": "כו",
+   "reason": "employment terms set by custom"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק יז",
+   "siman": "מב",
+   "reason": "biblical history; no current practice"
+  },
+  {
+   "posek": "tzitz",
+   "vol": "חלק יח",
+   "siman": "נד",
+   "reason": "sources for naming customs; no conflicting text"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ז - יורה דעה",
+   "siman": "כו",
+   "reason": "validity question; no common practice in conflict"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ה - חושן משפט",
+   "siman": "א",
+   "reason": "beit din appeal; no practice"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "יורה דעה",
+   "siman": "צ",
+   "reason": "practice mentioned only in passing"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אורח חיים",
+   "siman": "סט",
+   "reason": "chiefly his own personal habit"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "קלו",
+   "reason": "omitted get phrase; no practice challenged"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "קסט",
+   "reason": "gittin notes; departures only in passing"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "סה",
+   "reason": "monetary case; custom only in passing"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "נח",
+   "reason": "monetary custom setting ketubah terms"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "קנד",
+   "reason": "spelling customs in get; no text against"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "יורה דעה",
+   "siman": "לה",
+   "reason": "theoretical; no practice dealt with"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "יורה דעה",
+   "siman": "סה",
+   "reason": "custom limited for one couple; conflict in passing"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ב",
+   "siman": "יג",
+   "reason": "follow-up on Magen Avraham question; no stance"
+  },
+  {
+   "posek": "igros",
+   "vol": "חושן משפט חלק ג",
+   "siman": "כו",
+   "reason": "employment terms set by custom"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ד",
+   "siman": "סב",
+   "reason": "guidance on times; no disputed practice"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק א",
+   "siman": "יא",
+   "reason": "single case; no common practice discussed"
+  },
+  {
+   "posek": "seridei",
+   "vol": "חלק ב",
+   "siman": "סב",
+   "reason": "new anesthesia question; no practice against books"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "ס",
+   "reason": "new gas-stove question; custom only in argument"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק ב (יורה דעה)",
+   "siman": "כא",
+   "reason": "fish kashrut; practice agrees with books"
+  },
+  {
+   "posek": "melamed",
+   "vol": "חלק א (אורח חיים)",
+   "siman": "פז",
+   "reason": "survey of customs; no text conflict"
+  }
+ ]
+}

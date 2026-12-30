@@ -1,0 +1,181 @@
+{
+ "reader": 2,
+ "items": [
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק א",
+   "siman": "עא",
+   "read": "all",
+   "practice": "Saying Al HaMichyah over a kezayit of spiced cake lacking a kezayit of grain",
+   "against": "Requirement of a kezayit of grain for Al HaMichyah",
+   "dir": "other",
+   "v": 1,
+   "he": "תמוה לי מלתא ויש להחמיר לאכול כשעור שיהיה שם כזית דגן",
+   "end": "לכן מוכרח לאכול עד שישער שיש שם כזית מהדגן",
+   "why": "The custom the Mishnah Berurah reports conflicts with the need for a kezayit of grain (his analysis against the MB's defence); he calls it puzzling, perhaps mistaken, and says to eat enough grain."
+  },
+  {
+   "posek": "igros",
+   "vol": "יורה דעה חלק א",
+   "siman": "קפ",
+   "read": "all",
+   "practice": "Scribes' fixed mezuzah line layout, whose gap is not setumah by all views",
+   "against": "Menachot 32a and Rosh preferring setumot",
+   "dir": "other",
+   "v": 2,
+   "he": "אבל באמת לא קשה על תחלת סדורן ומה שהנהיגו לכתוב והיה באמצע שיטה",
+   "end": "לכן טוב לעשות כן אף שהוא שלא כדנהגו",
+   "why": "Against the preference for setumot (Menachot, Rosh), he defends the ancients' layout (Shach) as not to be changed, but says it is good to follow the Rosh and leave under three letters."
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אורח חיים",
+   "siman": "נו",
+   "read": "partial",
+   "practice": "Shaving the beard on chol hamoed",
+   "against": "Mishnah Moed Katan ban on shaving on chol hamoed",
+   "dir": "lenient",
+   "v": 0,
+   "he": "שאין למנהג זה יסוד כלל ועיקר, ואין לו על מה לסמוך",
+   "end": "ושאסור לגלח במועד בכל אופן",
+   "why": "He rejects the leniency built on Rabbeinu Tam and the Noda BiYehudah against the Talmudic ban as no real minhag, only a lapse that spread, and calls for publicizing that shaving is forbidden."
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "יורה דעה",
+   "siman": "ע",
+   "read": "partial",
+   "practice": "Gentile oven baking permitted when a Jew adds a chip to the fire",
+   "against": "Shulchan Aruch 113: stoking does not help for cooked foods",
+   "dir": "lenient",
+   "v": 3,
+   "he": "דודאי יש לסמוך על אותם הפוס' ועל המנהג להתיר ע\"י קיסם",
+   "end": "אך ע\"י הטלת קיסם ע\"י ישראל לתוך התנור או חיתוי בגחלים יש להתירם",
+   "why": "Though Maran rejects kindling for cooked foods, he relies on the Rema, Tur and a Beit Yosef remark to uphold the Moroccan practice (diaspora only) given the lack of Jewish bakers."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ב - יורה דעה",
+   "siman": "יג",
+   "read": "partial",
+   "practice": "Women immersing with long, manicured nails instead of cutting them",
+   "against": "Rema: custom to cut nails before immersion",
+   "dir": "lenient",
+   "v": 2,
+   "he": "נלע\"ד להורות לאשה המשגחת על בית הטבילה להעלים עין מהן",
+   "end": "אם אינם רוצות להשמע לה לגזוז את צפרניהן",
+   "why": "Against the Rema's nail-cutting custom (and Raavan, Shakh) he holds paint and nails are no barrier by law (Maran, rishonim), yet prefers cutting and only tells the attendant to overlook refusal."
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ט - אורח חיים",
+   "siman": "כה",
+   "read": "partial",
+   "practice": "Lighting Shabbat lamps with cottonseed oil in Jerusalem",
+   "against": "Shabbat 21a and Shulchan Aruch 264 forbidding cottonseed oil",
+   "dir": "lenient",
+   "v": 3,
+   "he": "כיון שבזמנינו בטל הטעם, שעינינו הרואות שהפתילה נמשכת אחרי השמן, ממילא בטל האיסור",
+   "end": "",
+   "why": "Though the Mishnah, Gemara and Maran forbid this oil, he argues modern refining removes the known reason (Rosh), so the ban lapses without a new vote."
+  }
+ ],
+ "screened_out": [
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ג",
+   "siman": "פח",
+   "reason": "explains rationale; no practice against a text"
+  },
+  {
+   "posek": "igros",
+   "vol": "יורה דעה חלק ג",
+   "siman": "טז",
+   "reason": "practice mentioned only in passing; difficulty in Rema"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ד",
+   "siman": "קכב",
+   "reason": "candle question theoretical; steps custom vs Gra only"
+  },
+  {
+   "posek": "igros",
+   "vol": "אבן העזר חלק ד",
+   "siman": "צב",
+   "reason": "ketubah sum is contract-setting custom; feast passing"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק א",
+   "siman": "קנו",
+   "reason": "customs about seder egg, texts on both sides"
+  },
+  {
+   "posek": "igros",
+   "vol": "אבן העזר חלק ג",
+   "siman": "לד",
+   "reason": "wording of get; no conflict with text"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ו",
+   "siman": "ב",
+   "reason": "theoretical essay; custom only in passing"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק א",
+   "siman": "קצ",
+   "reason": "theoretical Chanukah questions; custom only passing"
+  },
+  {
+   "posek": "igros",
+   "vol": "אורח חיים חלק ג",
+   "siman": "פ",
+   "reason": "Nine Days purchases; no practice defended"
+  },
+  {
+   "posek": "shalom_messas",
+   "vol": "אבן העזר",
+   "siman": "יז",
+   "reason": "get consent dispute; no practice against text"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ה - יורה דעה",
+   "siman": "טז",
+   "reason": "niddah checking question; no practice at issue"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ה - יורה דעה",
+   "siman": "ז",
+   "reason": "oven din question; custom only in closing line"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק א - יורה דעה",
+   "siman": "כג",
+   "reason": "pouring water is codified; no text against"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ו - חושן משפט",
+   "siman": "ב",
+   "reason": "kim li doctrine; no popular practice"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק ז - יורה דעה",
+   "siman": "כט",
+   "reason": "child mourning; practice agrees with books"
+  },
+  {
+   "posek": "ovadia",
+   "vol": "חלק א - אורח חיים",
+   "siman": "לד",
+   "reason": "ruling on fast; no practice versus text"
+  }
+ ]
+}
